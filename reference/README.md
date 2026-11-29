@@ -472,3 +472,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 
 
 
+
+## Fairlight (128K) - `fairlight/` (games/fairlight.md; software verified, JNext play-checked, hardware untested)
+
+Owner's fairlight128.rzx ec72430b (full playthrough, 102,513 frames; the verify recording) and Fairlight1.tap
+da6da4d8 (owner's tape, not a build input); fairlight.z80 a6c8fa2e is the RZX's own embedded start snapshot,
+extracted unchanged (user decision 2026-11-29). Stamped builds: fairlight.nex 4d5bec59 (the original game bytes,
+NR 0x82 bit 3 cleared so the game's OUT (FD),A at A=0x13 is not taken as 1FFD) and fairlight_colour.nex 772cf023
+(figures in a per-room body colour on a Layer 2 overlay above the untouched ULA). Both play through the intro into
+the first room in JNext (2026-11-30).
