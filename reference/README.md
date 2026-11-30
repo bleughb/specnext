@@ -271,7 +271,7 @@ Images an agent made for review (they show game graphics) go in docs/review/<gam
 | jetpac_PAINTING_SPRITES_layout.json | d4b1106e3593dea13d05f6fede084442 | its layout |
 | jetpac_REFERENCE_ALL_SPRITES.png | df64f7b62826bd6022256c6f0f36a7f4 | every figure whole, game default colours |
 | jetpac_preview.png | 31264b7a6145ea459016ed1d8085e752 | phase A preview frames (free run) |
-| jetpac_v11_sprites.nex, jetpac_v11_enhanced.nex; jetpac_loading.scr, jetpac_enhanced_colours.json, enNextZX.rom; jetpac_v11_PAINTING_SPRITES_enhanced.png + _layout.json | bd4a51d1, 00cce39c; 68737f5c, 0f01efde, 8c34d957 | Jon Attree's Jet Pac .nxc v1.1, the record's opt-in rework (games/jetpac.md "Rework v1.1"): builds (auto --altrom-fill whole: jetpac_sprites.nex / jetpac_enhanced.nex) and its inputs: the tape's screen, the Spec256 Enhanced map (local only), NextZXOS's ROM for its verifier; its painted sheet |
+| jetpac_v11_sprites.nex, jetpac_v11_enhanced.nex; jetpac_loading.scr, jetpac_enhanced_colours.json (enNextZX.rom: now in _common/); jetpac_v11_PAINTING_SPRITES_enhanced.png + _layout.json | bd4a51d1, 00cce39c; 68737f5c, 0f01efde, 8c34d957 | Jon Attree's Jet Pac .nxc v1.1, the record's opt-in rework (games/jetpac.md "Rework v1.1"): builds (auto --altrom-fill whole: jetpac_sprites.nex / jetpac_enhanced.nex) and its inputs: the tape's screen, the Spec256 Enhanced map (local only), NextZXOS's ROM for its verifier; its painted sheet |
 
 ## Lode Runner - `lode_runner/` (games/lode_runner.md; hardware: untested)
 
@@ -302,7 +302,7 @@ Images an agent made for review (they show game graphics) go in docs/review/<gam
 | match_day_REFERENCE_ALL_SPRITES.png | - | every figure drawn (+ _layout.json), not read back |
 | match_day_PREVIEW.png | - | original / planned at RZX frames 2200, 3760, 5400, 6100 |
 | match_day_PREVIEW_solid.png | - | same, players solid: enclosed gaps in the pitch green (Dean 2026-10-20) |
-| enNextZX.rom; match_day_v2.nex, match_day_v2_sprites.nex; match_day_v2_JNEXT_trophy.png | 8c34d957; 02fd1835, ec0706e9 | Jon Attree's opt-in rework (games/match_day.md "Rework (opt-in)": whole alt ROM image + start-up tail 0xBE00; `auto --altrom-fill whole`): NextZXOS's ROM for its verifier, the builds, and the JNext capture of the trophy screen (Dean's plain / sprites corrupted, the rework's clean) |
+| (enNextZX.rom: now in _common/); match_day_v2.nex, match_day_v2_sprites.nex; match_day_v2_JNEXT_trophy.png | 8c34d957; 02fd1835, ec0706e9 | Jon Attree's opt-in rework (games/match_day.md "Rework (opt-in)": whole alt ROM image + start-up tail 0xBE00; `auto --altrom-fill whole`): NextZXOS's ROM for its verifier, the builds, and the JNext capture of the trophy screen (Dean's plain / sprites corrupted, the rework's clean) |
 | match_day_PREVIEW_dive.png | - | keeper dive at frames 3746-3790: top original (torn), bottom planned (halves locked) |
 
 ## Cyclone - `cyclone/` (games/cyclone.md; sprite build verified in software; hardware: 25c1b1e0 loads, runs and plays for a few minutes, user 2026-10-21)
