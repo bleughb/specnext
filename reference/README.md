@@ -1081,3 +1081,16 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ghosts_n_goblins_loading.scr | 1877b4a11a3d964fc2df2e76bebf8c42 | record input (ghosts_n_goblins) |
 | n1.rzx | 5736dfb21cc73cb00679447f6526094f | record input (ghosts_n_goblins) |
 | n2.rzx | 37fa00cab6a4c003b0ae65f1794e0d91 | record input (ghosts_n_goblins) |
+
+## gryzor - `gryzor/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Gryzor (1987)(Ocean)[128K].tap | e106c1e64aaf60efbcfec40e35617f21 | record input (gryzor) |
+| Gryzor_1987_Ocean_Software.dsk | 4a27e83a02039014fda1552c3c53e932 | record input (gryzor) |
+| c1.rzx | d0108afb83091d38879e88035c02a7da | record input (gryzor) |
+| c2.rzx | 6b28d0e61c7dc9d98657d8534026b7c1 | record input (gryzor) |
+| c3.rzx | 0397361333782305c0d856d54817c262 | record input (gryzor) |
+| gryzor.z80 | fdab5fb61b2cb01ce38edcfa85ea9e80 | record input (gryzor) |
+| n2.rzx | a0458e0b8cefd70f9f42ccd69eaf7b6e | record input (gryzor) |
+| n3.rzx | 27dd03cde109598268e0698aae17d789 | record input (gryzor) |
