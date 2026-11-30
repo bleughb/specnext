@@ -1906,3 +1906,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | Dizzy_V_auto.rzx | 9768b55b1f115db9b5989ac7f12090ec | record input (dizzy5) |
+
+## spellbound_magic_knight - `spellbound_magic_knight/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| t1.rzx | cffcfedb21ec24ed8f1b73e0770f72c3 | record input (spellbound_magic_knight) |
+| t2.rzx | 2a3e914408590fbc20dd1869f7d1874c | record input (spellbound_magic_knight) |
+| t3.rzx | fa2fc4736732ecdc4dd34ba48fa5c98e | record input (spellbound_magic_knight) |
+| t4.rzx | 69d49f418626f928cd42eedc07df990f | record input (spellbound_magic_knight) |
+| t_balls.rzx | 7d129df10d7d0bc4a3ef2427ca3fb19e | record input (spellbound_magic_knight) |
+| t_chars.rzx | 7df3f5fa22f71ebcde4cc4091605b028 | record input (spellbound_magic_knight) |
+| t_over.rzx | 9c64ad064c3ec7e652fe2cc2c5f43272 | record input (spellbound_magic_knight) |
+| t_rooms.rzx | eb35179bb10cf85c84c876d6f7bec7f3 | record input (spellbound_magic_knight) |
+| t_walk.rzx | a973d466126cd7c8cc82ac62afa8e13c | record input (spellbound_magic_knight) |
