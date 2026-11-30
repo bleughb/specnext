@@ -815,3 +815,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | chase_hq.z80 | cedb31d5860815ef7e871ee249744de5 | Chase H.Q. (1989)(Ocean)(128K).z80, the archive's 128K snapshot at the menu. |
 | chase_hq_art.bin | 83797b5c34542c17b23d610722d54283 | record input (chase_hq) |
 | chase_hq_loading.scr | aed0ca7e0dc3b00f1a0a55c12f5359f6 | record input (chase_hq) |
+
+## chuckie_egg - `chuckie_egg/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Chuckie_Egg.rzx | 7697943d44c33dbef1c073332e36dfc0 | record input (chuckie_egg) |
