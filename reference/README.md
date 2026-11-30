@@ -203,6 +203,8 @@ inputs here are also rainbow_z80n's inputs.
 |---|---|---|
 | Dizzy_V.z80 | 703c934aa64c1c1d37d5041dd28cf9c7 | snapshot |
 | Dizzy_V_auto.rzx | 9768b55b1f115db9b5989ac7f12090ec | recording (RZX) |
+| dizzy5_die.rzx | 8efc98d91bd901a9d2ab5009e9902234 | machine-played walk (toolkit recorder, 8,328 frames, seed 3) on Dizzy_V_die.z80: nine lives lost, a game over, a new game; not in the record |
+| Dizzy_V_die.z80 | d3c510405989a270993fa51e4ad67e66 | dizzy5_die.rzx's snapshot: Dizzy_V.z80 with the death check poked (0xC847 JR Z -> JR) so Dizzy dies at once; not the game's own state |
 | dizzy5.nex | c99189f3274a4803f0b25b0217206bdb | plain conversion |
 | dizzy5_sprites.nex | 1f33c467e6aa55585cea79cfbb24bcfe | modified game (sprites) |
 
@@ -224,6 +226,12 @@ inputs here are also rainbow_z80n's inputs.
 | Dizzy VII - Crystal Kingdom Dizzy (1992)(Codemasters).z80 | 9297ffd60d7c845166827d78f92d1636 | snapshot (48K version) |
 | dizzy7128k.z80 | 0cb1cb260b2f17305ef41c30af0e1f8f | snapshot (128K) |
 | dizzy7_auto.rzx | 53fd13edbbf1d77b8436cbc289b0d051 | recording (RZX) |
+| ck_w1.rzx | 8e2f9945de04c75dec2d0be427113d1f | machine-played walk 1 (toolkit recorder, about 9,000 frames) |
+| ck_w2.rzx | 507ee7833a1aa0aaf70c270e33ef531d | machine-played walk 2 (about 9,000 frames) |
+| ck_w3.rzx | 0600bcfcf237ef2f5eeab4d2b4385892 | machine-played walk 3 (about 9,000 frames) |
+| ck_w4.rzx | 20626cc7601aa71e971b630c104b702c | machine-played walk 4 (about 9,000 frames) |
+| ck_die.rzx | 58960499fd914a37837ee3f8a6e5573a | machine-played walk 5 (128K walk recorder, seed 4, 6,013 frames) on dizzy7128k_die.z80: five lives lost, a game over, a new game |
+| dizzy7128k_die.z80 | 467e4ab3518480c6e1fb924cd411e5fc | ck_die.rzx's snapshot: dizzy7128k.z80 with the heart-loss branch poked (0xED89 JR Z -> JR) so a heart loss takes a life; not the game's own state |
 | crystal_kingdom_dizzy.nex | 99975f65172dc86ecefbac07db2c0c00 | plain conversion (= `nexclash.py convert dizzy7128k.z80`, checked 2026-10-12; named as the record's output, was dizzy7.nex) |
 
 ## El Capitan Trueno - removed from main (games/el_capitan_trueno.md)
@@ -513,3 +521,28 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | great_escape_mcqueen_loading.nex | 72dd767a771dcd33690555b63f7f3fe2 | McQueen outfit with the loading screen |
 | great_escape_sprites.nex | ee15439f43bc1cbbe2b87a3ca8856487 | default (the original picture) |
 | great_escape_sprites_loading.nex | 3afab68205cb2cf33f9034889ed5d516 | default (the original picture) with the loading screen |
+## Super Tank Simulator - `super_tank_simulator/` (games/super_tank_simulator.md; only the file below is here, the rest of the folder comes with the game's own reference PR)
+
+| File | MD5 | What |
+|---|---|---|
+| super_tank_simulator-hiscore.rzx | f0e6ba57de07936261ff6fb0fcbab86e | machine-played recording, one segment, 2,946 frames, from the end of super_tank_simulator-bot.rzx segment B at the fortress with the POKEs put back and the score set to 1,500: three deaths, game over, the high-score entry, the table, the title and a new game |
+
+## Turrican II - `turrican_2/` (games/turrican_2.md; only the files below are here, the rest of the folder comes with the game's own reference PR)
+
+| File | MD5 | What |
+|---|---|---|
+| Turrican_II_PAINTING_SPRITES.png | c567e233630751b3279dc5f78beb3309 | the owner's approved painted sheet (Enhanced colours, 1.2); passed to auto as --tape, read by name |
+| Turrican_II_PAINTING_SPRITES_layout.json | e3cbdba0c7de0114b1bd07e408dabe29 | the sheet's layout (which graphics byte and bit each sheet pixel is); 12.9 MB |
+
+## Impossamole - `impossamole/` (games/impossamole.md; only the files below are here, the rest of the folder comes with the game's own reference PR)
+
+| File | MD5 | What |
+|---|---|---|
+| Impossamole (1990)(Gremlin Graphics Software).tzx | 66208dd233f9b994ef743f50f97428d7 | the tape (Gremlin TZX) |
+| impossamole-tape-entry.z80 | 87f938a8549d43f723bb63bfd3e9af55 | the tape entry: SkoolKit 128K LOAD of the TZX to the BASIC USR $CC25 |
+| impossamole-level-1.rzx | ced14507f66bf9d6dc98df100e4a83cf | level 1 section of the archive recording (its own snapshot) |
+| impossamole-level-2.rzx | dff8b1ca590185992ca43fde626f3d66 | level 2 section |
+| impossamole-level-3.rzx | 8a4331d1ffcec78974f1cdb491ad67fa | level 3 section |
+| impossamole-level-4.rzx | 9548fee5fa52b53d169ec641c8fa04b2 | level 4 section |
+| impossamole-level-5.rzx | 8f0157c29efeb59636e98baa12245096 | level 5 section |
+| impossamole-gameover.rzx | cb37c4ae69d8458d5aa39d66e93e672e | machine-played: level 1 start, no input until game over, the title with LAST SCORE |
