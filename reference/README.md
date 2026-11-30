@@ -1436,3 +1436,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | a2.rzx | 564cd4d483a8fc4e318a5f55fbc5123e | record input (nightshade) |
 | rec1.rzx | 1917b7f9e3de5f56b96c84d7b216a9c6 | record input (nightshade) |
 | rec2.rzx | 4a8df473b12443ef0a01b6db39fe987e | record input (nightshade) |
+
+## nodes_of_yesod - `nodes_of_yesod/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| nodes_of_yesod.z80 | 4dd5e967592f0eabd20f113cb64f740e | record input (nodes_of_yesod) |
+| nodes_of_yesod_loading.scr | 3afc516842c5c51bc082ac7eb1847221 | record input (nodes_of_yesod) |
