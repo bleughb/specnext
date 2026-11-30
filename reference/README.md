@@ -729,3 +729,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | bj_pow3.rzx | bfe11851d69f027b5c6b84bca7fa68db | record input (bomb_jack) |
 | bj_random.rzx | c56ac01ea55a393b3fbc9d621cb10d95 | record input (bomb_jack) |
 | bomb_jack.z80 | 08e760e82721540898b57b8a1f277659 | record input (bomb_jack) |
+
+## booty - `booty/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 78afb53af394c607ce855ce291227f7f | record input (booty) |
+| booty.256 | 62ccf9b7af0e5d58e3186388107fd70b | record input (booty) |
+| booty.z80 | 0b2cb0c5a033e853d62c3a5e492f8bc0 | Booty (1984)(Firebird).z80, the main dump at its title (48K, beeper). |
+| booty_loading.scr | d09b4390902bd3d61a35554eb4f06e6e | record input (booty) |
+| die.rzx | b11f5d670217fc435256a179f5f347bb | record input (booty) |
+| hid.rzx | ae23a51543b9478d5ae9f82e970b966c | record input (booty) |
+| over.rzx | 9b94c738232d24fcc4c8e956afe2337b | record input (booty) |
+| rooms.rzx | cef0d72dfb456e41b47aeb95966a601d | record input (booty) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (booty) |
