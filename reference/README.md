@@ -1418,3 +1418,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | nemesis_the_warlock.rzx | c46e94525128df6f98993f0ebde5c49c | record input (nemesis_the_warlock) |
+
+## new_zealand_story - `new_zealand_story/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| New Zealand Story, The (1989)(Ocean)(48K-128K)(Side B).tzx | f1c1ee16beacf5c9b4ef19c5b539765e | record input (new_zealand_story) |
+| New Zealand Story, The (1989)(Ocean)(48K-128K).tap | d5f47d90cbfbed45a4da7bf86637dfd3 | record input (new_zealand_story) |
+| New Zealand Story, The (1989)(Ocean)(48K-128K).tzx | b0711e0daa7e1906e641ecfe513a0c7e | record input (new_zealand_story) |
+| new_zealand_story.z80 | 737d576c8cd067fbeded45de1dbc208f | record input (new_zealand_story) |
