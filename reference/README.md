@@ -755,3 +755,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | loading.scr | 4362c0b070148efa29c4019d4a4a0d78 | record input (bravestarr) |
 | overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (bravestarr) |
 | start.z80 | 86cb9986114e24cd1f2d4e47d0a467c8 | record input (bravestarr) |
+
+## bruce_lee - `bruce_lee/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| BRUCE.scr | fd3cce1f2481373716de0fed62335674 | record input (bruce_lee) |
+| bruce_continuous.rzx | e6e9311f0b88531ab725d47020bc89b7 | record input (bruce_lee) |
+| bruce_death_gameover.rzx | dc4516eb4947a4de95d0ffd8016100ba | record input (bruce_lee) |
+| bruce_lee.z80 | 6e088cc665d1cdbcd32effa061ad6e8e | record input (bruce_lee) |
+| colour-source.256 | eba01279d6c7bf307a28b25782aa2083 | record input (bruce_lee) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (bruce_lee) |
