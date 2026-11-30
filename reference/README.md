@@ -675,3 +675,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | atom_ant_panel.bin | b8fc47099bb732034ec47e346ad29371 | record input (atom_ant) |
 | k1.rzx | df71849a88441ad93352ef77b126df8a | record input (atom_ant) |
 | k2.rzx | 191fb968108fb2d690ee83341aac85a0 | record input (atom_ant) |
+
+## auf_wiedersehen_monty - `auf_wiedersehen_monty/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| auf_wiedersehen_monty.pok | 2ac624d13fb1790dbba8b90ad03dccca | not a recording: the archive's five cheats, each checked against the 128K release's code, for the .nxc |
+| auf_wiedersehen_monty.z80 | f9a864d1fec2a17e88d8e3259861182d | the snapshot in aufmonty.rzx, extracted: the verification start (the release targets TOSEC Auf Wiedersehen Monty (1987)(Gremlin Graphics Software)[128K].z80, sa |
+| aufmonty.rzx | 52de68f47777eaaab706b7b547aa79a6 | record input (auf_wiedersehen_monty) |
