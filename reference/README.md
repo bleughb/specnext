@@ -1443,3 +1443,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | nodes_of_yesod.z80 | 4dd5e967592f0eabd20f113cb64f740e | record input (nodes_of_yesod) |
 | nodes_of_yesod_loading.scr | 3afc516842c5c51bc082ac7eb1847221 | record input (nodes_of_yesod) |
+
+## north_star - `north_star/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| North Star (1988)(Gremlin Graphics Software).z80 | d3b9ee33a44caecfdbd50334b7d3bfda | record input (north_star) |
+| north_star.scr | c65a36e6de854e30e0f454e1723cacda | record input (north_star) |
+| northstar-idle-start.z80 | ef68ab378bdbbb7ff454ac006355f60e | record input (north_star) |
+| northstar-idle.rzx | c700f851d66d880adeb6874f3c3c5dd1 | record input (north_star) |
+| northstar.rzx | d5bed9b4f4539833ef2d5c110601d94d | record input (north_star) |
+| overspec-classic.zip | 5adea428b827b5caaea31e498a64571b | record input (north_star) |
