@@ -2029,3 +2029,19 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | t128_r8.rzx | bbc31538d37f6ed4b8de1f78ccec488e | record input (three_weeks) |
 | t128_r9.rzx | 76fcc2e50a738f5d57e81ef825fdea56 | record input (three_weeks) |
 | t128_tour.rzx | 6689a6c612186e7fce3f8f051d303441 | record input (three_weeks) |
+
+## trantor - `trantor/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Trantor - The Last Stormtrooper (1987)(Go!).pok | e2ba3f87a39093cea0919aa11b4e1072 | record input (trantor) |
+| Trantor - The Last Stormtrooper (1987)(Go!).tap | 30b91cf0db341b8ae95a00aa0f42df68 | record input (trantor) |
+| Trantor - The Last Stormtrooper (1987)(Go!).z80 | 50c665e674e5831125889f5e89ff2eec | record input (trantor) |
+| overspec-classic-00f286f.zip | 51196de671b75e9a0ff30100ff15747b | record input (trantor) |
+| trantor.rzx | 461910bb5981b584e8818d67ee5e5f22 | record input (trantor) |
+| trantor.scr | 3bf7fd570e1270535951ae6c4b43dc3b | record input (trantor) |
+| trantor_contact.rzx | f0c793dd5d65351377e5e4c11e8a196b | record input (trantor) |
+| trantor_contact_start.z80 | 792da166ffbbb0cf0a150ebdbde641c9 | record input (trantor) |
+| trantor_idle.rzx | 9cc3b62fdbf970c12ff82e9bfd64674e | record input (trantor) |
+| trantor_idle_start.z80 | d4012c40ee4ef6a7d523a25b1fbd8d74 | record input (trantor) |
+| trantor_start.z80 | ac8f34429915e545ad645a649d3f20b9 | record input (trantor) |
