@@ -553,3 +553,20 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | 3d_stock_car_championship.rzx | e1058a0bf7315e2afc953705683c4d8c | record input (3d_stock_car_championship) |
 | 3d_stock_car_championship.z80 | 56f151581bbcada775bb9e180bf4df9d | record input (3d_stock_car_championship) |
+
+## abu_simbel - `abu_simbel/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| abu_simbel.pok | b7b419c0beebc02d18d6fec8e2520b60 | not a recording: the three archive cheats (Immunity B0EF, Infinite lives BA44, No enemies B335), each tested alone on this release, for the .nxc |
+| abu_simbel.z80 | 2909c2f0f18eca08479a74ad6dc8d193 | record input (abu_simbel) |
+| attract.rzx | 3928e5ffbdeacc81d1161ba09bd3619e | record input (abu_simbel) |
+| c_r1.rzx | 7f4a377fc80f09762d7631a240b72529 | record input (abu_simbel) |
+| c_r16.rzx | 7fbabfb46a9aa13385daf5f190197b21 | record input (abu_simbel) |
+| c_r24.rzx | c40116b8e408eec357b11bf4a2113291 | record input (abu_simbel) |
+| c_r32.rzx | 11bfd0bdd6f50129f5a588d26bb1a73c | record input (abu_simbel) |
+| c_r40.rzx | 44700a0525e54f94d7a2fa842b733120 | record input (abu_simbel) |
+| c_r8.rzx | 82ef895cf62b88b51fb8cbe2f8071a12 | record input (abu_simbel) |
+| gameover.rzx | fc18efd4ebca20d01057d685ae40c9a1 | record input (abu_simbel) |
+| nocheat1.rzx | 8f65776f3040ec82e7ecbe5ecee5d15e | record input (abu_simbel) |
+| rand1.rzx | 93ef3855c756bed29709ec3a267ed027 | record input (abu_simbel) |
