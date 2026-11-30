@@ -1174,3 +1174,16 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | hysteria-loading.scr | 4bb503bcb4a1c1f5ee5b2492524fd7e8 | record input (hysteria) |
 | hysteria-start.z80 | d498c9919a8350d1f47d7034c0b829fc | record input (hysteria) |
 | hysteria.rzx | 25be58fa3a156f510777efab7cfddba2 | record input (hysteria) |
+
+## ikari_warriors - `ikari_warriors/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| ik_2p.rzx | ae13f910692376158e218a6623ccaf3b | record input (ikari_warriors) |
+| ik_2pw.rzx | 08f44dc34a3407b9ce5beb103b4de5c8 | record input (ikari_warriors) |
+| ik_att.rzx | b946a703910347ec2751de4d99f2a26c | record input (ikari_warriors) |
+| ik_bot2_1.rzx | d7161332ec81549162a5895f13d071d5 | record input (ikari_warriors) |
+| ik_cheat1.rzx | 856299605798df587b18624efd579a09 | record input (ikari_warriors) |
+| ik_gameover.rzx | 00ed15d1e411c4d98d4ce1b47afdf594 | record input (ikari_warriors) |
+| ik_play1.rzx | aa9446c86c779acce7069ce72f60ede7 | record input (ikari_warriors) |
+| ik_tank.rzx | f8d67aa1a577e5eb87db89cc51dc737c | record input (ikari_warriors) |
