@@ -1515,3 +1515,19 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | pentagram.tap | 25a607235780039bd2133f2801a1501a | record input (pentagram) |
 | pentagram.z80 | 75b969b9da612b72c7780e11a862dbdd | record input (pentagram) |
 | play-26.rzx | de93ba0cff3012c1f09dc279ace8589b | record input (pentagram) |
+
+## phantis, phantis2 - `phantis/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| p1a.rzx | 5327d93143e67bb2fe8cd63ac52058d4 | record input (phantis) |
+| p1b.rzx | f066cc469e9062037d09a9694b39aa0f | record input (phantis) |
+| p1li.rzx | 3feb542683c37a5b49559ae4b4e93330 | record input (phantis) |
+| p2a.rzx | fee72c85065f45ccb0f7ef61fdd5eda4 | record input (phantis2) |
+| p2b.rzx | f3d6e34089aa03c5626a7c81be00f6f0 | record input (phantis2) |
+| p2c.rzx | 3914786daf87b4da45b17d2df1a64a71 | record input (phantis2) |
+| p2li.rzx | 4f2bddb7c99cd0c70a3456710a78fa16 | record input (phantis2) |
+| phantis1.z80 | c39caed696ba547f693546b707c9cee8 | Game Over 2 (1988)(Dinamic)(ES)(en)(Part 1 of 2)[aka Phantis][re-release].z80, the 48K re-release, part 1. |
+| phantis1_enhanced.bin | c52e55b765ce0187bd38523f3863b633 | record input (phantis) |
+| phantis2.z80 | 55c89bb16ffde2f58a43ed3be7b95bcf | Game Over 2 (1988)(Dinamic)(ES)(en)(Part 2 of 2)[aka Phantis][re-release].z80, the 48K re-release, part 2. |
+| phantis_loading.scr | a5ce3ee058956e3cfcdd885cb3f485af | record input (phantis) |
