@@ -570,3 +570,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | gameover.rzx | fc18efd4ebca20d01057d685ae40c9a1 | record input (abu_simbel) |
 | nocheat1.rzx | 8f65776f3040ec82e7ecbe5ecee5d15e | record input (abu_simbel) |
 | rand1.rzx | 93ef3855c756bed29709ec3a267ed027 | record input (abu_simbel) |
+
+## alien_8 - `alien_8/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| alien_8.tap | 59a600437365ada156ec9e7df54f99a2 | record input (alien_8) |
+| alien_8.z80 | 91a07828482c3e9b0fb76564abe3fe87 | Alien 8 (1985)(Ultimate Play The Game).z80, the original 48K release. |
