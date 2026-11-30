@@ -1963,3 +1963,48 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | Renegade_II_Target_Renegade_1988_Imagine_Software_128K.rzx | 464d4eeaa005e2d16fb1d65737325285 | record input (target_renegade) |
 | target_renegade_enhanced.json | 95c08b333064b3321f518ad2c111fb54 | record input (target_renegade) |
 | target_renegade_loading.scr | 18681406b9972e6adb5abca58dd42f6c | record input (target_renegade) |
+
+## that_sinking_feeling - `that_sinking_feeling/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 5cea5f035eeea5450522bc6f236047fd | record input (that_sinking_feeling) |
+| over.rzx | adc104184ef88cd2d9d81bac9c4e8c19 | record input (that_sinking_feeling) |
+| room0.rzx | f4e6768990a1b13f7acd768d1d33e4df | record input (that_sinking_feeling) |
+| room1.rzx | fd18a61fca81fdce9bc17b2dd5c78c7b | record input (that_sinking_feeling) |
+| room10.rzx | 945e2e8365b094662e3920e0b46cfe58 | record input (that_sinking_feeling) |
+| room11.rzx | e06240266ad457f224d2f099f9dcc780 | record input (that_sinking_feeling) |
+| room12.rzx | b3e32bc2e0d776246921cdc8db768981 | record input (that_sinking_feeling) |
+| room13.rzx | c7ff2a5e118c8156149a88314f70ff91 | record input (that_sinking_feeling) |
+| room14.rzx | f5b7c1e79b1338bc9c0cef55fc7bfb81 | record input (that_sinking_feeling) |
+| room15.rzx | 89d4656f27d7b80b78be4048e3cfd1df | record input (that_sinking_feeling) |
+| room16.rzx | cb5d09a982787395a42c60ef287983a1 | record input (that_sinking_feeling) |
+| room17.rzx | fed09cba6943135650bee9853890ded4 | record input (that_sinking_feeling) |
+| room18.rzx | c938a17f09fdb76a5b9e6244550bd03f | record input (that_sinking_feeling) |
+| room19.rzx | f2445baace9f007f02d1abf731d53a6e | record input (that_sinking_feeling) |
+| room2.rzx | 82b14abc8ba6b5068424761721c3cb1d | record input (that_sinking_feeling) |
+| room20.rzx | b7f96e778f6ce093adbae100e1e5576a | record input (that_sinking_feeling) |
+| room21.rzx | bf3162a3fe456531832b2715047c22c9 | record input (that_sinking_feeling) |
+| room22.rzx | 400395a15acba26dcbc332a590e89530 | record input (that_sinking_feeling) |
+| room23.rzx | 4b1d65ecbbff7403c8c1b460142338df | record input (that_sinking_feeling) |
+| room24.rzx | 9169b867a185731f3a9dded4ecfc383b | record input (that_sinking_feeling) |
+| room25.rzx | 6b2d7066ce40a741ec0547f53ff4f067 | record input (that_sinking_feeling) |
+| room3.rzx | eb0e9d3ffcaa52be66a6110c72f12080 | record input (that_sinking_feeling) |
+| room4.rzx | d806c008e83d669b41f7c84e68ddead6 | record input (that_sinking_feeling) |
+| room5.rzx | 3a0f66f026757ddc6486ff0a8535e8ed | record input (that_sinking_feeling) |
+| room6.rzx | d4fcb36ec15867cc5a82d2fa9beb9e60 | record input (that_sinking_feeling) |
+| room7.rzx | b6c7c1f8792ff429f11bfb16e6d43ba8 | record input (that_sinking_feeling) |
+| room8.rzx | 7a25d11ead86cb47a72a542f98763b52 | record input (that_sinking_feeling) |
+| room9.rzx | 09d60b79103edb75e4fc1eaeea5928b2 | record input (that_sinking_feeling) |
+| that_sinking_feeling.256 | a10321c6576f04cf8afc4c90618ed4e6 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B00 | 9e8a82c1a2e210fa3a4868b1a47d6b49 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B01 | af853fee9da3ce952f3f757987de6dba | record input (that_sinking_feeling) |
+| that_sinking_feeling.B02 | ac927d60ac44b84a4eda13e9b3180e09 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B03 | 6629b92e57a6c076dc322c9e41457f16 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B04 | cf55f8deb9cafc35b1256e20f125eac8 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B05 | 3ec9e8371b22ccf2090413e4085e76c9 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B06 | edea278ab1cdf8a8e4a312466eac6934 | record input (that_sinking_feeling) |
+| that_sinking_feeling.tap | 5123adf2c0e828a380b9e260942def4a | record input (that_sinking_feeling) |
+| that_sinking_feeling.z80 | ff400566fee18b14e2b52647ae64eaae | Derived start state: That Sinking Feeling (2017-08-02)(Sunteam)(48K-128K).tap (MD5 5123adf2) loaded by SkoolKit's tap2sna on a 128K machine to USR 25511, so the |
+| that_sinking_feeling_loading.scr | 56e2886a9e1c74956b96db96fd9f0bb4 | record input (that_sinking_feeling) |
+| tour.rzx | 3095adc1a4de48bc33593befb1e79121 | record input (that_sinking_feeling) |
