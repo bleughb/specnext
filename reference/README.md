@@ -1193,3 +1193,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | incrediblefireman-add-GPT6_ASTRA.rzx | 8154d148d90b0f3cc94229bc143bac68 | record input (incredible_shrinking_fireman-add-GPT6_ASTRA) |
+
+## incredible_shrinking_fireman-add-OPUS - `incredible_shrinking_fireman-add-OPUS/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| incrediblefireman.rzx | 8154d148d90b0f3cc94229bc143bac68 | record input (incredible_shrinking_fireman-add-OPUS) |
