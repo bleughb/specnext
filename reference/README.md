@@ -857,3 +857,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | overspec-comando-core.zip | 63b482733d607ab022dad59b2e54c720 | record input (comando_tracer) |
 | recording-start.z80 | 2c5f5b7c991fe2fb6b8db3c652216153 | record input (comando_tracer) |
 | target-play.rzx | 1ea21e29f2c01eaf0b5f6dfcb74cc1af | record input (comando_tracer) |
+
+## cookie - `cookie/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cookie.z80 | be8173da315689ba0aa6e9e1643a0f23 | TOSEC "Cookie (1983)(Ultimate Play The Game)[a][16K].z80": the 16K game at its menu. The tape: "Cookie (1983)(Ultimate Play The Game)[16K].tzx". |
+| cookie_colours.json | cbf33af1f5040ba17617c7272f604a19 | record input (cookie) |
+| cookie_loading.scr | c155a924e406c59e90cf9f75ba87ccb1 | record input (cookie) |
+| cookie_m2.rzx | 4835522afbec6a1f37ac66e9a493fe2e | record input (cookie) |
+| cookie_m3.rzx | 8afe9a8ccd225722fb6a6190e73792b7 | record input (cookie) |
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (cookie) |
