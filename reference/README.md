@@ -1362,3 +1362,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | Match_Day_1985_Ocean.rzx | 79427a4aa442948ff7d8f6f15e178512 | record input (match_day) |
 | Match_Day_spectrumcomputing.rzx | 04fd855b05d1849c117a91ee1199b9a3 | record input (match_day) |
+
+## match_day_2 - `match_day_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Match Day II (1987)(Ocean).tap | 5bc9cf45db398bbaaf94425bad836668 | not a recording: the Ocean original (= the 2011 Super Collection .Tap), the .nxc target; the SCREEN$ data at offset 194 |
+| match_day_2.pok | 54c144772c4c35b2e88f1e31ad10321b | the archive .pok (2 entries), both wrong as published: fixed in match_day_2_nxc.pok (games/match_day_2.md Cheats) |
+| match_day_2.z80 | 632999640fb999ab04a9326708117487 | tap2sna.py --start 41052 of the Ocean .tap: the tape loaded, PC at RANDOMIZE USR 41052 (the game builds its player graphics after the joystick menu); the .nxc s |
+| match_day_2_boot.rzx | 0de92feaca154b1a805fe7b66a585444 | record input (match_day_2) |
+| match_day_2_cup_league.rzx | 88e6d05083913ac5b7d3fa7c2b6d16e7 | record input (match_day_2) |
+| match_day_2_nxc.pok | b589934c58703402dd01595b4f7bee0e | not a recording: the menu's 3 cheats with their original bytes (2 archive entries fixed, Clock stopped new) |
+| match_day_2_twin_pause.rzx | a5ea6331f0c93da57422287240369a5e | record input (match_day_2) |
+| matchdy2-start.z80 | 6d127f31304ee4cc720fbcdbc64c873a | not a recording: the stage 0 start (the options menu), the other recordings' start and the atlas source (graphics built, keepers facing as at flag 0xB0AF = 0xFF |
+| matchdy2.rzx | 0a5f59468ee3e15ddebf7259bb3a9a8d | record input (match_day_2) |
