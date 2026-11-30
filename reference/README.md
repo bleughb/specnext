@@ -2088,3 +2088,42 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | 5.1.rzx | be0b9a325f553ed245e292846b7d60e7 | record input (turrican_2) |
 | 5.2.rzx | 22a2ef53388a6c090ab25d1f39f61ac0 | record input (turrican_2) |
 | turrican_2_start.z80 | 52d99942c924d1c88a61dd08037bee6e | record input (turrican_2) |
+
+## underwurlde - `underwurlde/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| end.rzx | 8d8296b9bcb323cd7c2edfdad3338cb1 | record input (underwurlde) |
+| g0.rzx | a9857876d1865cb42cea16f16d9c23c3 | record input (underwurlde) |
+| over.rzx | 60096c4c2788a401145b15f4c0ad70ff | record input (underwurlde) |
+| play1.rzx | e7e28999ed3c7cf2c5df426d3278cbe0 | record input (underwurlde) |
+| play2.rzx | c3aaaab602d38fea827888db5420f031 | record input (underwurlde) |
+| rand1.rzx | b740d0f756239dd2f8ece3af6eb51a74 | record input (underwurlde) |
+| t00.rzx | 6fb2a98aa862516d3fc539ce6d1e4bdf | record input (underwurlde) |
+| t01.rzx | 4eb39b79e9a1e17836e5807b3a4f1023 | record input (underwurlde) |
+| t02.rzx | af20101773a4500aebf120f95cd5a7df | record input (underwurlde) |
+| t03.rzx | 86c228056d533c71017c18220c03623a | record input (underwurlde) |
+| t04.rzx | fddc19627ef25fd51f4472b6965c6d0d | record input (underwurlde) |
+| t05.rzx | ce5335f41c626594730c22ee03e1ca80 | record input (underwurlde) |
+| t06.rzx | 4d9ff33ebb302461dd6bfc70e4b7b668 | record input (underwurlde) |
+| t07.rzx | a2d12a7295a68169c7e16cfd58dac704 | record input (underwurlde) |
+| t08.rzx | 598db3e7f4ecebe23be668eec9d6c36c | record input (underwurlde) |
+| t09.rzx | 3b66a420c9de4de9eb32484283c0ef3c | record input (underwurlde) |
+| t10.rzx | 78f24a5ea0e02d90b18db30ddd799d3a | record input (underwurlde) |
+| t11.rzx | 209c077adc177389e8eefe61520d79be | record input (underwurlde) |
+| t12.rzx | 4004697e49729a3c154943c165d27e4d | record input (underwurlde) |
+| t13.rzx | 040b600a9f67f57a18eae06f9c39bfad | record input (underwurlde) |
+| t14.rzx | f82ebca34a8c66f1b3037d9dd0956aa2 | record input (underwurlde) |
+| t15.rzx | 59162d4fc233c690d5d6496d4f50dedc | record input (underwurlde) |
+| t16.rzx | 9602e860ff663077be7d57fb19e56ab9 | record input (underwurlde) |
+| t17.rzx | 65b4a7ce4c03f2127e74c315ffcf5e91 | record input (underwurlde) |
+| t18.rzx | 36984012b3c860048b3de98e3c9fc3eb | record input (underwurlde) |
+| t19.rzx | dddce99e1f7274e1c9e6fbb19088db7a | record input (underwurlde) |
+| t20.rzx | fa2764459dd053439de6b86067aacf42 | record input (underwurlde) |
+| t21.rzx | b71ff0683fd9418e9872f49312274c16 | record input (underwurlde) |
+| t22.rzx | cacabdc880172176481f5abbf4c29275 | record input (underwurlde) |
+| t23.rzx | cd9e25046dcd952ed3b781f73bc00d33 | record input (underwurlde) |
+| t24.rzx | ddd125781373fb032828ac00cce5b815 | record input (underwurlde) |
+| t25.rzx | 47ffbda181dc3791a887df3d411c93cb | record input (underwurlde) |
+| t26.rzx | 7991879a5c34e5d74a303cbffd317fec | record input (underwurlde) |
+| underwurlde.z80 | 9f2db0ec44da647aa1d7469f1f25ed67 | Derived exact archive bootstrap before USR26610 LDIR; NXC targets the original archive MD5 9a031797ed0cc96a9ec286ed22a32317. work/bootstrap.py reproduces this i |
