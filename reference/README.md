@@ -2152,3 +2152,16 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | t3.rzx | 7fd960fd3c8da26737ed5f5a4f136a72 | record input (yie_ar_kung_fu) |
 | yie_ar_kung_fu.pok | e27d85c207ecd80e900aa29ab0562c55 | two archive cheats checked against this release (games/yie_ar_kung_fu.md Cheats) |
 | yie_ar_kung_fu.z80 | 954472db58451ab0183075154cd70169 | 128K edition (7FFD 0x17), from the pilot run |
+
+## cisco_heat - `cisco_heat/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cisco_heat.z80 | ff69b2836af7163b521d2ee2469c5a8c | the snapshot embedded in ciscoheat1.rzx (nexclash.py rzx extract) |
+| cisco_heat_loading.scr | dcada32d9b00f736b583beae1cc4760d | the tape's SCREEN$ block (Ciscoheat.tap, block cisco$) |
+| ciscoheat1.rzx | a17c44e0564db5129c1188ece12e3c12 | recording (the RZX archive) |
+| ciscoheat2.rzx | 412f13d2cbcc5b44139c3499b2f61b0f | recording (the RZX archive) |
+| ciscoheat3.rzx | b1385f5d1f8d19171072e4524259d4d1 | recording (the RZX archive) |
+| ciscoheat4.rzx | df8b2f38c4d762a8a54828576230c9bf | recording (the RZX archive) |
+| ciscoheat5.rzx | 2a083d71a982fe613e66241403101ca0 | recording (the RZX archive) |
+| ciscoheat_end.rzx | 89d0e14c890da441c8541fb0685e8dc5 | recording (the RZX archive) |
