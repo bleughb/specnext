@@ -2008,3 +2008,24 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | that_sinking_feeling.z80 | ff400566fee18b14e2b52647ae64eaae | Derived start state: That Sinking Feeling (2017-08-02)(Sunteam)(48K-128K).tap (MD5 5123adf2) loaded by SkoolKit's tap2sna on a 128K machine to USR 25511, so the |
 | that_sinking_feeling_loading.scr | 56e2886a9e1c74956b96db96fd9f0bb4 | record input (that_sinking_feeling) |
 | tour.rzx | 3095adc1a4de48bc33593befb1e79121 | record input (that_sinking_feeling) |
+
+## three_weeks - `three_weeks/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| t128_gameover.rzx | 22ed255e693cd39e1a84f1e2608171e8 | record input (three_weeks) |
+| t128_pend.rzx | 3b8f4683e13141c62c19f48a2f72b72f | record input (three_weeks) |
+| t128_r10.rzx | 0041375479a49faf6a36751fee8103c9 | record input (three_weeks) |
+| t128_r11.rzx | 8c373185e227895438a191c81fa4b3fa | record input (three_weeks) |
+| t128_r12.rzx | 06b30e5e253075cac8a2bbcf39656b30 | record input (three_weeks) |
+| t128_r18.rzx | f635d0534c4551403c9f1929bfde9d62 | record input (three_weeks) |
+| t128_r19.rzx | dc5cbcb8c2f3d6cbac4cb846972e3fc2 | record input (three_weeks) |
+| t128_r20.rzx | 6b1513cbaa9a8bd137f62388bbda4056 | record input (three_weeks) |
+| t128_r21.rzx | d31d1f40b0566bf83e29b17bc9076a53 | record input (three_weeks) |
+| t128_r23.rzx | f7b4bdaa21acec23c4cf571f492ac99a | record input (three_weeks) |
+| t128_r24.rzx | 1601dd27fd05bbe6a17846ecfae35aa5 | record input (three_weeks) |
+| t128_r31.rzx | d7bcd5c156f298c174e40ac6374e6bac | record input (three_weeks) |
+| t128_r6.rzx | 9ea08b1411f65683c3275266f0d46040 | record input (three_weeks) |
+| t128_r8.rzx | bbc31538d37f6ed4b8de1f78ccec488e | record input (three_weeks) |
+| t128_r9.rzx | 76fcc2e50a738f5d57e81ef825fdea56 | record input (three_weeks) |
+| t128_tour.rzx | 6689a6c612186e7fce3f8f051d303441 | record input (three_weeks) |
