@@ -1726,3 +1726,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | bishop_coverage.rzx | 3b921e8e5ab438ab69ec93098892026f | record input (robin_of_the_wood) |
 | journey.rzx | 93d58083a376957125e91e79bccc4f34 | record input (robin_of_the_wood) |
 | lifecycle.rzx | 75f96b83b74dc4843ebea025ab121ab8 | record input (robin_of_the_wood) |
+
+## ruff_and_reddy - `ruff_and_reddy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| q1.rzx | 19fd8f5f4e8afa8fd0c052d92abea935 | record input (ruff_and_reddy) |
+| ruff_and_reddy.256 | 44155d7090a44a6a142181fa37cad834 | record input (ruff_and_reddy) |
+| ruff_and_reddy.z80 | 4b6c490438881cb23d0993d4b32788a2 | Ruff and Reddy in the Space Adventure (1990)(Hi-Tec)(128K).z80, the 128K release (bank 3 holds the AY music); the published patch's target. |
+| ruff_and_reddy_loading.scr | 312507e5921cd11e4ec4faefe0743dbc | record input (ruff_and_reddy) |
+| ruff_and_reddy_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (ruff_and_reddy) |
+| ruff_and_reddy_panel.bin | 1b64b3c29f8525023d0ef52e9495ce20 | record input (ruff_and_reddy) |
+| s1.rzx | 17b0fd3c12d6258871a9dd1dc0b47676 | record input (ruff_and_reddy) |
+| s2.rzx | 10c098e87803069e3db7c76f8504c84d | record input (ruff_and_reddy) |
+| s3.rzx | aae44b620368d5d6d92dd68904ea1375 | record input (ruff_and_reddy) |
