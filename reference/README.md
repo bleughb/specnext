@@ -577,3 +577,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | alien_8.tap | 59a600437365ada156ec9e7df54f99a2 | record input (alien_8) |
 | alien_8.z80 | 91a07828482c3e9b0fb76564abe3fe87 | Alien 8 (1985)(Ultimate Play The Game).z80, the original 48K release. |
+
+## alien_highway - `alien_highway/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Alien Highway (1986)(Vortex)[aka Encounter 2].tap | deb9dc45642681d6e218c08e2f9930f2 | record input (alien_highway) |
+| Alien Highway - Encounter 2 (1986)(Vortex Software).pok | 4169c19afa59bc954c6d9dbdbf850489 | record input (alien_highway) |
+| Alien Highway.POK | 6a96abedf85384a66c5a80fd4a56b227 | record input (alien_highway) |
+| Alien Highway.SCR | 57f068fba73d9cca231e7753931289d8 | record input (alien_highway) |
+| alienhighway.rzx | 4df84e71eea8591dfd981b734ce29a7e | record input (alien_highway) |
+| overspec-classic.zip | 265294913904e64c16086e0df149ba02 | record input (alien_highway) |
+| start.z80 | cd9b4a722898c9f31f959b5b2767635f | record input (alien_highway) |
