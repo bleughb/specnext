@@ -1900,3 +1900,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | redefine.rzx | 48bcc152959358489a55893b16238623 | record input (space_harrier) |
 | space_harrier.z80 | b4314905f2d391b4a9ffa965a543062d | record input (space_harrier) |
 | spaceharrier.rzx | fdea3c56426094b94c3d259a3c1c3421 | record input (space_harrier) |
+
+## dizzy5 - `spellbound_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy_V_auto.rzx | 9768b55b1f115db9b5989ac7f12090ec | record input (dizzy5) |
