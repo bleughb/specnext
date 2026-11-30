@@ -1245,3 +1245,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | jsw_idle.rzx | 35c93f0bfb094dcead7eda7a5374cb05 | record input (jet_set_willy) |
 | jsw_play1.rzx | cb89e62430891efa2291e2cc3ef37d0c | record input (jet_set_willy) |
 | jsw_rope.rzx | e60ac37dd32da84ba2cacef7aa5100db | record input (jet_set_willy) |
+
+## jillys_farm - `jillys_farm/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 1726ce9df506ad1b589ac574951ecfac | record input (jillys_farm) |
+| editor.rzx | 542a7b86b88cf0304d4bcc2cff39462a | record input (jillys_farm) |
+| editor2.rzx | 694c4de9313371bc46b99a85aa266a13 | record input (jillys_farm) |
+| jillys_farm.256 | 34a22ecc05c805464303e7e0f49db611 | record input (jillys_farm) |
+| jillys_farm.tap | 86a5e1dc43e4cfe45582e91eb7cd1cf3 | record input (jillys_farm) |
+| jillys_farm.z80 | 34e23d4a382e4187de49eb77a33a4758 | Derived start state: Jilly's Farm Volume 1 - SokoBAArn! (2017)(Bob's Stuff).tap (MD5 86a5e1dc) loaded by SkoolKit's tap2sna to the game's USR 33280 (games/jilly |
+| jillys_farm_loading.scr | 8a2b35914b9d038f27443578bb999475 | record input (jillys_farm) |
+| jillys_farm_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (jillys_farm) |
+| levels.rzx | dd7c9e3e8cce92d03396bb1008f4b6b4 | record input (jillys_farm) |
