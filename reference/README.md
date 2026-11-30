@@ -1151,3 +1151,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | heartR_6.rzx | 43916e9acc1857033ca5b0418ac7871c | record input (heartland) |
 | heart_h1.rzx | 0a9d5e28d8f7981521fdbf5952eab281 | record input (heartland) |
 | heartland.z80 | 07bfa8f74d60a53ab64e5b092ffd6cca | record input (heartland) |
+
+## highway_encounter - `highway_encounter/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| HIGHWAY.scr | be406c30814d5149a1b9053be25a8d58 | record input (highway_encounter) |
+| colour-source.256 | f2fb116ed79269c2412f210edc45675f | record input (highway_encounter) |
+| highway_collision_route.rzx | ed4388a5a36721310f21a2b78a8b15b4 | record input (highway_encounter) |
+| highway_continuous1.rzx | e80c9b1f6a3492e62290342e445cebb1 | record input (highway_encounter) |
+| highway_demo.rzx | af345bc576fdd54d4c740a190cdc2c98 | record input (highway_encounter) |
+| highway_encounter.z80 | ecfe7da10ba9aa395ae54c44301be1af | record input (highway_encounter) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (highway_encounter) |
