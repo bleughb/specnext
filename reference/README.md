@@ -914,3 +914,20 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cyclone_scc_aircraft_24500.rzx | c737e6252c1a7a8457263e151b2a4448 | record input (cyclone) |
 | cyclone_scc_crash_17800.rzx | 1e29775cc6df7f289dd2094169a410ba | record input (cyclone) |
 | cyclone_scc_gameover_179500.rzx | 5f792e811ed695461f950e87b30bb567 | record input (cyclone) |
+
+## darkman - `darkman/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| DARKMAN1.RZX | 8080888a7eafb62affbc686ee4d10bb9 | record input (darkman) |
+| DARKMAN1_start.z80 | 506154677af3a61237ce3cfc10bdefe5 | record input (darkman) |
+| DARKMAN2.RZX | e9566f76bcb5921ed3219d383353994c | record input (darkman) |
+| DARKMAN2_start.z80 | abf8eae5139664a3efd1a2217a904131 | record input (darkman) |
+| Darkman (1991)(Ocean Software)(128k).pok | 330efabe6806734e3dcf2e31a9904420 | record input (darkman) |
+| Darkman (1991)(Ocean)[128K].tzx | df83ed0c07669720b9a98ec73e0ca2fd | record input (darkman) |
+| Darkman (1991)(Ocean)[128K].z80 | 1d778f5a9691fcf4dbec960078a76d91 | record input (darkman) |
+| Darkman.scr | 41362d2840e91c42a1440549fea3ce4e | record input (darkman) |
+| darkman_tape_start.z80 | 5b736ef022a435976edf069b5cd4e736 | Zero-filled 128K start with the relocated BOOT bytes from the original Ocean tape, produced by darkman.tape_start. |
+| darkman_type10.rzx | e29e3ff3489e08f6af0a98d806d38092 | Level 5 directed type-10 figure recording. Sprite experiment only. |
+| level3_reset_contact.rzx | 25ecf5ef3635beb4e6aae6a0733cd499 | record input (darkman) |
+| target_level2_contact.rzx | c43e53f112f7072202e695d809da71a8 | record input (darkman) |
