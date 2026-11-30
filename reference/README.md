@@ -1054,3 +1054,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | w1full.rzx | 79fa16a66c92698910c0b99130538917 | record input (game_over) |
 | w2full.rzx | 2f664cc96b00ddf3dac224aaa6016d84 | record input (game_over) |
 | walk.rzx | 7c319ec6ee3650814f7500ebd44c009a | record input (game_over) |
+
+## gauntlet, gauntlet_tape - `gauntlet/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Gauntlet (1986)(US Gold)(Side A).tzx | 51cc150a2cf4db091f61764d1156110e | record input (gauntlet_tape) |
+| Gauntlet (1986)(US Gold)(Side B).tzx | 2c64dd178f2dab735f002f066cdba2ca | record input (gauntlet_tape) |
+| gauntlet_colours.json | fde153bd0cc9b6f875b6e9fabc2f45a1 | record input (gauntlet) |
+| gauntlet_p1.rzx | d233f99220810698919fea1125b3c21f | record input (gauntlet) |
+| gauntlet_p1.z80 | b665f16dee469ee766a4ebccdccc03f6 | The rzxarchive's recording of the tape's first level block (Gauntlet RZX/Loading Blocks/1.rzx, SPIN 0.5, a 128K snapshot inside), cut at frame 1501: level 1 in  |
+| gauntlet_start.rzx | cdc7deee85d5d1f91042c2ddf2e76600 | record input (gauntlet_tape) |
+| gauntlet_start.z80 | 596acf039452f18c2b052671886279bf | The rzxarchive's Main Title.rzx (a 128K snapshot inside: the tape's front end loaded, the main game not yet), cut at frame 72: its "stop tape and press space" a |
