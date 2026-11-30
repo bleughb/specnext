@@ -821,3 +821,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | Chuckie_Egg.rzx | 7697943d44c33dbef1c073332e36dfc0 | record input (chuckie_egg) |
+
+## cobra - `cobra/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cobra.z80 | 0268fb4d76200708849269c9747b65ff | record input (cobra) |
+| cobra_colour_all.rzx | 03fd4a0c9201a852cec29cf71f2d6553 | record input (cobra) |
+| cobra_colour_lives.rzx | fc88a7c3a48ca12986a21665c01c67dc | record input (cobra) |
+| cobra_colour_nocheat.rzx | 9fca29663b99a44dd2422312d58a6ae1 | record input (cobra) |
+| cobra_mono_all.rzx | 91a9635ae07cfcda15f69c22e476cd78 | record input (cobra) |
