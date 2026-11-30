@@ -618,3 +618,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | arc_over.rzx | 0cbcb9da51f767a3d547dc86a6fac9d3 | record input (arc_of_yesod) |
 | arc_s1.rzx | 4b0c817392bf743abaaadd51ba7fd5cd | record input (arc_of_yesod) |
 | arc_tele.rzx | 13caed59a7255a053ea180163401f847 | record input (arc_of_yesod) |
+
+## arkanoid - `arkanoid/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| ark_demo.rzx | 5ba0bf290c272fd55e57032e7467c50c | record input (arkanoid) |
+| ark_doh.rzx | 8f7d1ae2e48fb0b975182ae3bb1f9818 | record input (arkanoid) |
+| ark_play.rzx | 4c610277d707d4cfb9c05a794cd33abf | record input (arkanoid) |
+| ark_r17.rzx | c997392952e94f2868165f454afce5ce | record input (arkanoid) |
+| ark_r25.rzx | f708f9983888ef93d09233e0ae450071 | record input (arkanoid) |
+| ark_r9.rzx | c0daeb93d809f1ab1bc146f6794da5b0 | record input (arkanoid) |
+| arkanoid.z80 | 1f0faef52a701cfc9434e2745ccb7fc2 | record input (arkanoid) |
