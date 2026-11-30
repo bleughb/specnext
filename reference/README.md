@@ -1944,3 +1944,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | sb_rooms.rzx | d310eab6833d29d1fe365b375e6c759c | record input (stormbringer) |
 | sb_walk.rzx | 7e44da58174ed219553e701ffe78d4c1 | record input (stormbringer) |
 | stormbringer.z80 | d462589b7b7e63cb7e958323d00d165a | Stormbringer (1987)(Mastertronic Added Dimension)[128K][Magic Knight 4].z80 from the archive: title menu, 7FFD 0x10. |
+
+## super_tank_simulator - `super_tank_simulator/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Super Tank Simulator (1989)(Code Masters Ltd).pok | 77638ddbf4fbe3d6c925b8c83e95ce9f | record input (super_tank_simulator) |
+| Super Tank Simulator (1989)(Codemasters).tap | 3ae7b167f53fc2e0e2bd45bb48cbd5d0 | record input (super_tank_simulator) |
+| super_tank_simulator-bot.rzx | 6ae0d00c92975fce993f29ff00adb65e | record input (super_tank_simulator) |
+| super_tank_simulator-loaded.z80 | 99470652edf60d1fa4afcec9cd02bd82 | record input (super_tank_simulator) |
+| super_tank_simulator-start.z80 | 4043b03c0cd83a6efc95f597393f4873 | the patch's start state: tap2sna.py --tape-stop 5 --start 24576 on the TOSEC TZX (the tape's 62-byte loader at 0x6000; BASIC and system variables, no game code) |
+| super_tank_simulator_loading.scr | 6148a66b5d9c16a4087d4ee69ad1a279 | record input (super_tank_simulator) |
