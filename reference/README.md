@@ -1507,3 +1507,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | page_pharaoh_loading.scr | 93efbf5304ce3397d0cf0c684c16ea37 | record input (page_pharaoh) |
 | page_pharaoh_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (page_pharaoh) |
 | rooms.rzx | 3687d0a1a810a7a453a29fe04df4eee0 | record input (page_pharaoh) |
+
+## pentagram - `pentagram/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| pentagram.tap | 25a607235780039bd2133f2801a1501a | record input (pentagram) |
+| pentagram.z80 | 75b969b9da612b72c7780e11a862dbdd | record input (pentagram) |
+| play-26.rzx | de93ba0cff3012c1f09dc279ace8589b | record input (pentagram) |
