@@ -2165,3 +2165,69 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ciscoheat4.rzx | df8b2f38c4d762a8a54828576230c9bf | recording (the RZX archive) |
 | ciscoheat5.rzx | 2a083d71a982fe613e66241403101ca0 | recording (the RZX archive) |
 | ciscoheat_end.rzx | 89d0e14c890da441c8541fb0685e8dc5 | recording (the RZX archive) |
+
+## herberts_dummy_run - `herberts_dummy_run/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Herbert's Dummy Run (1985)(Mikro-Gen).z80 | b5570016396fc2ec823da33a2a095ba3 | TOSEC Herbert's Dummy Run (1985)(Mikro-Gen).z80, the target of the published nxc 1.5 |
+| herbert_loading.scr | 9cf7ce8c786899f9aff11745d6c4a3fe | record input (herberts_dummy_run) |
+
+## jetpac - `jetpac/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (jetpac) |
+
+## kosmos - `kosmos/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Kosmos (1989)(Atlantis).tap | 0659cf9de38630962d0cb45fb3db77ab | record input (kosmos) |
+| Kosmos (1989)(Atlantis).tzx | 259d90d83b30a590f4c2e969f988e232 | record input (kosmos) |
+| Kosmos (1989)(Atlantis).z80 | 4065615456fa92b7f5eb0372828cfa00 | record input (kosmos) |
+| Kosmos (1989)(Atlantis)[a].tap | 07d6f420979a917f291f0b83dbd794fe | record input (kosmos) |
+| Kosmos (1989)(Atlantis)[a].z80 | fc23e88a05b8df159941a062ed3e6530 | record input (kosmos) |
+
+## match_day - `match_day/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (match_day) |
+
+## metabolis - `metabolis/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Metabolis (1985)(Gremlin Graphics Software).pok | 2b2405862cca23f8aee6ca0921e0efd9 | record input (metabolis) |
+| Metabolis (1985)(Gremlin Graphics Software).tap | 847624804c9cd25ef7fc5e8c901fd722 | record input (metabolis) |
+| Metabolis (1985)(Gremlin Graphics Software).z80 | 3ed7616a0f06647a0a97e0027291d897 | TOSEC Metabolis (1985)(Gremlin Graphics Software).z80, the target of the published nxc 1.0 (its IM 1 stack returns to the title wipe at E8A9) |
+| metabolis-attract.rzx | b7f5d60529229c1b24f7d6779946888e | record input (metabolis) |
+| metabolis-contact-start.z80 | 388268db8d2de934ef939ad0caa1d17d | record input (metabolis) |
+| metabolis-contact.rzx | 1a500c69e65d76eb158b96d2322d2b09 | record input (metabolis) |
+| metabolis-pickup-start.z80 | bd119febce7f3dec3258ef0b360e40ac | record input (metabolis) |
+| metabolis-pickup.rzx | eea1b47321b161a9ff62cb539d1133e2 | record input (metabolis) |
+| metabolis-rising-start.z80 | 8e16208fd9667a5978156884c91b9eb2 | record input (metabolis) |
+| metabolis-rising.rzx | 112b3a1341373e156d981d941656a137 | record input (metabolis) |
+| metabolis-rzx-start.z80 | 2e60d9c35a83857a4d6c0781522954e5 | record input (metabolis) |
+| metabolis-title-start.z80 | 84dc18c09112b2b5ea0b0c41d9b91800 | record input (metabolis) |
+| metabolis-wizard-exit-start.z80 | b103942ff2ef0f249990e093839dec87 | record input (metabolis) |
+| metabolis-wizard-exit.rzx | c1485b5f7dc1100d7aa25f469b119a56 | record input (metabolis) |
+| metabolis.rzx | cf63bd37e8b6e3e3eeac42ed31528849 | record input (metabolis) |
+| metabolis.scr | 2aa792ea0cd7ab9e16cd47402caf48db | record input (metabolis) |
+
+## quazatron - `quazatron/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Quazatron (1986)(Hewson Consultants)[aka Ziggurat].z80 | ac51eb58af87fdac9c0c7077db98c90a | TOSEC Quazatron (1986)(Hewson Consultants)[aka Ziggurat].z80 at CONTROL SELECTION, the target of the published nxc 1.5 |
+| quazatron-b1.rzx | bb9741aaba7a874699c6ea60e160b743 | record input (quazatron) |
+| quazatron-b2.rzx | c536eb67a0b6c3d06545cdae3468621d | record input (quazatron) |
+| quazatron-c1.rzx | 50337166a31d83c806304a95b98ae48d | record input (quazatron) |
+| quazatron-d1.rzx | dd231867886ffd979b3a605b59375f8b | record input (quazatron) |
+| quazatron-r6.rzx | ea43f892ec385f2e22460c60b55a0272 | record input (quazatron) |
+| quazatron-r7.rzx | 4190c2d786819c6f23d803f8b28fcc19 | record input (quazatron) |
+| quazatron-r8.rzx | c6a31d30152bb416ae02667c8e754380 | record input (quazatron) |
+| quazatron-t5.rzx | 1de474dcd3a66fc7062e653f03b40700 | record input (quazatron) |
+| quazatron-u2.rzx | fd342b75a76c60bd8f9bddd506d89309 | record input (quazatron) |
+| quazatron-u3.rzx | 253d5a5b2852fd1a3da5f537ccdbaec2 | record input (quazatron) |
