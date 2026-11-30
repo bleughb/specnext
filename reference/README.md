@@ -1955,3 +1955,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | super_tank_simulator-loaded.z80 | 99470652edf60d1fa4afcec9cd02bd82 | record input (super_tank_simulator) |
 | super_tank_simulator-start.z80 | 4043b03c0cd83a6efc95f597393f4873 | the patch's start state: tap2sna.py --tape-stop 5 --start 24576 on the TOSEC TZX (the tape's 62-byte loader at 0x6000; BASIC and system variables, no game code) |
 | super_tank_simulator_loading.scr | 6148a66b5d9c16a4087d4ee69ad1a279 | record input (super_tank_simulator) |
+
+## target_renegade - `target_renegade/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Renegade_II_Target_Renegade_1988_Imagine_Software_128K.rzx | 464d4eeaa005e2d16fb1d65737325285 | record input (target_renegade) |
+| target_renegade_enhanced.json | 95c08b333064b3321f518ad2c111fb54 | record input (target_renegade) |
+| target_renegade_loading.scr | 18681406b9972e6adb5abca58dd42f6c | record input (target_renegade) |
