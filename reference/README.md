@@ -662,3 +662,16 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | t.rzx | c289ea58d3462e6f036a89217c676be1 | record input (atic_atac) |
 | walk1.rzx | 7775e035f5ba77dfe1339dabe5a1fa82 | record input (atic_atac) |
 | walk2.rzx | 9915aed994a27fc36e8cd37c37614d2b | record input (atic_atac) |
+
+## atom_ant - `atom_ant/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| atom_ant.256 | 057fea528187ea2d518e77fd7b146aaa | record input (atom_ant) |
+| atom_ant.tap | 404e992b4edceb10ef8fae9dfaac364b | record input (atom_ant) |
+| atom_ant.z80 | 2ae624d49075367226a59766c860ea21 | Derived start state: Atom Ant (1990)(Hi-Tec)(48K-128K).tap (MD5 404e992b) loaded on a 128K machine and stopped at 9FF4, the game's own start once the AY music b |
+| atom_ant_loading.scr | 9f8b3417ce05f83346309e643bb58536 | record input (atom_ant) |
+| atom_ant_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (atom_ant) |
+| atom_ant_panel.bin | b8fc47099bb732034ec47e346ad29371 | record input (atom_ant) |
+| k1.rzx | df71849a88441ad93352ef77b126df8a | record input (atom_ant) |
+| k2.rzx | 191fb968108fb2d690ee83341aac85a0 | record input (atom_ant) |
