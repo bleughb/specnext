@@ -874,3 +874,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | crystal_kingdom_dizzy.pok | f937815ebbbe2e0baeabfa99a959235b | not a recording: the cheats in the .nxc, each checked against this release's code |
+
+## cybernoid - `cybernoid/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cybernoid - The Fighting Machine (1988)(Hewson Consultants)(128K).z80 | 92ad5a23acfe06f0756ae2d503ab31cc | record input (cybernoid) |
+| death-restart-128.rzx | 656f7319057a13e7e2dc1abfcfc9d81c | record input (cybernoid) |
+| level0-128.rzx | b05a7755c8c4d028a6637f441a345148 | record input (cybernoid) |
+| level1-128.rzx | ecf355bb31773207e3a2f2356d0214b0 | record input (cybernoid) |
+| level2-128.rzx | 7b3b4629b7ccd457566e405d3d985816 | record input (cybernoid) |
