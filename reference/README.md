@@ -1454,3 +1454,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | northstar-idle.rzx | c700f851d66d880adeb6874f3c3c5dd1 | record input (north_star) |
 | northstar.rzx | d5bed9b4f4539833ef2d5c110601d94d | record input (north_star) |
 | overspec-classic.zip | 5adea428b827b5caaea31e498a64571b | record input (north_star) |
+
+## olli_and_lissa - `olli_and_lissa/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| olli_and_lissa.z80 | 5967a2ea00bd0ff5cea81778fb72eb0e | The 128K snapshot inside the rzxarchive's "Olli and Lissa no rollback" recording: the 48K game at its title. The tape: Olli & Lissa - The Ghost of Shilmoore Cas |
+| olli_and_lissa_colours.json | f1109b8b68531fe0a147dd82056711cd | record input (olli_and_lissa) |
+| olli_b.rzx | 857d39bc31e399802f621899de3fe4d4 | record input (olli_and_lissa) |
+| olli_nr.rzx | 0818d6537491133ee3dd59fa2f7961a3 | record input (olli_and_lissa) |
