@@ -1236,3 +1236,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | jack_the_nipper_2.pok | 3fa5c8d8a023a216fc5f89a93fdb680f | the cheats checked against the code: Infinite lives 43251 = 0, Infinite ammo 38306 = 0 (the archive's); Immunity 43219 = 201 (ours: RET after the death routine  |
 | jack_the_nipper_2.z80 | 6f5d708c439f3356a930ea4f176a0c8f | TOSEC Jack the Nipper II - In Coconut Capers (1987)(Gremlin Graphics Software)[a].z80: 48K, in game |
 | jacknipper2.rzx | 5b8cd64db568ec3bccd77e7efbacd6b9 | record input (jack_the_nipper_2) |
+
+## jet_set_willy - `jet_set_willy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| jet_set_willy.z80 | a4963e747af1145fe0f2710da592abc6 | record input (jet_set_willy) |
+| jsw_idle.rzx | 35c93f0bfb094dcead7eda7a5374cb05 | record input (jet_set_willy) |
+| jsw_play1.rzx | cb89e62430891efa2291e2cc3ef37d0c | record input (jet_set_willy) |
+| jsw_rope.rzx | e60ac37dd32da84ba2cacef7aa5100db | record input (jet_set_willy) |
