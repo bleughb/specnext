@@ -953,3 +953,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | dynamite_dan.z80 | 3470d12b21edb24d6b665dfac5e8d84d | record input (dynamite_dan) |
 | n1.rzx | 55dd68308812cf2490e6e15330e81b79 | record input (dynamite_dan) |
 | t1.rzx | f11c4b5902bfd78eb20b7515db1d9d29 | record input (dynamite_dan) |
+
+## dynamite_dan_2 - `dynamite_dan_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dynamite Dan II - Dr. Blitzen and the Islands of Arcanum (1986)(Mirrorsoft).tzx | c9485e5da096085181c8a7b77e6c0d39 | not a recording: the TOSEC tape, the .nxc target (TAP1 from it with dynamite_dan_2.z80 as the start; the loading picture at offset 652) |
+| dynamite_dan_2.pok | a24210c43bf12f2f11b835b4146825a9 | the archive .pok (12 entries), each checked against this release's code (games/dynamite_dan_2.md Cheats) |
+| dynamite_dan_2.rzx | 5843f6b67ce96762d15b4420d0136506 | record input (dynamite_dan_2) |
+| dynamite_dan_2.z80 | f2e0362acd3fc5df433c4de7c80ece22 | dynamitedan2-start.z80: the title, PC in the ROM BEEPER called by the game's sound player; the TOSEC TZX's code block in 38,893 of 38,910 bytes (the other 17 ar |
+| dynamite_dan_2_nxc.pok | 921557f0d3ef03d99af894684d57edcb | not a recording: the 8 menu cheats with their original bytes (5 archive entries as published, 2 replaced by targeted jumps, Super jump new) |
