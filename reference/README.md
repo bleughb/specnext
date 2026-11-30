@@ -1010,3 +1010,23 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | fk_s1.rzx | 25f65d59dbc2da108f436471ae8a4651 | record input (finders_keepers) |
 | fk_s2.rzx | eee69339117239f63d25eed54cdc8b31 | record input (finders_keepers) |
 | fk_s3.rzx | 221cac9f20119f7f401b8fee6e911599 | record input (finders_keepers) |
+
+## firelord - `firelord/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| FIRELORDENDING1.RZX | e9518e7ceafdaecf5d638f2b0001648b | record input (firelord) |
+| FIRELORDENDING2.RZX | 5a4b805b81f727961beb5856029f37b7 | record input (firelord) |
+| FIRELORD_FIRST.RZX | a7c8487af6472e9c8d2839203e94acd5 | record input (firelord) |
+| Firelord (1986)(Hewson Consultants).pok | 28bfad581eab1a5480308926daff50b6 | record input (firelord) |
+| Firelord (1986)(Hewson Consultants).tap | b4a945e13e2f86e29bc523428820fc66 | record input (firelord) |
+| Firelord (1986)(Hewson Consultants).z80 | 2c034bd9fe180798fb26fcfca3da0c18 | record input (firelord) |
+| firelord-candidates.pok | aefe04e6c3622704cdfceb90311c1827 | record input (firelord) |
+| firelord-charm-hint.rzx | 96809b6122c3d7a40c4b0a978ae6cd7e | record input (firelord) |
+| firelord-magic-place.rzx | 7b9e91124bcd4ea7d270d344c4c3686f | record input (firelord) |
+| firelord-tape-play.rzx | f6b3d4febce3061ba52bc3cccf5cc17d | record input (firelord) |
+| firelord-tape-start.z80 | e5d6ace5bf589a84ad8af4fce195302a | record input (firelord) |
+| firelord-trial-play.rzx | 9709eabdb3f68c480ebf4b0d483155ba | record input (firelord) |
+| firelord-trial.rzx | 8a9e1d1544f468fa60a0712fce8eb587 | record input (firelord) |
+| firelord.scr | 1250ad77d50b6ba1f601d4d431b438aa | record input (firelord) |
+| firelord.z80 | f0286cf8a9ff67e1cf6dbfbfea5a35ac | record input (firelord) |
