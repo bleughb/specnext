@@ -796,6 +796,7 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | Cauldron (1985)(Palace).z80 | d0788bcf0f43328508bba9d1a1d7370d | record input (cauldron) |
 | cauldron.rzx | 6974898953de6e279369a77d796407ea | record input (cauldron) |
+| cauldron_loading.scr | bcf80ab6873551cbf934e7610eed6c3a | record input (cauldron v11/v14 reworks): the tape's loading screen, bytes 158-7069 of TOSEC Cauldron (1985)(Palace)(Side A)[m tzxtools].tap |
 
 ## cauldron_2 - `cauldron_2/` (files the toolkit record names, added 2026-11-30)
 
