@@ -796,3 +796,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | Cauldron (1985)(Palace).z80 | d0788bcf0f43328508bba9d1a1d7370d | record input (cauldron) |
 | cauldron.rzx | 6974898953de6e279369a77d796407ea | record input (cauldron) |
+
+## cauldron_2 - `cauldron_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cauldron II - The Pumpkin Strikes Back (1986)(Palace Software).pok | e25bbd120977edc7129a14731990aa7b | record input (cauldron_2) |
+| Cauldron II - The Pumpkin Strikes Back (1986)(Palace Software).tap | 96a4417aac819d1c40b4ee70280fc506 | record input (cauldron_2) |
+| cauldron2-gameover.rzx | 35c33c1943893580700807fbdfbd1eef | record input (cauldron_2) |
+| cauldron2-play.rzx | 2f95c1656fa5f1af6f10657ec263d7d0 | record input (cauldron_2) |
+| cauldron2-start.z80 | 8c6aaadb35bb9811ea5ecf0a4d4325bf | cauldron2.rzx's start state (the title, IM 2): the game body equals the TOSEC Palace TAP's headerless block; 42 game bytes are run-time state, carried by the .n |
+| cauldron2.rzx | af6ab07c3967fd824266bb497c59ad94 | record input (cauldron_2) |
