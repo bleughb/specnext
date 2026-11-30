@@ -1126,3 +1126,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | head_over_heels_game_over.rzx | 1e4c07e1a6083f9cda747d97aeffd85f | record input (head_over_heels) |
 | head_over_heels_walk.rzx | 08552b0445b2658eb16e50a99e4e0bce | record input (head_over_heels) |
 | palette.bin | d57f9dfbcf2c66931979568b89822155 | record input (head_over_heels) |
+
+## heartbroken - `heartbroken/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Heartbroken (1989)(Atlantis Software).tap | 7d3b5f6c8fefaa84eba29cfb6b1cc2b5 | record input (heartbroken) |
+| contact-start.z80 | 5f07db198d052f30a94915e96872125d | record input (heartbroken) |
+| contact.rzx | 3770ffc116a7d2a5a63e04277e2036cc | record input (heartbroken) |
+| heartbroken-checked.pok | a8ab6b29593c5079bd0cfd6620ad8a13 | record input (heartbroken) |
+| heartbroken.rzx | f211b806481ce52d8acc31d99ea8fb2c | record input (heartbroken) |
+| heartbroken.z80 | eabd89a2fd007bccfd3dddb7aecf558b | record input (heartbroken) |
+| overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (heartbroken) |
