@@ -766,3 +766,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | bruce_lee.z80 | 6e088cc665d1cdbcd32effa061ad6e8e | record input (bruce_lee) |
 | colour-source.256 | eba01279d6c7bf307a28b25782aa2083 | record input (bruce_lee) |
 | source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (bruce_lee) |
+
+## bubbler - `bubbler/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| bubbler.z80 | 85d7841306333321838d372ea8797ff2 | record input (bubbler) |
+| continuous-play.rzx | 284fab24e97cc2e3b7665cf7379a7c34 | record input (bubbler) |
+| next-level-complete-coverage.rzx | 6b77f6cf7d446e9370300e4b2302a885 | record input (bubbler) |
