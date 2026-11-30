@@ -2165,3 +2165,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ciscoheat4.rzx | df8b2f38c4d762a8a54828576230c9bf | recording (the RZX archive) |
 | ciscoheat5.rzx | 2a083d71a982fe613e66241403101ca0 | recording (the RZX archive) |
 | ciscoheat_end.rzx | 89d0e14c890da441c8541fb0685e8dc5 | recording (the RZX archive) |
+
+## herberts_dummy_run - `herberts_dummy_run/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Herbert's Dummy Run (1985)(Mikro-Gen).z80 | b5570016396fc2ec823da33a2a095ba3 | TOSEC Herbert's Dummy Run (1985)(Mikro-Gen).z80, the target of the published nxc 1.5 |
+| herbert_loading.scr | 9cf7ce8c786899f9aff11745d6c4a3fe | record input (herberts_dummy_run) |
