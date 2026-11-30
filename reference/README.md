@@ -1265,3 +1265,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | knight_lore.z80 | af32432ce87b3b094fadfe379f3abe1d | Archive bootstrap of Knight Lore (1984)(Ultimate Play The Game).z80 (MD5 0f2006bf897b786f48e8dd3d68924046); the pilot's work/bootstrap.py reproduces it. |
+
+## knight_tyme - `knight_tyme/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| kt_cmds.rzx | e6477aaaca1122d281ae6b5b24b73c36 | record input (knight_tyme) |
+| kt_over.rzx | 8484e46662805162d6b34a2d2094702a | record input (knight_tyme) |
+| kt_rooms.rzx | c326031537b36a0999f853ea74a59c8f | record input (knight_tyme) |
+| kt_t1.rzx | 71bd4d94e1f66b6c05901e5757e77713 | record input (knight_tyme) |
