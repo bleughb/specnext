@@ -1,0 +1,18 @@
+NUnlimited lives
+M 8 34509 175 53
+Z 8 39974 183 53
+NSurvive empty energy
+Z 8 34984 58 204
+NImmune to fire
+Z 8 39171 58 195
+NKeep weapon shots
+Z 8 38616 0 255
+NKeep barter power
+Z 8 39816 0 252
+NSkip enemy updates
+M 8 42900 201 33
+Z 8 42916 201 50
+NTrade at empty power
+M 8 39552 205 196
+Z 8 39777 24 32
+Y
