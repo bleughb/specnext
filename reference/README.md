@@ -1030,3 +1030,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | firelord-trial.rzx | 8a9e1d1544f468fa60a0712fce8eb587 | record input (firelord) |
 | firelord.scr | 1250ad77d50b6ba1f601d4d431b438aa | record input (firelord) |
 | firelord.z80 | f0286cf8a9ff67e1cf6dbfbfea5a35ac | record input (firelord) |
+
+## flying_shark - `flying_shark/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| deep1.rzx | de807e87a8ebac5b2fb29163894b4b98 | record input (flying_shark) |
+| flying_shark.z80 | c545645a8688f24428492937125fbfcd | Flying Shark (1987)(Firebird).z80, the 48K loader snapshot at its PAUSE 0 with the game packed and the real loading screen shown; the archive has no 128K releas |
+| full1.rzx | 14d881f9e88e7ffc730b0267008fb71c | record input (flying_shark) |
+| s1.rzx | 4a09a43c5417063f204a9fd74c2a7f25 | record input (flying_shark) |
