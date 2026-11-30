@@ -989,3 +989,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | fwd128_walk1.rzx | 2ea8320807e3cf4be249466615a71b70 | record input (fantasy_world_dizzy) |
 | fwd128_walk2.rzx | 0569e9599e83d7d6dfc935e798b88771 | record input (fantasy_world_dizzy) |
 | fwd128_walk3.rzx | 9ac08c47f585a31db23d38964a41057b | record input (fantasy_world_dizzy) |
+
+## father_christmas - `father_christmas/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| deep1.rzx | 6dc6434bc006cb0a9e1f71393e164500 | record input (father_christmas) |
+| father_christmas.z80 | 71dd57b2ece2787dfff915bf3ba50d3f | Official Father Christmas Game, The (1989)(Alternative).z80, the 48K game stopped at its options menu with the tune playing; the archive has no 128K release. |
+| full1.rzx | a26887ce8127e88b95dbc35953feda02 | record input (father_christmas) |
+| full2.rzx | cca35c29a9ef5a1a33ee70bc6248bcb1 | record input (father_christmas) |
+| s1.rzx | 63b831f2689f719a26e0c1e6ca59fe93 | record input (father_christmas) |
