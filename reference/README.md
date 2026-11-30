@@ -1876,3 +1876,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | Smash_TV.rzx | ed4ee1a08ce14101cb7b1246dcdaf040 | record input (smash_tv) |
+
+## solomons_key - `solomons_key/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| sk_d1.rzx | 785be81e3687d020cdc1a19459745729 | record input (solomons_key) |
+| sk_h1.rzx | 1f9641efabdfdd94f46d671ac35e0a70 | record input (solomons_key) |
+| sk_l0.rzx | 39cdc4b5799519a44864bae08f5f70e2 | record input (solomons_key) |
+| sk_l1.rzx | 8c7ff6d9839bdaf55ee00f7e735d4366 | record input (solomons_key) |
+| sk_o1.rzx | f676e9060e332eb628c44c25fb4ebac7 | record input (solomons_key) |
+| sk_x1.rzx | ff23a6db99c0add81afcc68d1a1692b5 | record input (solomons_key) |
+| solomons_key.z80 | 23ee5b2123dbc8a9a5daccbd51db4db0 | record input (solomons_key) |
