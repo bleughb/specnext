@@ -969,3 +969,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | wallyrzx.rzx | 72c7d1f6c99407bc21d892d423e89964 | record input (everyones_a_wally_updated) |
+
+## exolon - `exolon/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| EXOLON.scr | e57f1a46fed24dfb566ff09f95e64a38 | record input (exolon) |
+| colour-source.256 | 7c7348250d324c2a4211236414e1dbd4 | record input (exolon) |
+| exolon.z80 | 87515df87645c4179a9ef90663774c7f | record input (exolon) |
+| exolon_lifecycle.rzx | d1781eec03758e9eb889492761594545 | record input (exolon) |
+| exolon_moving.rzx | 1d0d19f70a770ecf7da7cdb76631f97d | record input (exolon) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (exolon) |
