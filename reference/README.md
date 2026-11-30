@@ -2188,3 +2188,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | Kosmos (1989)(Atlantis).z80 | 4065615456fa92b7f5eb0372828cfa00 | record input (kosmos) |
 | Kosmos (1989)(Atlantis)[a].tap | 07d6f420979a917f291f0b83dbd794fe | record input (kosmos) |
 | Kosmos (1989)(Atlantis)[a].z80 | fc23e88a05b8df159941a062ed3e6530 | record input (kosmos) |
+
+## match_day - `match_day/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (match_day) |
