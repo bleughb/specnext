@@ -1495,3 +1495,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | pm_l5.rzx | 2ec3290fe8eee523604b39450ad51ccf | record input (pac_mania) |
 | pm_lives.rzx | 0112720b53aadc53b750780e96278137 | record input (pac_mania) |
 | pm_rounds.rzx | 47dca4b8476cb9338246abc710c416f7 | record input (pac_mania) |
+
+## page_pharaoh - `page_pharaoh/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | d4bb7e7a3d22930aafcfecc3f0035d17 | record input (page_pharaoh) |
+| page_pharaoh.256 | b1961046825ce0fd1ed45624d58845b7 | record input (page_pharaoh) |
+| page_pharaoh.tap | 5237d25deb5ff67f461c7de61e5d2df3 | record input (page_pharaoh) |
+| page_pharaoh.z80 | 5d884aa2608879727e43589dfba44bb7 | Derived start state: Page and the Curse of the Pharaoh (2015-01-23)(T.D.F. micro-visions)(48K-128K).tap (MD5 5237d25d) loaded by SkoolKit's tap2sna to the game' |
+| page_pharaoh_loading.scr | 93efbf5304ce3397d0cf0c684c16ea37 | record input (page_pharaoh) |
+| page_pharaoh_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (page_pharaoh) |
+| rooms.rzx | 3687d0a1a810a7a453a29fe04df4eee0 | record input (page_pharaoh) |
