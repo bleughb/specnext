@@ -789,3 +789,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cabal.z80 | c6a59faf1619e08b2ae621b04c6b8642 | record input (cabal) |
 | cabal_checked.pok | fb80679f35d217dcca7acf9b82d3e2f4 | record input (cabal) |
 | cabal_loading.scr | 5c1221b6c4d63bf9fa87f0695d159010 | record input (cabal) |
+
+## cauldron - `cauldron/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cauldron (1985)(Palace).z80 | d0788bcf0f43328508bba9d1a1d7370d | record input (cauldron) |
+| cauldron.rzx | 6974898953de6e279369a77d796407ea | record input (cauldron) |
