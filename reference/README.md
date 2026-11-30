@@ -696,3 +696,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | Batman_PAINTING_SPRITES_layout.json | 66d20e72054b3d446517af3998504928 | record input (batman) |
 | batman-target.rzx | dc2777673dee05ec7591157bebdbd97b | record input (batman) |
 | batman1.rzx | 68b2492b14d871ea925ba989d2a88bcd | record input (batman) |
+
+## beyond_the_ice_palace - `beyond_the_ice_palace/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| beyond_the_ice_palace.pok | 8bbdf4702cfaf4ba950e93496fb034b8 | not a recording: the five archive cheats translated to this 128K release (the archive's POK has 48K addresses), for the .nxc |
+| beyond_the_ice_palace.scr | a3b227dd3655d4d4db6ad5960b9c83cb | not a recording: the matching tape's loading screen (6,912 bytes) |
+| beyond_the_ice_palace.z80 | 1c1af4775bc0114f7b94edb7de2d4070 | record input (beyond_the_ice_palace) |
+| death.rzx | 5384195b422d93678a7452119585efd3 | a one-life fixture: explore's state at frame 9,999 with 0x7AC0 = 1 (lives) and 0x7AD1 bit 5 cleared (start invulnerability), to reach death, game over and attra |
+| explore.rzx | cfeb20c2020750571f452ca27c72c4f3 | record input (beyond_the_ice_palace) |
+| intake.rzx | 13acb231b6461b7b1e45f111a631e4af | record input (beyond_the_ice_palace) |
