@@ -1376,3 +1376,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | match_day_2_twin_pause.rzx | a5ea6331f0c93da57422287240369a5e | record input (match_day_2) |
 | matchdy2-start.z80 | 6d127f31304ee4cc720fbcdbc64c873a | not a recording: the stage 0 start (the options menu), the other recordings' start and the atlas source (graphics built, keepers facing as at flag 0xB0AF = 0xFF |
 | matchdy2.rzx | 0a5f59468ee3e15ddebf7259bb3a9a8d | record input (match_day_2) |
+
+## midnight_resistance - `midnight_resistance/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Midnight_Resistance_1990_Ocean_128K.rzx | b75ecd5f60c3ec67fe463a0aa606f6a1 | record input (midnight_resistance) |
+| Midnight_Resistance_1990_Ocean_128K_V2RZX.rzx | 3e0fa52ae2fbf9fbae62cebb70b83190 | record input (midnight_resistance) |
