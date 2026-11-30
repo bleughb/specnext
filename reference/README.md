@@ -1566,3 +1566,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | yolk128_walk1.rzx | c9fbe93155bdbcdd8985057c88638e12 | record input (dizzy6) |
 | yolk128_walk2.rzx | 2310ad59c3765fb38bbeb2fb17705ed2 | record input (dizzy6) |
 | yolk128_walk3.rzx | 2cf991742abda5d53090066658407881 | record input (dizzy6) |
+
+## pssst - `pssst/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (pssst) |
+| pssst.z80 | 6515eb52c5216370de6f1ef2bbcaad4c | TOSEC "Pssst (1983)(Ultimate Play The Game)[a][16K].z80": the 16K game at its menu. The tape: "Pssst (1983)(Ultimate Play The Game)[16K].tzx". |
+| pssst_colours.json | 1c06a618d582446ad15cadb05471f652 | record input (pssst) |
+| pssst_loading.scr | 6a50e4972029d63cea0ebbaf0b287ea0 | record input (pssst) |
+| pssst_m2.rzx | 082ca95560d51b9bf46aa393aae3054c | record input (pssst) |
+| pssst_m3.rzx | 29b61290f011aaa6069378d056f8955f | record input (pssst) |
