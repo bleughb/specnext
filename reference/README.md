@@ -1259,3 +1259,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | jillys_farm_loading.scr | 8a2b35914b9d038f27443578bb999475 | record input (jillys_farm) |
 | jillys_farm_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (jillys_farm) |
 | levels.rzx | dd7c9e3e8cce92d03396bb1008f4b6b4 | record input (jillys_farm) |
+
+## knight_lore - `knight_lore/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| knight_lore.z80 | af32432ce87b3b094fadfe379f3abe1d | Archive bootstrap of Knight Lore (1984)(Ultimate Play The Game).z80 (MD5 0f2006bf897b786f48e8dd3d68924046); the pilot's work/bootstrap.py reproduces it. |
