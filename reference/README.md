@@ -1691,3 +1691,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | nodeath1.rzx | 38bca63dd3e6bc3c4f8fea7c39b750c4 | record input (renegade) |
 | renegade_enhanced_colours.json | 1cdd863a0f86d96b8c7f08492b8298b8 | record input (renegade) |
 | run2.rzx | 005970e558a2623abb33ccdfc9de73c3 | record input (renegade) |
+
+## renegade_3 - `renegade_3/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| renegade3-gameover.rzx | af511c489158450fdb78c021f8dd1840 | record input (renegade_3) |
+| renegade3-timeup.rzx | 6b00e2146e2967b69a6b8d87ecb77d38 | record input (renegade_3) |
+| renegade3.rzx | 738a8107fca790ffe274b54fe074caf1 | record input (renegade_3) |
+| renegade_3.z80 | c74603710b5b034e7b1529249b37c2fe | The recording's own start (renegade3.rzx's embedded snapshot): the menu, PC $6064 inside the interrupt routine; game code and data equal to the SpeedLock 4 and  |
