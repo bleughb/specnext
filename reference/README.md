@@ -1274,3 +1274,21 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | kt_over.rzx | 8484e46662805162d6b34a2d2094702a | record input (knight_tyme) |
 | kt_rooms.rzx | c326031537b36a0999f853ea74a59c8f | record input (knight_tyme) |
 | kt_t1.rzx | 71bd4d94e1f66b6c05901e5757e77713 | record input (knight_tyme) |
+
+## kosmos - `kosmos/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Kosmos (1989)(Atlantis Software).pok | 124d9626a7d2fcd398f330ecd395cff2 | record input (kosmos) |
+| Kosmos (1989)(Atlantis Software).tap | 233daab99713289f0edd132c36a74481 | record input (kosmos) |
+| Kosmos (1989)(Atlantis Software).tzx | 7a0d70c3f3800685944e4ba1fab0603c | record input (kosmos) |
+| Kosmos (1989)(Atlantis Software).z80 | 6a31ea3298d9bd29b14220e631e60811 | record input (kosmos) |
+| checked-trainers.pok | ad23e174924d7c0a6996b6becef0c7c6 | record input (kosmos) |
+| flash.rzx | 19dad2f81957447e717bd31879463dd0 | record input (kosmos) |
+| flash.z80 | 324a587a488e680c57298e7cbe577dd8 | record input (kosmos) |
+| keyboard.rzx | 75995f987c7530b4d5cdc684013e7873 | record input (kosmos) |
+| keyboard.z80 | 0ce0aba1862d673ecc0dd20fea2f442d | record input (kosmos) |
+| kosmos.rzx | add63143106412390bc7d3de3328620e | record input (kosmos) |
+| kosmos.z80 | 1f0cfabc02d5dbc6d6be1a79c54ca442 | record input (kosmos) |
+| loading.scr | 308453ff92b8636d8dd02730d8f364b0 | record input (kosmos) |
+| overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (kosmos) |
