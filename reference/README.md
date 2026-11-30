@@ -1718,3 +1718,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | Road Runner and Wile E. Coyote (1991)(Hi-Tec Software)[48-128K].tzx | 06239d172b509dce5c78598a7c63ccd6 | record input (road_runner) |
 | roadrunner.rzx | 1bf2616b97949464c54be40a989b929c | record input (road_runner) |
 | rzx-start-128.z80 | bda2300cc779e088be051c2f51f63500 | record input (road_runner) |
+
+## robin_of_the_wood - `robin_of_the_wood/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| bishop_coverage.rzx | 3b921e8e5ab438ab69ec93098892026f | record input (robin_of_the_wood) |
+| journey.rzx | 93d58083a376957125e91e79bccc4f34 | record input (robin_of_the_wood) |
+| lifecycle.rzx | 75f96b83b74dc4843ebea025ab121ab8 | record input (robin_of_the_wood) |
