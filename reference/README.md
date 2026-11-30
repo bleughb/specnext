@@ -1463,3 +1463,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | olli_and_lissa_colours.json | f1109b8b68531fe0a147dd82056711cd | record input (olli_and_lissa) |
 | olli_b.rzx | 857d39bc31e399802f621899de3fe4d4 | record input (olli_and_lissa) |
 | olli_nr.rzx | 0818d6537491133ee3dd59fa2f7961a3 | record input (olli_and_lissa) |
+
+## olli_and_lissa_2 - `olli_and_lissa_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| olli2.rzx | f765882a8dc52ce0c360d8df354f1a6b | record input (olli_and_lissa_2) |
+| olli_and_lissa_2.z80 | 27523b55f786a871ba4bf7fae1be255a | The recording's own snapshot: the 48K game at its title menu, two bytes (no code) from TOSEC "Olli & Lissa II - Halloween (1987)(Silverbird Software).z80". The  |
+| olli_and_lissa_2_colours.json | 9b5c1ac329cf4761fe4296f48b4b5b77 | record input (olli_and_lissa_2) |
