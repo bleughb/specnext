@@ -1039,3 +1039,18 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | flying_shark.z80 | c545645a8688f24428492937125fbfcd | Flying Shark (1987)(Firebird).z80, the 48K loader snapshot at its PAUSE 0 with the game packed and the real loading screen shown; the archive has no 128K releas |
 | full1.rzx | 14d881f9e88e7ffc730b0267008fb71c | record input (flying_shark) |
 | s1.rzx | 4a09a43c5417063f204a9fd74c2a7f25 | record input (flying_shark) |
+
+## game_over - `game_over/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Game Over (Part 1) (English).256 | a09c38625d29b755c1234700943bf703 | record input (game_over) |
+| Game Over (Part 2) (English).256 | e15865a5b8ea0fab3c56ddc43effc1af | record input (game_over) |
+| game_over.z80 | e1c2ff3cfbd4f6f5a84034d57b666acf | Game Over (1987)(Imagine)(128K)[re-release].z80, the 128K re-release: both worlds in one snapshot, AY music. |
+| game_over_loading.scr | 3cdb0cbbd8b15c7eae4c3d52b7f6b4b5 | record input (game_over) |
+| play.rzx | 357694c819a45c29cca70a957d9ffb7a | record input (game_over) |
+| unlock.rzx | 8cad9cc1ca0e9718679b8df8874f5f2b | record input (game_over) |
+| w1b.rzx | 03f2ef0dad9137d1d90c091742b966de | record input (game_over) |
+| w1full.rzx | 79fa16a66c92698910c0b99130538917 | record input (game_over) |
+| w2full.rzx | 2f664cc96b00ddf3dac224aaa6016d84 | record input (game_over) |
+| walk.rzx | 7c319ec6ee3650814f7500ebd44c009a | record input (game_over) |
