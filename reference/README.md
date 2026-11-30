@@ -2056,3 +2056,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | tranz_am_loading.scr | dc7bc0fdb5722ba7e2015cf65d08bcf7 | record input (tranz_am) |
 | tranz_am_m2.rzx | d67376ef04f97ec5a92513f94fd322c1 | record input (tranz_am) |
 | tranz_am_m3.rzx | 888777678088e221c3082ea1b7d1f8bb | record input (tranz_am) |
+
+## crystal_kingdom_dizzy, treasure_island_dizzy - `treasure_island_dizzy/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| DIZZY2.scr | 91b2df45ff454c507e7563f66fa6a29b | record input (treasure_island_dizzy) |
+| Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(128K).z80 | db6ccbeb2f9c601476efab3cfd28b131 | record input (treasure_island_dizzy) |
+| colour-source.256 | c052161bad97f56f6bd952c8012f10e9 | record input (crystal_kingdom_dizzy) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (crystal_kingdom_dizzy) |
+| tid128_room_route.rzx | faed5ab14cc5190967836607d374768f | record input (treasure_island_dizzy) |
+| tid128_walk1.rzx | 43ccde8a7c7e8dfc83106c3e231b0e8a | record input (treasure_island_dizzy) |
+| tid128_walk2.rzx | b4f0d8e56c6c239d956d119fee62204d | record input (treasure_island_dizzy) |
+| tid128_walk3.rzx | e599381fdc08d9f997f6d7f2534dc489 | record input (treasure_island_dizzy) |
+| tid128_water4.rzx | 8e8f8765f2cb7a0e6de346252133b598 | record input (treasure_island_dizzy) |
