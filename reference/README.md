@@ -683,3 +683,16 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | auf_wiedersehen_monty.pok | 2ac624d13fb1790dbba8b90ad03dccca | not a recording: the archive's five cheats, each checked against the 128K release's code, for the .nxc |
 | auf_wiedersehen_monty.z80 | f9a864d1fec2a17e88d8e3259861182d | the snapshot in aufmonty.rzx, extracted: the verification start (the release targets TOSEC Auf Wiedersehen Monty (1987)(Gremlin Graphics Software)[128K].z80, sa |
 | aufmonty.rzx | 52de68f47777eaaab706b7b547aa79a6 | record input (auf_wiedersehen_monty) |
+
+## batman - `batman/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Batman_PAINTING_SPRITES_painted.png | 006a3d9c4e1677c81ade69fc0b922e6d | record input (batman) |
+| batman-target.pictures | 762f896feb4d51f8d5567b6ab075a9ca | record input (batman) |
+| batman1.pictures | 7583111419417eb072f28a5ebf6f9cca | record input (batman) |
+| Batman (1986)(Ocean Software Ltd).Tap | 371a3d3745f88359e7ac2d712837b591 | record input (batman) |
+| Batman (1986)(Ocean Software Ltd).z80 | af9f1a6fb79c47bdf9a3ac15a5fef9c7 | record input (batman) |
+| Batman_PAINTING_SPRITES_layout.json | 66d20e72054b3d446517af3998504928 | record input (batman) |
+| batman-target.rzx | dc2777673dee05ec7591157bebdbd97b | record input (batman) |
+| batman1.rzx | 68b2492b14d871ea925ba989d2a88bcd | record input (batman) |
