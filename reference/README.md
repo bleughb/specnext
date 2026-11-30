@@ -1292,3 +1292,18 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | kosmos.z80 | 1f0cfabc02d5dbc6d6be1a79c54ca442 | record input (kosmos) |
 | loading.scr | 308453ff92b8636d8dd02730d8f364b0 | record input (kosmos) |
 | overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (kosmos) |
+
+## lode_runner - `lode_runner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| LODERUNN.B00 | e1d2e9e10741069bdc91dd3e8fdf84b5 | record input (lode_runner) |
+| LODERUNN.rzx | d491e25234e137d244121ba656f310c7 | record input (lode_runner) |
+| Lode Runner (1984)(Software Projects)(128K).tzx | 0a3275c42d414200d1bb12a3c653873a | record input (lode_runner) |
+| Lode Runner (1984)(Software Projects)(128K).z80 | 41360f6c33e7a02ca6450881cb385ade | record input (lode_runner) |
+| lr128_lc1.rzx | 79a3a927cc0fc3012e83f53f77d5101d | record input (lode_runner) |
+| lr128_paths1.rzx | 68c2e38d16390e073643b9c5e77637cc | record input (lode_runner) |
+| lr128_trap12.rzx | d2f3b75f743f236a5096ea616b96aea2 | record input (lode_runner) |
+| lr128_trap14.rzx | b77522111ee1ca126d23fffa87bc53b0 | record input (lode_runner) |
+| lr128_trap16.rzx | 50647481fe0ef1ff25a3e80c29dfdc01 | record input (lode_runner) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (lode_runner) |
