@@ -1793,3 +1793,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | r90.rzx | 9dcefc56f7f649cda35fdde22e0e784b | record input (nodes_of_yesod) |
 | r94.rzx | 0ff22e5df4e4af60ae59c6ed6fdab982 | record input (nodes_of_yesod) |
 | w1.rzx | 0e759ba68c9c6d1f4304e4ac8ae8234a | record input (nodes_of_yesod) |
+
+## sabre_wulf - `sabre_wulf/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| sabre_wulf.z80 | d8fb649ba5d8fa086cac43d0cd1c497e | record input (sabre_wulf) |
+| sw_ending.rzx | d1f764a839eb30f6550fa45a1f409518 | record input (sabre_wulf) |
+| sw_nocheat.rzx | 61160ddc364b44c924a4549f4e471f56 | record input (sabre_wulf) |
+| sw_roam1.rzx | b6854ee3d38138bb9464b908b0b42684 | record input (sabre_wulf) |
+| sw_roam2.rzx | 0bd6e245010f778d21e1584fb5e800cd | record input (sabre_wulf) |
+| sw_two.rzx | c9bda75a5ef909f4582774b2ca3a29ca | record input (sabre_wulf) |
