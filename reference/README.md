@@ -1934,3 +1934,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | m4.rzx | d40bf1abe2ddc8274ff226fc338184b3 | record input (starquake) |
 | m5.rzx | 121d358946ced6caab126a9e76510a08 | record input (starquake) |
 | t1.rzx | f65b348e7df3df65685547dff6730351 | record input (starquake) |
+
+## stormbringer - `stormbringer/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| sb_cmds.rzx | 525096004f25556e2f49893121c432b2 | record input (stormbringer) |
+| sb_cmds2.rzx | 48e3a7b130bab341524a0497f3d0a508 | record input (stormbringer) |
+| sb_rooms.rzx | d310eab6833d29d1fe365b375e6c759c | record input (stormbringer) |
+| sb_walk.rzx | 7e44da58174ed219553e701ffe78d4c1 | record input (stormbringer) |
+| stormbringer.z80 | d462589b7b7e63cb7e958323d00d165a | Stormbringer (1987)(Mastertronic Added Dimension)[128K][Magic Knight 4].z80 from the archive: title menu, 7FFD 0x10. |
