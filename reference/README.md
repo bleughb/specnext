@@ -2127,3 +2127,18 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | t25.rzx | 47ffbda181dc3791a887df3d411c93cb | record input (underwurlde) |
 | t26.rzx | 7991879a5c34e5d74a303cbffd317fec | record input (underwurlde) |
 | underwurlde.z80 | 9f2db0ec44da647aa1d7469f1f25ed67 | Derived exact archive bootstrap before USR26610 LDIR; NXC targets the original archive MD5 9a031797ed0cc96a9ec286ed22a32317. work/bootstrap.py reproduces this i |
+
+## wanted_monty_mole - `wanted_monty_mole/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software).pok | d73cc82a028d65513861b279976bbde6 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software).tap | b0e0ce98a04c2372e679698f25fd56e1 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software).z80 | 2435c5b4870ee326f7ebab0de5efa4c2 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole.SCR | cd97095afb65334ee71ab150bb235981 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole.pok | 1a9186a6112976691403565463c4e6eb | record input (wanted_monty_mole) |
+| fall.rzx | 71a93947aa283ed2d48dcd24c2f25624 | record input (wanted_monty_mole) |
+| options.rzx | 68d471680d3ff5514e80c6f956568d99 | record input (wanted_monty_mole) |
+| scripted.rzx | 99b61ddd5d9e5a2acf8f903c1f662d59 | record input (wanted_monty_mole) |
+| wanted.rzx | ce1d095fb60fe61819b4954a49a9e3a2 | record input (wanted_monty_mole) |
+| wantedold.rzx | b000db958867bcd4b873b6cbc18701d1 | record input (wanted_monty_mole) |
