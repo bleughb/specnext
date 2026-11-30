@@ -831,3 +831,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cobra_colour_lives.rzx | fc88a7c3a48ca12986a21665c01c67dc | record input (cobra) |
 | cobra_colour_nocheat.rzx | 9fca29663b99a44dd2422312d58a6ae1 | record input (cobra) |
 | cobra_mono_all.rzx | 91a9635ae07cfcda15f69c22e476cd78 | record input (cobra) |
+
+## comando_quatro - `comando_quatro/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 14fb1848abad9e9b03e3742350ec9397 | record input (comando_quatro) |
+| a2.rzx | b6c3b91d7f6a27c87baa8a3347a6bb15 | record input (comando_quatro) |
+| a3.rzx | 74f732e1946ae22de18da86dad157ad1 | record input (comando_quatro) |
+| comando_quatro.z80 | 47ff99afedc9f0af0030b63d1fa4d098 | Comando Quatro (1989)(Zigurat)(ES).z80, the 48K beeper game; Spanish menu, no English release in the archive. |
+| comando_quatro_loading.scr | d5f1b3bd3e27d3920f8d253883fc6b26 | record input (comando_quatro) |
