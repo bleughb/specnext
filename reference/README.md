@@ -999,3 +999,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | full1.rzx | a26887ce8127e88b95dbc35953feda02 | record input (father_christmas) |
 | full2.rzx | cca35c29a9ef5a1a33ee70bc6248bcb1 | record input (father_christmas) |
 | s1.rzx | 63b831f2689f719a26e0c1e6ca59fe93 | record input (father_christmas) |
+
+## finders_keepers - `finders_keepers/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| finders_keepers.pok | cb3a55627bde8b2732089797e8ecf0cf | not a recording: the cheats in the .nxc, each checked against this release's code |
+| finders_keepers.z80 | 0244e9b61aa18d6a9f1e77d102da1ea9 | TOSEC Finders Keepers (1985)(Mastertronic)[Magic Knight 1].z80, the 48K game (same file) |
+| fk_rooms.rzx | 77b308d34cd1027d4f95f825abd3caba | record input (finders_keepers) |
+| fk_s1.rzx | 25f65d59dbc2da108f436471ae8a4651 | record input (finders_keepers) |
+| fk_s2.rzx | eee69339117239f63d25eed54cdc8b31 | record input (finders_keepers) |
+| fk_s3.rzx | 221cac9f20119f7f401b8fee6e911599 | record input (finders_keepers) |
