@@ -1316,3 +1316,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | p1.rzx | 11d459e3c9bf5c5903e46cce9faaf412 | record input (lunar_jetman) |
 | p2.rzx | 771af9512d0f03138e8abec05440502f | record input (lunar_jetman) |
 | p3.rzx | f2046105a166fe0cfdf8fbc12cc3b681 | record input (lunar_jetman) |
+
+## mad_mix_2 - `mad_mix_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 8b631bfc098fad13291dae5f2bd351df | record input (mad_mix_2) |
+| a2.rzx | ac54b017f88493b810156b31dcdd0a1f | record input (mad_mix_2) |
+| fx1.rzx | 900625afa8063d78dbe2899b4a412ea0 | record input (mad_mix_2) |
+| mad_mix_2.z80 | f5f5262f7a41d3c55408b45878c31d00 | Mad Mix 2 - en el Castillo de los Fantasmas (1990)(Topo Soft)(128K)(ES).z80, the 128K release, AY music. |
+| mad_mix_2_enhanced.bin | d37c129e6ec91774f93ce6a7cfc4f804 | record input (mad_mix_2) |
+| mad_mix_2_loading.scr | c551765e986c0fa8c51b967bee022e58 | record input (mad_mix_2) |
+| stg.rzx | 5313b06c286b8f115e7e871f77d73dcf | record input (mad_mix_2) |
