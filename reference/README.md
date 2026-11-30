@@ -1163,3 +1163,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | highway_demo.rzx | af345bc576fdd54d4c740a190cdc2c98 | record input (highway_encounter) |
 | highway_encounter.z80 | ecfe7da10ba9aa395ae54c44301be1af | record input (highway_encounter) |
 | source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (highway_encounter) |
+
+## hysteria - `hysteria/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Hysteria (1987)(Software Projects).pok | e2ba5d1340766664a68088062ae3a08f | record input (hysteria) |
+| Hysteria (1987)(Software Projects).tap | 7356a290783e96a906d0b6df9e1880bb | record input (hysteria) |
+| Hysteria (1987)(Software Projects).z80 | 744a9304515fb959cc2cc2abdef7eb80 | record input (hysteria) |
+| hysteria-loading.scr | 4bb503bcb4a1c1f5ee5b2492524fd7e8 | record input (hysteria) |
+| hysteria-start.z80 | d498c9919a8350d1f47d7034c0b829fc | record input (hysteria) |
+| hysteria.rzx | 25be58fa3a156f510777efab7cfddba2 | record input (hysteria) |
