@@ -931,3 +931,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | darkman_type10.rzx | e29e3ff3489e08f6af0a98d806d38092 | Level 5 directed type-10 figure recording. Sprite experiment only. |
 | level3_reset_contact.rzx | 25ecf5ef3635beb4e6aae6a0733cd499 | record input (darkman) |
 | target_level2_contact.rzx | c43e53f112f7072202e695d809da71a8 | record input (darkman) |
+
+## dizzy1 - `dizzy_ultimate_cartoon_adventure/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| dizzy1-enhanced-art.json | 2ff3c3c3333cc3590f70f37945114c9b | record input (dizzy1) |
