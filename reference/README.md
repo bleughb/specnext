@@ -600,3 +600,21 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ab_level.rzx | 2d8a91e847f7a29239abfbc377b72200 | record input (altered_beast) |
 | ab_walk.rzx | 5ab87d148e1a091e784683be67c0502b | record input (altered_beast) |
 | altered_beast.z80 | 9df49e056fdf38a2f6da21fc4dfbf34f | record input (altered_beast) |
+
+## arc_of_yesod - `arc_of_yesod/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| arc_a1.rzx | f4b47a0ca10c75e89b5b731b9f6db84f | record input (arc_of_yesod) |
+| arc_a2.rzx | bd662a3bb1848e35a59bb1ef9a8b4f33 | record input (arc_of_yesod) |
+| arc_a3.rzx | 195dbf965ee2bf62ec46327fcbcd169d | record input (arc_of_yesod) |
+| arc_a4.rzx | b371df0b56e022feef713e0062f37ec1 | record input (arc_of_yesod) |
+| arc_a5.rzx | bd634955b38e4e1321bc779ffd6eb391 | record input (arc_of_yesod) |
+| arc_a6.rzx | 437974ffc7af9b4b8ce37fe9b0e0159d | record input (arc_of_yesod) |
+| arc_end.rzx | a3b31139f22237be72982b0e39b91956 | record input (arc_of_yesod) |
+| arc_h1.rzx | fefdd9c8fe7731db11aa8904cb1f13b3 | record input (arc_of_yesod) |
+| arc_of_yesod.z80 | f58236395e737aaa0fac1f8476711ad8 | record input (arc_of_yesod) |
+| arc_of_yesod_loading.scr | 6bd06bf856a433460084f151fc75ebad | record input (arc_of_yesod) |
+| arc_over.rzx | 0cbcb9da51f767a3d547dc86a6fac9d3 | record input (arc_of_yesod) |
+| arc_s1.rzx | 4b0c817392bf743abaaadd51ba7fd5cd | record input (arc_of_yesod) |
+| arc_tele.rzx | 13caed59a7255a053ea180163401f847 | record input (arc_of_yesod) |
