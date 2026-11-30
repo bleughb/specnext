@@ -1103,3 +1103,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | gunfright.tap | 374e052c7b423e12e3d68f701fa2f5e7 | record input (gunfright) |
 | gunfright.z80 | 0cd9e86a2c6c7afa22025f8d593af093 | Gunfright (1985)(Ultimate Play The Game).z80, the original 48K release (stopped in its BASIC loader). |
 | town.rzx | 0846333e993b8d8bc837dc9d4b499a06 | record input (gunfright) |
+
+## gunrunner - `gunrunner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 5ad71428de913c81856e291b68f0f96e | record input (gunrunner) |
+| gunrunner.256 | 63866a2bdf48934940a486c7d5996c9d | record input (gunrunner) |
+| gunrunner.z80 | c9d8ff6b87d413df486a42c988c7079e | Gunrunner (1987)(Hewson Consultants).z80, the 48K game; the published patch's target. |
+| gunrunner_loading.scr | 0e91e97044f364484428d4db07b3db98 | record input (gunrunner) |
+| gunrunner_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (gunrunner) |
+| lv9.rzx | 911a2d343caedcf3bdbc3313f255f1d1 | record input (gunrunner) |
