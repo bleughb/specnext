@@ -2172,3 +2172,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | Herbert's Dummy Run (1985)(Mikro-Gen).z80 | b5570016396fc2ec823da33a2a095ba3 | TOSEC Herbert's Dummy Run (1985)(Mikro-Gen).z80, the target of the published nxc 1.5 |
 | herbert_loading.scr | 9cf7ce8c786899f9aff11745d6c4a3fe | record input (herberts_dummy_run) |
+
+## jetpac - `jetpac/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (jetpac) |
