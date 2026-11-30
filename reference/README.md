@@ -1471,3 +1471,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | olli2.rzx | f765882a8dc52ce0c360d8df354f1a6b | record input (olli_and_lissa_2) |
 | olli_and_lissa_2.z80 | 27523b55f786a871ba4bf7fae1be255a | The recording's own snapshot: the 48K game at its title menu, two bytes (no code) from TOSEC "Olli & Lissa II - Halloween (1987)(Silverbird Software).z80". The  |
 | olli_and_lissa_2_colours.json | 9b5c1ac329cf4761fe4296f48b4b5b77 | record input (olli_and_lissa_2) |
+
+## olli_and_lissa_3 - `olli_and_lissa_3/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| olli3_car1.rzx | b9e89b92d462963268531bbe6ecc13e2 | record input (olli_and_lissa_3) |
+| olli3_car2.rzx | 96dd763d42677115cbdc320675c9e3b9 | record input (olli_and_lissa_3) |
+| olli_and_lissa_3.z80 | ae77b4f151932e0228b99f6a257ea4de | TOSEC "Olli & Lissa III - The Candlelight Adventure (1989)(Codemasters).z80": the 48K game at its title menu. The tape: the same name .tap, MD5 d720d69b. |
+| olli_and_lissa_3_colours.json | 239733df9a921753cd2e137c2c8cfeb1 | record input (olli_and_lissa_3) |
