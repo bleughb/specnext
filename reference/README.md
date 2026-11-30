@@ -945,3 +945,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | Double Dragon (1988)(Mastertronic Plus).tap | 11bdbca5dedd65688699b1a646ccd36c | record input (double_dragon) |
 | double_dragon_start.z80 | 4d0e210215d820b31a5d9f4d2809585f | record input (double_dragon) |
 | doubledragon.rzx | 21993330c5b800a068d06c6cda185ef3 | record input (double_dragon) |
+
+## dynamite_dan - `dynamite_dan/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| dynamite_dan.z80 | 3470d12b21edb24d6b665dfac5e8d84d | record input (dynamite_dan) |
+| n1.rzx | 55dd68308812cf2490e6e15330e81b79 | record input (dynamite_dan) |
+| t1.rzx | f11c4b5902bfd78eb20b7515db1d9d29 | record input (dynamite_dan) |
