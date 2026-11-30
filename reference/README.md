@@ -1412,3 +1412,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | monty_on_the_run.pok | a27db54a2224cf75a8e39405120799f1 | not a recording: the archive's cheats; four in the .nxc, each checked against this release's code |
 | monty_on_the_run.z80 | 0acdc707ef4cf3b4aaf94316bd0f285c | TOSEC Monty on the Run (1985)(Gremlin Graphics Software).z80, the 48K game, as the published patch targets |
 | montyontherun.rzx | 0e5f4e0a37671702741dce80edac3dd5 | record input (monty_on_the_run) |
+
+## nemesis_the_warlock - `nemesis_the_warlock/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| nemesis_the_warlock.rzx | c46e94525128df6f98993f0ebde5c49c | record input (nemesis_the_warlock) |
