@@ -2142,3 +2142,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | scripted.rzx | 99b61ddd5d9e5a2acf8f903c1f662d59 | record input (wanted_monty_mole) |
 | wanted.rzx | ce1d095fb60fe61819b4954a49a9e3a2 | record input (wanted_monty_mole) |
 | wantedold.rzx | b000db958867bcd4b873b6cbc18701d1 | record input (wanted_monty_mole) |
+
+## yie_ar_kung_fu - `yie_ar_kung_fu/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| t1.rzx | 31cbfb60cdc2de6598f6e568b58db19a | record input (yie_ar_kung_fu) |
+| t2.rzx | 9b486fa3ebffc7effccb602d5eb63bf4 | record input (yie_ar_kung_fu) |
+| t3.rzx | 7fd960fd3c8da26737ed5f5a4f136a72 | record input (yie_ar_kung_fu) |
+| yie_ar_kung_fu.pok | e27d85c207ecd80e900aa29ab0562c55 | two archive cheats checked against this release (games/yie_ar_kung_fu.md Cheats) |
+| yie_ar_kung_fu.z80 | 954472db58451ab0183075154cd70169 | 128K edition (7FFD 0x17), from the pilot run |
