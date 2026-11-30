@@ -1552,3 +1552,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | platoon_start.z80 | 6c5cf69d1872d27b62e00b6e5d778eaf | record input (platoon) |
 | status_panel.rzx | 508815428e67c95859a11818373f6f72 | record input (platoon) |
 | tunnel_7c19.rzx | 2982afd3d039e3afc63be836824aa31c | record input (platoon) |
+
+## dizzy6 - `prince_of_the_yolkfolk/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy 6 - Dizzy, Prince of the YolkFolk (1991)(Code Masters)(128K)[a][a][aka Dizzy VI - Prince of the Yolkfolk].z80 | 292c1b1ca9f78dac32045533c9ba5361 | record input (dizzy6) |
+| try1.rzx | 60f0d2157d7da48e3e1b038455ebd9e8 | record input (dizzy6) |
+| try2.rzx | 2bb26be393be7a1117d820513d868667 | record input (dizzy6) |
+| try3.rzx | 285581685fd15c3e096e85999984b245 | record input (dizzy6) |
+| yolk128_mirror1.rzx | 799703ff63220929af245dbbcf75aeea | record input (dizzy6) |
+| yolk128_mirror2.rzx | 08eed9332c80ee1a05c65a9222a33195 | record input (dizzy6) |
+| yolk128_walk1.rzx | c9fbe93155bdbcdd8985057c88638e12 | record input (dizzy6) |
+| yolk128_walk2.rzx | 2310ad59c3765fb38bbeb2fb17705ed2 | record input (dizzy6) |
+| yolk128_walk3.rzx | 2cf991742abda5d53090066658407881 | record input (dizzy6) |
