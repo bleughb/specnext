@@ -589,3 +589,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | alienhighway.rzx | 4df84e71eea8591dfd981b734ce29a7e | record input (alien_highway) |
 | overspec-classic.zip | 265294913904e64c16086e0df149ba02 | record input (alien_highway) |
 | start.z80 | cd9b4a722898c9f31f959b5b2767635f | record input (alien_highway) |
+
+## altered_beast - `altered_beast/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Altered Beast (1988)(Activision).tzx | f0aea482013194f4ec6d3f6ce24a2aa8 | record input (altered_beast) |
+| ab_2p.rzx | 1f0c421180e88a59f8d65f00a79508ee | record input (altered_beast) |
+| ab_first.rzx | 741757929bd0c29f2f8c1673ff2afa52 | record input (altered_beast) |
+| ab_level.rzx | 2d8a91e847f7a29239abfbc377b72200 | record input (altered_beast) |
+| ab_walk.rzx | 5ab87d148e1a091e784683be67c0502b | record input (altered_beast) |
+| altered_beast.z80 | 9df49e056fdf38a2f6da21fc4dfbf34f | record input (altered_beast) |
