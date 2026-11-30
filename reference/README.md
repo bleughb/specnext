@@ -743,3 +743,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | over.rzx | 9b94c738232d24fcc4c8e956afe2337b | record input (booty) |
 | rooms.rzx | cef0d72dfb456e41b47aeb95966a601d | record input (booty) |
 | spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (booty) |
+
+## bravestarr - `bravestarr/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| BraveStarr (1987)(Go!).pok | 700632cb65ce3155ad89d5d68875c30b | record input (bravestarr) |
+| BraveStarr (1987)(Go!).tzx | e390b47e8d6ef140b6536baf862deb95 | record input (bravestarr) |
+| BraveStarr (1987)(Go!)[128K].z80 | 54806bd3eb71452ae2342a5d034ac015 | record input (bravestarr) |
+| bravestarr.rzx | ec73d291688ded0ff9545d02a37548da | record input (bravestarr) |
+| loading.scr | 4362c0b070148efa29c4019d4a4a0d78 | record input (bravestarr) |
+| overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (bravestarr) |
+| start.z80 | 86cb9986114e24cd1f2d4e47d0a467c8 | record input (bravestarr) |
