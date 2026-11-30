@@ -546,3 +546,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | impossamole-level-4.rzx | 9548fee5fa52b53d169ec641c8fa04b2 | level 4 section |
 | impossamole-level-5.rzx | 8f0157c29efeb59636e98baa12245096 | level 5 section |
 | impossamole-gameover.rzx | cb37c4ae69d8458d5aa39d66e93e672e | machine-played: level 1 start, no input until game over, the title with LAST SCORE |
+
+## 3d_stock_car_championship - `3d_stock_car_championship/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| 3d_stock_car_championship.rzx | e1058a0bf7315e2afc953705683c4d8c | record input (3d_stock_car_championship) |
+| 3d_stock_car_championship.z80 | 56f151581bbcada775bb9e180bf4df9d | record input (3d_stock_car_championship) |
