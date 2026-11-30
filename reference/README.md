@@ -1427,3 +1427,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | New Zealand Story, The (1989)(Ocean)(48K-128K).tap | d5f47d90cbfbed45a4da7bf86637dfd3 | record input (new_zealand_story) |
 | New Zealand Story, The (1989)(Ocean)(48K-128K).tzx | b0711e0daa7e1906e641ecfe513a0c7e | record input (new_zealand_story) |
 | new_zealand_story.z80 | 737d576c8cd067fbeded45de1dbc208f | record input (new_zealand_story) |
+
+## nightshade - `nightshade/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | bff8d8a4c819f9714a68c6213d7df88b | record input (nightshade) |
+| a2.rzx | 564cd4d483a8fc4e318a5f55fbc5123e | record input (nightshade) |
+| rec1.rzx | 1917b7f9e3de5f56b96c84d7b216a9c6 | record input (nightshade) |
+| rec2.rzx | 4a8df473b12443ef0a01b6db39fe987e | record input (nightshade) |
