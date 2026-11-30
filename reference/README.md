@@ -1888,3 +1888,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | sk_o1.rzx | f676e9060e332eb628c44c25fb4ebac7 | record input (solomons_key) |
 | sk_x1.rzx | ff23a6db99c0add81afcc68d1a1692b5 | record input (solomons_key) |
 | solomons_key.z80 | 23ee5b2123dbc8a9a5daccbd51db4db0 | record input (solomons_key) |
+
+## space_harrier - `space_harrier/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Space Harrier (1986)(Elite Systems).pok | 590387091d89c33f3c63b14c1761e574 | record input (space_harrier) |
+| Space Harrier (1986)(Elite Systems).tzx | ce9361970e6a05db043656a5baf34022 | record input (space_harrier) |
+| Space Harrier (1986)(Elite Systems).z80 | 016f0165b184de742cd25977efa06bfe | record input (space_harrier) |
+| loading.scr | 61b6ff375cc648d4b36236437597ba1d | record input (space_harrier) |
+| redefine.rzx | 48bcc152959358489a55893b16238623 | record input (space_harrier) |
+| space_harrier.z80 | b4314905f2d391b4a9ffa965a543062d | record input (space_harrier) |
+| spaceharrier.rzx | fdea3c56426094b94c3d259a3c1c3421 | record input (space_harrier) |
