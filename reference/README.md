@@ -1480,3 +1480,18 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | olli3_car2.rzx | 96dd763d42677115cbdc320675c9e3b9 | record input (olli_and_lissa_3) |
 | olli_and_lissa_3.z80 | ae77b4f151932e0228b99f6a257ea4de | TOSEC "Olli & Lissa III - The Candlelight Adventure (1989)(Codemasters).z80": the 48K game at its title menu. The tape: the same name .tap, MD5 d720d69b. |
 | olli_and_lissa_3_colours.json | 239733df9a921753cd2e137c2c8cfeb1 | record input (olli_and_lissa_3) |
+
+## pac_mania - `pac_mania/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| pac_mania.pok | 6cdf764c7aae80aee48fecfe5f7310e9 | not a recording: the five archive cheats, each tested alone on this release, values fixed, for the .nxc |
+| pac_mania.z80 | e9cb908bc86661ff81732665741393cc | record input (pac_mania) |
+| pm_b11.rzx | 8bc6d4b11ea67f4284a0818e35244656 | record input (pac_mania) |
+| pm_b12.rzx | 5d182d4cecc0d468e69052287f872773 | record input (pac_mania) |
+| pm_first.rzx | d1085f0bba37802a4b1209df81fa1801 | record input (pac_mania) |
+| pm_idle.rzx | 3ad2e8684720618ebb49c9a55a703da6 | record input (pac_mania) |
+| pm_l4.rzx | f6ca1e8e257f99a53fdde2da09e4ead9 | record input (pac_mania) |
+| pm_l5.rzx | 2ec3290fe8eee523604b39450ad51ccf | record input (pac_mania) |
+| pm_lives.rzx | 0112720b53aadc53b750780e96278137 | record input (pac_mania) |
+| pm_rounds.rzx | 47dca4b8476cb9338246abc710c416f7 | record input (pac_mania) |
