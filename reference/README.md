@@ -1870,3 +1870,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | simpsons_l4.z80 | e5e2f2ef480f31f602f6574015a27bd8 | The 128K snapshot inside the rzxarchive's recording of level 4 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
 | simpsons_l5.rzx | e6cf1a493bf999eae6b78324eff1ad8c | record input (simpsons_l5) |
 | simpsons_l5.z80 | 7702fa208c2096445f0372c3ad37e833 | The 128K snapshot inside the rzxarchive's recording of level 5 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+
+## smash_tv - `smash_tv/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Smash_TV.rzx | ed4ee1a08ce14101cb7b1246dcdaf040 | record input (smash_tv) |
