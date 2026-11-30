@@ -774,3 +774,18 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | bubbler.z80 | 85d7841306333321838d372ea8797ff2 | record input (bubbler) |
 | continuous-play.rzx | 284fab24e97cc2e3b7665cf7379a7c34 | record input (bubbler) |
 | next-level-complete-coverage.rzx | 6b77f6cf7d446e9370300e4b2302a885 | record input (bubbler) |
+
+## cabal - `cabal/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cabal (1988)(Ocean Software)(128k).pok | 5379d423bb306570999a49c0eb1705ad | record input (cabal) |
+| Cabal (1988)(Ocean)[128K].tap | 76c5e8a03ff562d2c89908b0586e6247 | record input (cabal) |
+| Cabal (1988)(Ocean)[128K].z80 | 567b14cb6be3b9cd0c30bdacbb2be0c0 | record input (cabal) |
+| Cabal - 128k.pok | e4ea9b362792c81c83f2a1e4d8991165 | record input (cabal) |
+| boss-silhouettes.json | d1d934377535098e052ef783688f7f24 | record input (cabal) |
+| cabal-gameover.rzx | ef4b4f7e7a971b6737f0963a33c88f08 | record input (cabal) |
+| cabal.rzx | 5811924f8836d9cb5d4f8ac758a10b4d | record input (cabal) |
+| cabal.z80 | c6a59faf1619e08b2ae621b04c6b8642 | record input (cabal) |
+| cabal_checked.pok | fb80679f35d217dcca7acf9b82d3e2f4 | record input (cabal) |
+| cabal_loading.scr | 5c1221b6c4d63bf9fa87f0695d159010 | record input (cabal) |
