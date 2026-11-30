@@ -1328,3 +1328,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | mad_mix_2_enhanced.bin | d37c129e6ec91774f93ce6a7cfc4f804 | record input (mad_mix_2) |
 | mad_mix_2_loading.scr | c551765e986c0fa8c51b967bee022e58 | record input (mad_mix_2) |
 | stg.rzx | 5313b06c286b8f115e7e871f77d73dcf | record input (mad_mix_2) |
+
+## magicland_dizzy - `magicland_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy 4 - Magicland Dizzy (1990)(Code Masters)(128K).z80 | 7ebfab28186697409f9026b552ccbf84 | record input (magicland_dizzy) |
+| ml128_walk1.rzx | 6b75099b4b6c682d8a5af7008741c751 | record input (magicland_dizzy) |
+| ml128_walk2.rzx | e1b46f7a48c424a87739f834ace862ee | record input (magicland_dizzy) |
+| ml128_walk3.rzx | 577ac3970ed3e1249e299e04969955f8 | record input (magicland_dizzy) |
