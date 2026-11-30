@@ -1852,3 +1852,21 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | w5.rzx | e099139e6de17dfe1adf98ca5ffcf77d | record input (silkworm) |
 | w7.rzx | 8190503b4d272f1b99b2ab57d07c9959 | record input (silkworm) |
 | wend.rzx | bd832e125624f5ab87ed2f2304565452 | record input (silkworm) |
+
+## simpsons_l1, simpsons_l2, simpsons_l3, simpsons_l4, simpsons_l5, simpsons_single - `simpsons/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| simpsons.tap | 8e08c32c3265f6c4a65cf7e5f72b9913 | record input (simpsons_single) |
+| simpsons_colours.json | 7e02d6bd31e57ed5a853eda1341f7738 | record input (simpsons_l1) |
+| simpsons_colours_1_2.json | f1155f494539dea17d6262181e7b6067 | record input (simpsons_single) |
+| simpsons_l1.rzx | 4a00fbb3c2d1a9a9fd4431dec2831d17 | record input (simpsons_l1) |
+| simpsons_l1.z80 | 14ee8b0b105fbf8b58bfeaed03e97a13 | The 128K snapshot inside the rzxarchive's recording of level 1 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l2.rzx | 9d1846297f43207dbad891068f0bdbbb | record input (simpsons_l2) |
+| simpsons_l2.z80 | 158c2124965358c39522f131d680ca55 | The 128K snapshot inside the rzxarchive's recording of level 2 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l3.rzx | 43b1d2f011a34b9cdad4a7321f808d58 | record input (simpsons_l3) |
+| simpsons_l3.z80 | 86666cbdb6b702b83454dd1fb7d041b4 | The 128K snapshot inside the rzxarchive's recording of level 3 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l4.rzx | f1ffac722d96d843926db345e143e811 | record input (simpsons_l4) |
+| simpsons_l4.z80 | e5e2f2ef480f31f602f6574015a27bd8 | The 128K snapshot inside the rzxarchive's recording of level 4 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l5.rzx | e6cf1a493bf999eae6b78324eff1ad8c | record input (simpsons_l5) |
+| simpsons_l5.z80 | 7702fa208c2096445f0372c3ad37e833 | The 128K snapshot inside the rzxarchive's recording of level 5 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
