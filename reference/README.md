@@ -1066,3 +1066,18 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | gauntlet_p1.z80 | b665f16dee469ee766a4ebccdccc03f6 | The rzxarchive's recording of the tape's first level block (Gauntlet RZX/Loading Blocks/1.rzx, SPIN 0.5, a 128K snapshot inside), cut at frame 1501: level 1 in  |
 | gauntlet_start.rzx | cdc7deee85d5d1f91042c2ddf2e76600 | record input (gauntlet_tape) |
 | gauntlet_start.z80 | 596acf039452f18c2b052671886279bf | The rzxarchive's Main Title.rzx (a 128K snapshot inside: the tape's front end loaded, the main game not yet), cut at frame 72: its "stop tape and press space" a |
+
+## ghosts_n_goblins - `ghosts_n_goblins/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| c0.rzx | d084850ff6f30fb556ea20e98fd1fd4d | record input (ghosts_n_goblins) |
+| c10.rzx | 42d602dadef75d3bf5cbd622a965828d | record input (ghosts_n_goblins) |
+| c2.rzx | 68327e074a999bd6743931cbd8300b4d | record input (ghosts_n_goblins) |
+| c4.rzx | 01e8345a498a3d04010da94fe3f727fe | record input (ghosts_n_goblins) |
+| c6.rzx | 73f4c9ac745a18b4cb01757e8368800a | record input (ghosts_n_goblins) |
+| c8.rzx | 8215dbe936fa91f5e4a3d5a07e3e2a20 | record input (ghosts_n_goblins) |
+| ghosts_n_goblins.z80 | 23d69f517506104c36ba429cb2148fa5 | record input (ghosts_n_goblins) |
+| ghosts_n_goblins_loading.scr | 1877b4a11a3d964fc2df2e76bebf8c42 | record input (ghosts_n_goblins) |
+| n1.rzx | 5736dfb21cc73cb00679447f6526094f | record input (ghosts_n_goblins) |
+| n2.rzx | 37fa00cab6a4c003b0ae65f1794e0d91 | record input (ghosts_n_goblins) |
