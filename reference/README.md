@@ -630,3 +630,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ark_r25.rzx | f708f9983888ef93d09233e0ae450071 | record input (arkanoid) |
 | ark_r9.rzx | c0daeb93d809f1ab1bc146f6794da5b0 | record input (arkanoid) |
 | arkanoid.z80 | 1f0faef52a701cfc9434e2745ccb7fc2 | record input (arkanoid) |
+
+## army_moves - `army_moves/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Army Moves (Part 1) (English).256 | cff317d26df3749cc3916b3fc22ac671 | record input (army_moves) |
+| Army Moves (Part 2) (English).256 | b8f4aa91ed6d84333e56dcc94c43a758 | record input (army_moves) |
+| army_moves.z80 | 9c14e2564e3f9956ff6ff973dac77537 | Army Moves (1987)(Imagine)(128K)[re-release].z80, the 128K re-release: both parts in one snapshot, AY music. |
+| army_moves_loading.scr | 288afbcde9dafeb403db600468753e1b | record input (army_moves) |
+| p1cheat.rzx | 8cb9720d9347e5a8598bf0bfe06f94dd | record input (army_moves) |
+| p1full.rzx | e14dea10cd36b6653bbcbcdcaf505774 | record input (army_moves) |
+| p2cheat.rzx | 7f0cb9ad6ab67f6a0e544010625de632 | record input (army_moves) |
+| p2full.rzx | 50b1928e1879dee86850f1767a520332 | record input (army_moves) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (army_moves) |
