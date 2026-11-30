@@ -13,7 +13,7 @@ A missing file or a wrong MD5 stops the tool with a download-and-place message.
 | enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | 65,536 | NextZXOS distribution SD card, `/MACHINES/NEXT/enNextZX.rom` (System/Next distribution from specnext.com, or your own Next's card) | record inputs of cookie, jetpac (rework v11), match_day (reworks v2, v21), pssst, tranz_am (selftest stages it under its canonical name); `NEXCLASH_NEXT_ROM` / `--next-rom` for the ROM model (nextboot) of knight_tyme, lunar_jetman, spellbound_magic_knight, starquake, stormbringer and the verifiers above; `selftest.py --tools` (rom paths) |
 
 Earlier copies at `jetpac/enNextZX.rom` and `match_day/enNextZX.rom` were merged here (2026-11-30).
-Records that still name a per-game path are staged from `_common/` by selftest (same MD5).
+The records of cookie, jetpac, match_day, pssst and tranz_am name `_common/enNextZX.rom`; selftest also stages it from here for any record that still names a per-game copy.
 
 ## Never stored here: download and place
 
