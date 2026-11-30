@@ -904,3 +904,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cyberun_loading.scr | db1abf9689189880fbc7b7bd01f85525 | record input (cyberun) |
 | cyberun_m1.rzx | 3f306f58fc09bb70f939dd50a758f6c1 | record input (cyberun) |
 | cyberun_trainers_checked.pok | 0ba4a9c1b2e239336c44fb0c116094d0 | record input (cyberun) |
+
+## cyclone - `cyclone/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cyclone.rzx | 77010f7b6d806fbe44bf6c5dcfc7bec8 | record input (cyclone) |
+| cyclone_scc_aircraft_167000.rzx | 6044da5a8458ad042f9e0cb55bc5e38d | record input (cyclone) |
+| cyclone_scc_aircraft_24500.rzx | c737e6252c1a7a8457263e151b2a4448 | record input (cyclone) |
+| cyclone_scc_crash_17800.rzx | 1e29775cc6df7f289dd2094169a410ba | record input (cyclone) |
+| cyclone_scc_gameover_179500.rzx | 5f792e811ed695461f950e87b30bb567 | record input (cyclone) |
