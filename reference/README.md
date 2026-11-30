@@ -1710,3 +1710,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | rick1-start.z80 | 9499cb6ba34aae4f4657dd1372f314b7 | the RZX archive recording's own start: 128K, ROM 0, PC 0xFF00 in the IM 2 handler, at the control menu (the code of the TOSEC Firebird release) |
 | rick1.rzx | 49479f2db12f4772e4c8e5f3e919470c | record input (rick_dangerous) |
 | rick_dangerous-checked.pok | dc831cf503270603fa688d827ac1b194 | record input (rick_dangerous) |
+
+## road_runner - `road_runner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Road Runner and Wile E. Coyote (1991)(Hi-Tec Software)[48-128K].tzx | 06239d172b509dce5c78598a7c63ccd6 | record input (road_runner) |
+| roadrunner.rzx | 1bf2616b97949464c54be40a989b929c | record input (road_runner) |
+| rzx-start-128.z80 | bda2300cc779e088be051c2f51f63500 | record input (road_runner) |
