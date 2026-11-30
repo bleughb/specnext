@@ -2045,3 +2045,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | trantor_idle.rzx | 9cc3b62fdbf970c12ff82e9bfd64674e | record input (trantor) |
 | trantor_idle_start.z80 | d4012c40ee4ef6a7d523a25b1fbd8d74 | record input (trantor) |
 | trantor_start.z80 | ac8f34429915e545ad645a649d3f20b9 | record input (trantor) |
+
+## tranz_am - `tranz_am/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (tranz_am) |
+| tranz_am.z80 | 8dc717670aa7fc8817e83e8f63a22f72 | TOSEC "Tranz Am (1983)(Ultimate Play The Game)[a2][16K].z80": the 16K game at its menu. The tape: "Tranz Am (1983)(Ultimate Play The Game)[16K].tzx". |
+| tranz_am_colours.json | 196aa7851e2ad83911e79dd02f83e41c | record input (tranz_am) |
+| tranz_am_loading.scr | dc7bc0fdb5722ba7e2015cf65d08bcf7 | record input (tranz_am) |
+| tranz_am_m2.rzx | d67376ef04f97ec5a92513f94fd322c1 | record input (tranz_am) |
+| tranz_am_m3.rzx | 888777678088e221c3082ea1b7d1f8bb | record input (tranz_am) |
