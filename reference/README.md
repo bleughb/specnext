@@ -2215,3 +2215,19 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | metabolis-wizard-exit.rzx | c1485b5f7dc1100d7aa25f469b119a56 | record input (metabolis) |
 | metabolis.rzx | cf63bd37e8b6e3e3eeac42ed31528849 | record input (metabolis) |
 | metabolis.scr | 2aa792ea0cd7ab9e16cd47402caf48db | record input (metabolis) |
+
+## quazatron - `quazatron/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Quazatron (1986)(Hewson Consultants)[aka Ziggurat].z80 | ac51eb58af87fdac9c0c7077db98c90a | TOSEC Quazatron (1986)(Hewson Consultants)[aka Ziggurat].z80 at CONTROL SELECTION, the target of the published nxc 1.5 |
+| quazatron-b1.rzx | bb9741aaba7a874699c6ea60e160b743 | record input (quazatron) |
+| quazatron-b2.rzx | c536eb67a0b6c3d06545cdae3468621d | record input (quazatron) |
+| quazatron-c1.rzx | 50337166a31d83c806304a95b98ae48d | record input (quazatron) |
+| quazatron-d1.rzx | dd231867886ffd979b3a605b59375f8b | record input (quazatron) |
+| quazatron-r6.rzx | ea43f892ec385f2e22460c60b55a0272 | record input (quazatron) |
+| quazatron-r7.rzx | 4190c2d786819c6f23d803f8b28fcc19 | record input (quazatron) |
+| quazatron-r8.rzx | c6a31d30152bb416ae02667c8e754380 | record input (quazatron) |
+| quazatron-t5.rzx | 1de474dcd3a66fc7062e653f03b40700 | record input (quazatron) |
+| quazatron-u2.rzx | fd342b75a76c60bd8f9bddd506d89309 | record input (quazatron) |
+| quazatron-u3.rzx | 253d5a5b2852fd1a3da5f537ccdbaec2 | record input (quazatron) |
