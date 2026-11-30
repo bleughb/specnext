@@ -1645,3 +1645,23 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | p_s8.rzx | 11089d51c6573016b1778817cda3e049 | record input (pyjamarama) |
 | p_s9.rzx | 4094988c248bc6364692721111ecf05f | record input (pyjamarama) |
 | pyjamarama.z80 | 1ff279754d0730e503816199ac6976f3 | record input (pyjamarama) |
+
+## rainbow, rainbow_z80n - `rainbow_islands/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| leebee_ending.rzx | 85ef7d40191c957abfc7eb473acbb985 | record input (rainbow_z80n) |
+| leebee_r01_island1_round1.rzx | 01b6cca0cbd9f1de98e0193adfa7e46c | record input (rainbow_z80n) |
+| leebee_r04_island1_round4.rzx | 86439299b7d4cb646b8d5cda35c0227f | record input (rainbow_z80n) |
+| leebee_r05_island2_round1.rzx | 84c7f6a887ed2bce611270b71be5f797 | record input (rainbow_z80n) |
+| leebee_r08_island2_round4.rzx | 96694a8f7cb8a361c8de7a35e4111456 | record input (rainbow_z80n) |
+| leebee_r09_island3_round1.rzx | 14ce2388bbe7f8aa6242cbe844e19215 | record input (rainbow_z80n) |
+| leebee_r12_island3_round4.rzx | 1028abfe7b2161ba1b0b1c43d5d448fa | record input (rainbow_z80n) |
+| leebee_r13_island4_round1.rzx | 62a14f85569e8e57b322442b8cf4518f | record input (rainbow_z80n) |
+| leebee_r17_island5_round1.rzx | 87a29f5190cc7b476bc18e1b837102e4 | record input (rainbow_z80n) |
+| leebee_r21_island6_round1.rzx | c3b372bb5c40cf18bae8ed2c7a266b5b | record input (rainbow_z80n) |
+| leebee_r24_island6_round4.rzx | 8cbefcf72c101cf3be7cfad5e052a68b | record input (rainbow_z80n) |
+| leebee_r25_island7_round1.rzx | 63c8919ef45b10edec1fc5e5a748f066 | record input (rainbow_z80n) |
+| leebee_r28_island7_round4.rzx | 06db1242613dd3415ff480b36cf6ea11 | record input (rainbow_z80n) |
+| rainbow.rzx | 55046d1893bba0a4faf314ecd3a9638b | record input (rainbow) |
+| rainbownew.rzx | 47bb2b163a947724c343a2bc1b039458 | record input (rainbow) |
