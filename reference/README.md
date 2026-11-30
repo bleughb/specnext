@@ -1114,3 +1114,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | gunrunner_loading.scr | 0e91e97044f364484428d4db07b3db98 | record input (gunrunner) |
 | gunrunner_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (gunrunner) |
 | lv9.rzx | 911a2d343caedcf3bdbc3313f255f1d1 | record input (gunrunner) |
+
+## head_over_heels - `head_over_heels/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| colours.bin | eccfadb46671eee398b617295c304ad1 | record input (head_over_heels) |
+| head_over_heels.scr | 9ce8b2d53cd49ed8341a39a8de6c2e1c | record input (head_over_heels) |
+| head_over_heels.z80 | 757bbabf443a643cbe376ebfb11baa79 | record input (head_over_heels) |
+| head_over_heels_death.rzx | c7f8d7457c8adbf0a27af9b558b64298 | record input (head_over_heels) |
+| head_over_heels_game_over.rzx | 1e4c07e1a6083f9cda747d97aeffd85f | record input (head_over_heels) |
+| head_over_heels_walk.rzx | 08552b0445b2658eb16e50a99e4e0bce | record input (head_over_heels) |
+| palette.bin | d57f9dfbcf2c66931979568b89822155 | record input (head_over_heels) |
