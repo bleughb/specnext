@@ -1307,3 +1307,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | lr128_trap14.rzx | b77522111ee1ca126d23fffa87bc53b0 | record input (lode_runner) |
 | lr128_trap16.rzx | 50647481fe0ef1ff25a3e80c29dfdc01 | record input (lode_runner) |
 | spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (lode_runner) |
+
+## lunar_jetman - `lunar_jetman/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Jetpac.256 | 95d29dd6fb1cbbb5c04e734ced59f73a | not a recording: the Spec256 Jetpac conversion, source of Jetman's Enhanced suit |
+| p1.rzx | 11d459e3c9bf5c5903e46cce9faaf412 | record input (lunar_jetman) |
+| p2.rzx | 771af9512d0f03138e8abec05440502f | record input (lunar_jetman) |
+| p3.rzx | f2046105a166fe0cfdf8fbc12cc3b681 | record input (lunar_jetman) |
