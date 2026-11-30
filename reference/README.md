@@ -1094,3 +1094,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | gryzor.z80 | fdab5fb61b2cb01ce38edcfa85ea9e80 | record input (gryzor) |
 | n2.rzx | a0458e0b8cefd70f9f42ccd69eaf7b6e | record input (gryzor) |
 | n3.rzx | 27dd03cde109598268e0698aae17d789 | record input (gryzor) |
+
+## gunfright - `gunfright/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| duel-trigger.rzx | bf4a5999c6132d683d74dc37fecc6215 | record input (gunfright) |
+| gunfright.tap | 374e052c7b423e12e3d68f701fa2f5e7 | record input (gunfright) |
+| gunfright.z80 | 0cd9e86a2c6c7afa22025f8d593af093 | Gunfright (1985)(Ultimate Play The Game).z80, the original 48K release (stopped in its BASIC loader). |
+| town.rzx | 0846333e993b8d8bc837dc9d4b499a06 | record input (gunfright) |
