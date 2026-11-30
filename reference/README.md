@@ -1337,3 +1337,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ml128_walk1.rzx | 6b75099b4b6c682d8a5af7008741c751 | record input (magicland_dizzy) |
 | ml128_walk2.rzx | e1b46f7a48c424a87739f834ace862ee | record input (magicland_dizzy) |
 | ml128_walk3.rzx | 577ac3970ed3e1249e299e04969955f8 | record input (magicland_dizzy) |
+
+## manic_miner - `manic_miner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| manic_miner.z80 | d8face31a18a9543b093443b6f115f84 | record input (manic_miner) |
+| mm_bot.rzx | 3bef95414dc109e99e6699e8c184a1b9 | record input (manic_miner) |
+| mm_demo.rzx | 42bb30ecb3cd3392eccdd0ef868eb5aa | record input (manic_miner) |
+| mm_kong.rzx | a65d04f1b015eba729fe3c196f587b80 | record input (manic_miner) |
+| mm_play1.rzx | 3b7d23ae550ec0186c328703d2dc7492 | record input (manic_miner) |
