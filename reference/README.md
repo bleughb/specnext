@@ -807,3 +807,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cauldron2-play.rzx | 2f95c1656fa5f1af6f10657ec263d7d0 | record input (cauldron_2) |
 | cauldron2-start.z80 | 8c6aaadb35bb9811ea5ecf0a4d4325bf | cauldron2.rzx's start state (the title, IM 2): the game body equals the TOSEC Palace TAP's headerless block; 42 game bytes are run-time state, carried by the .n |
 | cauldron2.rzx | af6ab07c3967fd824266bb497c59ad94 | record input (cauldron_2) |
+
+## chase_hq - `chase_hq/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| chase_hq.z80 | cedb31d5860815ef7e871ee249744de5 | Chase H.Q. (1989)(Ocean)(128K).z80, the archive's 128K snapshot at the menu. |
+| chase_hq_art.bin | 83797b5c34542c17b23d610722d54283 | record input (chase_hq) |
+| chase_hq_loading.scr | aed0ca7e0dc3b00f1a0a55c12f5359f6 | record input (chase_hq) |
