@@ -1824,3 +1824,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | lv9.rzx | 39f4ea7268709a8c7bfcf8581473dac7 | record input (scooby_doo) |
 | scooby_doo.z80 | 8a82e06f6829a2a1c30781491cfbc42e | Scooby Doo in the Castle Mystery (1986)(Elite Systems).z80, the 48K release, stopped in its BASIC loader. |
 | scooby_doo_loading.scr | 56499a0d35fc5113fe24445457d59290 | record input (scooby_doo) |
+
+## seymour - `seymour/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Seymour at the Movies (1991)(Code Masters Ltd).pok | 02a609589660b30be52995c10b5ed735 | record input (seymour) |
+| Seymour at the Movies (1991)(Codemasters)[128K].tzx | c1d1e7fea23bc9543064d17ee3ecc917 | record input (seymour) |
+| seymour-bot.rzx | cde19574f1eb67a767252b1cf8f8b3a9 | record input (seymour) |
+| seymour-loaded.z80 | 4e632265fb3bd35f43f7d5adef3166fb | record input (seymour) |
+| seymour-start.z80 | 92e6b93668187ff91320c291aa154151 | the patch's start state: tap2sna.py -c machine=128 --start 32932 on the TOSEC TZX (the tape loader's entry 0x80A4) |
+| seymour_loading.scr | a8e188e85ca400bd35e8c07e0ae7c06d | record input (seymour) |
