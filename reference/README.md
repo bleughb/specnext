@@ -963,3 +963,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | dynamite_dan_2.rzx | 5843f6b67ce96762d15b4420d0136506 | record input (dynamite_dan_2) |
 | dynamite_dan_2.z80 | f2e0362acd3fc5df433c4de7c80ece22 | dynamitedan2-start.z80: the title, PC in the ROM BEEPER called by the game's sound player; the TOSEC TZX's code block in 38,893 of 38,910 bytes (the other 17 ar |
 | dynamite_dan_2_nxc.pok | 921557f0d3ef03d99af894684d57edcb | not a recording: the 8 menu cheats with their original bytes (5 archive entries as published, 2 replaced by targeted jumps, Super jump new) |
+
+## everyones_a_wally_updated - `everyones_a_wally/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| wallyrzx.rzx | 72c7d1f6c99407bc21d892d423e89964 | record input (everyones_a_wally_updated) |
