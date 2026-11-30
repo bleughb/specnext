@@ -841,3 +841,19 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | a3.rzx | 74f732e1946ae22de18da86dad157ad1 | record input (comando_quatro) |
 | comando_quatro.z80 | 47ff99afedc9f0af0030b63d1fa4d098 | Comando Quatro (1989)(Zigurat)(ES).z80, the 48K beeper game; Spanish menu, no English release in the archive. |
 | comando_quatro_loading.scr | d5f1b3bd3e27d3920f8d253883fc6b26 | record input (comando_quatro) |
+
+## comando_tracer - `comando_tracer/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Comando Tracer (1989)(Dinamic Software)(es).pok | e16754a88d233332f1116c34178b9570 | record input (comando_tracer) |
+| Comando Tracer (1989)(Dinamic Software)(es).z80 | 61c124653c2c389fe483992517441933 | record input (comando_tracer) |
+| Comando Tracer (1989)(Dinamic Software)(es)[48-128K].tap | e510b52d529c96dfd9ea2a79e7ab1162 | record input (comando_tracer) |
+| Comando Tracer (1989)(Dinamic Software)(es)[48-128K].tzx | 589028f15b3966805e5881d38c1a84cb | record input (comando_tracer) |
+| Last Commando, The (1992)(Summit Software)[48-128K][aka Comando Tracer].tzx | 404b5708b5e24f60784239dd051cd3ba | record input (comando_tracer) |
+| comtracer.rzx | 7fc715a9e960892d5fbc90e01accaccf | record input (comando_tracer) |
+| gameover-play.rzx | c63f4a4319ac091ce0a7a4102dfae454 | record input (comando_tracer) |
+| loading.scr | d9b47a59cff1eadc95a76034464bd8a3 | record input (comando_tracer) |
+| overspec-comando-core.zip | 63b482733d607ab022dad59b2e54c720 | record input (comando_tracer) |
+| recording-start.z80 | 2c5f5b7c991fe2fb6b8db3c652216153 | record input (comando_tracer) |
+| target-play.rzx | 1ea21e29f2c01eaf0b5f6dfcb74cc1af | record input (comando_tracer) |
