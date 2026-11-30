@@ -1681,3 +1681,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | movie_end_reset.rzx | c364b51382f395871a8aa403ce11d8a1 | record input (movie) |
 | movie_reference.rzx | ed296bab637743381deecaf3c900be1f | record input (movie) |
 | movie_source_start.rzx | a2ad075dc2f5a527e9010433615b7145 | record input (movie) |
+
+## renegade - `renegade/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| levels.rzx | ee8b83e19b6cba4676df5ffa8f6d8bfb | record input (renegade) |
+| nocheat.rzx | 8c9784064feee5b0d1db23c215c9f3ce | record input (renegade) |
+| nodeath1.rzx | 38bca63dd3e6bc3c4f8fea7c39b750c4 | record input (renegade) |
+| renegade_enhanced_colours.json | 1cdd863a0f86d96b8c7f08492b8298b8 | record input (renegade) |
+| run2.rzx | 005970e558a2623abb33ccdfc9de73c3 | record input (renegade) |
