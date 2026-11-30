@@ -1920,3 +1920,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | t_over.rzx | 9c64ad064c3ec7e652fe2cc2c5f43272 | record input (spellbound_magic_knight) |
 | t_rooms.rzx | eb35179bb10cf85c84c876d6f7bec7f3 | record input (spellbound_magic_knight) |
 | t_walk.rzx | a973d466126cd7c8cc82ac62afa8e13c | record input (spellbound_magic_knight) |
+
+## starquake - `starquake/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| b1.rzx | f97002a92782a9bc3878f4827778b2db | record input (starquake) |
+| b2.rzx | ec808caa0cb5935c51051949d908b5bf | record input (starquake) |
+| b3.rzx | 2c341560a2903edf4cb6e6aef95f94d0 | record input (starquake) |
+| m1.rzx | 3ce343cd05406ca27d827f4e2ea73038 | record input (starquake) |
+| m2.rzx | 3c920c963bdd102f096c2019c8d7d925 | record input (starquake) |
+| m3.rzx | 483901c4dbebd1c4395eb315c8815f8c | record input (starquake) |
+| m4.rzx | d40bf1abe2ddc8274ff226fc338184b3 | record input (starquake) |
+| m5.rzx | 121d358946ced6caab126a9e76510a08 | record input (starquake) |
+| t1.rzx | f65b348e7df3df65685547dff6730351 | record input (starquake) |
