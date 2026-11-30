@@ -2194,3 +2194,24 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (match_day) |
+
+## metabolis - `metabolis/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Metabolis (1985)(Gremlin Graphics Software).pok | 2b2405862cca23f8aee6ca0921e0efd9 | record input (metabolis) |
+| Metabolis (1985)(Gremlin Graphics Software).tap | 847624804c9cd25ef7fc5e8c901fd722 | record input (metabolis) |
+| Metabolis (1985)(Gremlin Graphics Software).z80 | 3ed7616a0f06647a0a97e0027291d897 | TOSEC Metabolis (1985)(Gremlin Graphics Software).z80, the target of the published nxc 1.0 (its IM 1 stack returns to the title wipe at E8A9) |
+| metabolis-attract.rzx | b7f5d60529229c1b24f7d6779946888e | record input (metabolis) |
+| metabolis-contact-start.z80 | 388268db8d2de934ef939ad0caa1d17d | record input (metabolis) |
+| metabolis-contact.rzx | 1a500c69e65d76eb158b96d2322d2b09 | record input (metabolis) |
+| metabolis-pickup-start.z80 | bd119febce7f3dec3258ef0b360e40ac | record input (metabolis) |
+| metabolis-pickup.rzx | eea1b47321b161a9ff62cb539d1133e2 | record input (metabolis) |
+| metabolis-rising-start.z80 | 8e16208fd9667a5978156884c91b9eb2 | record input (metabolis) |
+| metabolis-rising.rzx | 112b3a1341373e156d981d941656a137 | record input (metabolis) |
+| metabolis-rzx-start.z80 | 2e60d9c35a83857a4d6c0781522954e5 | record input (metabolis) |
+| metabolis-title-start.z80 | 84dc18c09112b2b5ea0b0c41d9b91800 | record input (metabolis) |
+| metabolis-wizard-exit-start.z80 | b103942ff2ef0f249990e093839dec87 | record input (metabolis) |
+| metabolis-wizard-exit.rzx | c1485b5f7dc1100d7aa25f469b119a56 | record input (metabolis) |
+| metabolis.rzx | cf63bd37e8b6e3e3eeac42ed31528849 | record input (metabolis) |
+| metabolis.scr | 2aa792ea0cd7ab9e16cd47402caf48db | record input (metabolis) |
