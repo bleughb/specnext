@@ -644,3 +644,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | p2cheat.rzx | 7f0cb9ad6ab67f6a0e544010625de632 | record input (army_moves) |
 | p2full.rzx | 50b1928e1879dee86850f1767a520332 | record input (army_moves) |
 | spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (army_moves) |
+
+## movie - `art/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| colours.bin | bff12e787feef2cef0480341cbe5f686 | record input (movie) |
+| hud.bin | 938916cb9df0867d32a070379bda02ec | record input (movie) |
+| painting.json | 07cf9fb2a3bb8f37301106dfb68136d6 | record input (movie) |
+| palette.bin | b7309f13dfa4ea6070f8ebc1834091b0 | record input (movie) |
