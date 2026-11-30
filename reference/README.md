@@ -1228,3 +1228,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | jack_the_nipper.pok | 0ab81024d52ec7f4c108c6788d9239b8 | the cheats checked against the code: Immunity 44285 = 58 (the archive's); Infinite lives 43516 = 24, 43517 = 35 (ours: JR over the decrement and the lives redra |
 | jack_the_nipper.z80 | 4c5398b8bcfd88ebd83656f01c3aca21 | TOSEC Jack the Nipper (1986)(Gremlin Graphics Software)[a].z80: 48K, in game |
 | jacknipper.rzx | 82d55e2ddfb90e988fccc3cfbd94611d | record input (jack_the_nipper) |
+
+## jack_the_nipper_2 - `jack_the_nipper_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| jack_the_nipper_2.pok | 3fa5c8d8a023a216fc5f89a93fdb680f | the cheats checked against the code: Infinite lives 43251 = 0, Infinite ammo 38306 = 0 (the archive's); Immunity 43219 = 201 (ours: RET after the death routine  |
+| jack_the_nipper_2.z80 | 6f5d708c439f3356a930ea4f176a0c8f | TOSEC Jack the Nipper II - In Coconut Capers (1987)(Gremlin Graphics Software)[a].z80: 48K, in game |
+| jacknipper2.rzx | 5b8cd64db568ec3bccd77e7efbacd6b9 | record input (jack_the_nipper_2) |
