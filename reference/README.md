@@ -1220,3 +1220,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | into_the_eagles_nest_colours.bin | ebb3a64e09f87a700584b7981a8c2f3d | record input (into_the_eagles_nest) |
 | into_the_eagles_nest_loading.scr | e06b6a4d45527eeddf7d53a10ce825d6 | record input (into_the_eagles_nest) |
 | p1.rzx | d0984e56652467f1a7607a44ba518546 | record input (into_the_eagles_nest) |
+
+## jack_the_nipper - `jack_the_nipper/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| jack_the_nipper.pok | 0ab81024d52ec7f4c108c6788d9239b8 | the cheats checked against the code: Immunity 44285 = 58 (the archive's); Infinite lives 43516 = 24, 43517 = 35 (ours: JR over the decrement and the lives redra |
+| jack_the_nipper.z80 | 4c5398b8bcfd88ebd83656f01c3aca21 | TOSEC Jack the Nipper (1986)(Gremlin Graphics Software)[a].z80: 48K, in game |
+| jacknipper.rzx | 82d55e2ddfb90e988fccc3cfbd94611d | record input (jack_the_nipper) |
