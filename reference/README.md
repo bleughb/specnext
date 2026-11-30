@@ -1206,3 +1206,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | movie-loading.scr | b7677ca3f0e7b857d0f95a30feb3a4f5 | record input (movie) |
 | movie.z80 | facf9b90032759b7012abd91602b4b45 | record input (movie) |
+
+## into_the_eagles_nest - `into_the_eagles_nest/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| c1.rzx | ebe7acb74310153bace228b2ba57f9c9 | record input (into_the_eagles_nest) |
+| f0.rzx | 85c582fcc5bd2419b2b95bf791fca98d | record input (into_the_eagles_nest) |
+| f2.rzx | fe60ab0568c516a9ffa3bd2bf0fef982 | record input (into_the_eagles_nest) |
+| f4.rzx | a7dd65fc73cc3317094da6c0c1d5bfbf | record input (into_the_eagles_nest) |
+| f6.rzx | 1cc4bcb8d72d1e64554356419b72577a | record input (into_the_eagles_nest) |
+| into_the_eagles_nest.z80 | 0566e3b37d49c6fa6f62e81eb883ad0c | Into the Eagle's Nest (1987)(Pandora)(128K)[a][a].z80, the 128K dump already at its menu (the plain (128K) dump stops in 128K BASIC). |
+| into_the_eagles_nest_colours.bin | ebb3a64e09f87a700584b7981a8c2f3d | record input (into_the_eagles_nest) |
+| into_the_eagles_nest_loading.scr | e06b6a4d45527eeddf7d53a10ce825d6 | record input (into_the_eagles_nest) |
+| p1.rzx | d0984e56652467f1a7607a44ba518546 | record input (into_the_eagles_nest) |
