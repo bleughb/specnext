@@ -1740,3 +1740,56 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | s1.rzx | 17b0fd3c12d6258871a9dd1dc0b47676 | record input (ruff_and_reddy) |
 | s2.rzx | 10c098e87803069e3db7c76f8504c84d | record input (ruff_and_reddy) |
 | s3.rzx | aae44b620368d5d6d92dd68904ea1375 | record input (ruff_and_reddy) |
+
+## nodes_of_yesod - `rzx/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| b1.rzx | 7991fa22cfff8c41960027674e584208 | record input (nodes_of_yesod) |
+| n1.rzx | abee5411e9ffb29340a023d465c6c294 | record input (nodes_of_yesod) |
+| n2.rzx | 31d68b21eaaba5b3cb324e32300586cb | record input (nodes_of_yesod) |
+| n3.rzx | d42f943e9de95a5880623f36308c6c89 | record input (nodes_of_yesod) |
+| r100.rzx | cac6f482b3bd292eb7984a52a3061a4a | record input (nodes_of_yesod) |
+| r106.rzx | 6c731067e4998f37acc320d4caef4e6a | record input (nodes_of_yesod) |
+| r112.rzx | dd99072732fd540b3e540e47c96b7554 | record input (nodes_of_yesod) |
+| r118.rzx | be761dacf9a91d179126af6cad195ecd | record input (nodes_of_yesod) |
+| r124.rzx | 3bfc714572fba4ad991c672a74730d42 | record input (nodes_of_yesod) |
+| r130.rzx | 6fcaaf4867813f2f3852add87d799496 | record input (nodes_of_yesod) |
+| r136.rzx | b08196bbf1ac256ea9fe862c811ad73c | record input (nodes_of_yesod) |
+| r142.rzx | debb7ac14dc3e7ff225252ff10c5abd9 | record input (nodes_of_yesod) |
+| r148.rzx | 54ddc54c9c68f145456d78c398401dd0 | record input (nodes_of_yesod) |
+| r154.rzx | 144f43f37ac4419b3a0a2bd53c526a55 | record input (nodes_of_yesod) |
+| r16.rzx | 4cf5146bcc2085354c3cc8300e37d82a | record input (nodes_of_yesod) |
+| r160.rzx | 670f794e8da8fe8171aba067384a74fd | record input (nodes_of_yesod) |
+| r166.rzx | 0536a14fd29ac76457fb021ba13a84db | record input (nodes_of_yesod) |
+| r172.rzx | 02e057c624a3ccde16c352ef90d7a11d | record input (nodes_of_yesod) |
+| r178.rzx | 28e59f7dab40aa75b4507b087a27df11 | record input (nodes_of_yesod) |
+| r18.rzx | c08d26446ecdb9e8adff8f46c163b1e7 | record input (nodes_of_yesod) |
+| r184.rzx | b16bfda338606b96f278c85934bd6510 | record input (nodes_of_yesod) |
+| r190.rzx | 3352ead95d3c59c6267a775861c86bff | record input (nodes_of_yesod) |
+| r196.rzx | 5290aec39b983cc6850beba5829783cb | record input (nodes_of_yesod) |
+| r202.rzx | f65a12b023abe1d51f1c101b855094b8 | record input (nodes_of_yesod) |
+| r208.rzx | 9f40cabe4b17e6bc06d76adf41a5e387 | record input (nodes_of_yesod) |
+| r214.rzx | 70a361795df698adacf0f6022cb6886f | record input (nodes_of_yesod) |
+| r22.rzx | 8678099319a2f253eb605a5da9a73402 | record input (nodes_of_yesod) |
+| r220.rzx | 02220d6c3ddf72641aa6c25c0827dedf | record input (nodes_of_yesod) |
+| r226.rzx | 7402a8e5405f771650945c2b5f180d64 | record input (nodes_of_yesod) |
+| r232.rzx | 6aa1308efa4bcf3e6b0424c4606d35ca | record input (nodes_of_yesod) |
+| r238.rzx | d181f11d4f8f97b7e8e06a89f0f1d2ef | record input (nodes_of_yesod) |
+| r244.rzx | 953ebc78ef160432839988df1ab790e1 | record input (nodes_of_yesod) |
+| r250.rzx | 2bc6658894feee00ef21c72deb9d9690 | record input (nodes_of_yesod) |
+| r28.rzx | 2d9341338f2835da59b57791bb180c7f | record input (nodes_of_yesod) |
+| r34.rzx | 73463cb572c299f182fb9a1d64795065 | record input (nodes_of_yesod) |
+| r40.rzx | e28e7c91cefe2d07f37d329a93db03d0 | record input (nodes_of_yesod) |
+| r46.rzx | 7d64602ef343087d51403a525eac7641 | record input (nodes_of_yesod) |
+| r52.rzx | f614e2c5bb16d36d8f44f43a7c7d866e | record input (nodes_of_yesod) |
+| r58.rzx | def4f8a5ba62b730414cdd4c997a42b8 | record input (nodes_of_yesod) |
+| r60.rzx | 47f444bc53e161b16821499f10aa99ef | record input (nodes_of_yesod) |
+| r64.rzx | 48ad8513ff980a4826631e241ea577ae | record input (nodes_of_yesod) |
+| r70.rzx | 01199af2353b5cac929492bd5a9234c1 | record input (nodes_of_yesod) |
+| r76.rzx | 237590006fa1d5f9f712f271851775ac | record input (nodes_of_yesod) |
+| r82.rzx | fbdfd800e76693cf6d9ab18ba66cf0d3 | record input (nodes_of_yesod) |
+| r88.rzx | b2ac9afab2fdc5ab7bd58b486099ffe0 | record input (nodes_of_yesod) |
+| r90.rzx | 9dcefc56f7f649cda35fdde22e0e784b | record input (nodes_of_yesod) |
+| r94.rzx | 0ff22e5df4e4af60ae59c6ed6fdab982 | record input (nodes_of_yesod) |
+| w1.rzx | 0e759ba68c9c6d1f4304e4ac8ae8234a | record input (nodes_of_yesod) |
