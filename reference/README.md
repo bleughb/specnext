@@ -2070,3 +2070,21 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | tid128_walk2.rzx | b4f0d8e56c6c239d956d119fee62204d | record input (treasure_island_dizzy) |
 | tid128_walk3.rzx | e599381fdc08d9f997f6d7f2534dc489 | record input (treasure_island_dizzy) |
 | tid128_water4.rzx | 8e8f8765f2cb7a0e6de346252133b598 | record input (treasure_island_dizzy) |
+
+## turrican_2 - `turrican_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Turrican II - The Final Fight (1991)(Rainbow Arts)[48-128K].tzx | fa0fc0af32703563f3038e9698d89bae | record input (turrican_2) |
+| 1.1.rzx | f4232177ae620eac9f3460683c70ff60 | record input (turrican_2) |
+| 1.2.rzx | 0c92b94baff7fbd4e855c8073b127daa | record input (turrican_2) |
+| 2.1.rzx | 3a11f667d408f581dacbf65732d648d5 | record input (turrican_2) |
+| 2.2.rzx | 7f033afe1b027453cb62b6fce5668224 | record input (turrican_2) |
+| 3.1.rzx | 122d0d612c4fd7fd690f0948c7649132 | record input (turrican_2) |
+| 3.2.rzx | f1866d550ae9ace8ea76bb9ddadfba3f | record input (turrican_2) |
+| 3.3.rzx | 46afdc32785745cd4d7883ad16868146 | record input (turrican_2) |
+| 4.1.rzx | b370eb0fb7cf7fbccffa8e4618b9360c | record input (turrican_2) |
+| 4.2.rzx | 373d03cb6e025264db42b59848917cc1 | record input (turrican_2) |
+| 5.1.rzx | be0b9a325f553ed245e292846b7d60e7 | record input (turrican_2) |
+| 5.2.rzx | 22a2ef53388a6c090ab25d1f39f61ac0 | record input (turrican_2) |
+| turrican_2_start.z80 | 52d99942c924d1c88a61dd08037bee6e | record input (turrican_2) |
