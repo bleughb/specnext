@@ -1673,3 +1673,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | mix2.rzx | ed370e68f21dd067092c784ae9781611 | record input (rambo) |
 | north1.rzx | bb38c96d3c3abb7578efb8e02cd58dad | record input (rambo) |
 | play1.rzx | 6b7160ce81c84b44698c33f44dfadd71 | record input (rambo) |
+
+## movie - `recordings/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| movie_end_reset.rzx | c364b51382f395871a8aa403ce11d8a1 | record input (movie) |
+| movie_reference.rzx | ed296bab637743381deecaf3c900be1f | record input (movie) |
+| movie_source_start.rzx | a2ad075dc2f5a527e9010433615b7145 | record input (movie) |
