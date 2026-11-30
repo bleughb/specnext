@@ -1199,3 +1199,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | incrediblefireman.rzx | 8154d148d90b0f3cc94229bc143bac68 | record input (incredible_shrinking_fireman-add-OPUS) |
+
+## movie - `input/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| movie-loading.scr | b7677ca3f0e7b857d0f95a30feb3a4f5 | record input (movie) |
+| movie.z80 | facf9b90032759b7012abd91602b4b45 | record input (movie) |
