@@ -1665,3 +1665,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | leebee_r28_island7_round4.rzx | 06db1242613dd3415ff480b36cf6ea11 | record input (rainbow_z80n) |
 | rainbow.rzx | 55046d1893bba0a4faf314ecd3a9638b | record input (rainbow) |
 | rainbownew.rzx | 47bb2b163a947724c343a2bc1b039458 | record input (rainbow) |
+
+## rambo - `rambo/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| mix2.rzx | ed370e68f21dd067092c784ae9781611 | record input (rambo) |
+| north1.rzx | bb38c96d3c3abb7578efb8e02cd58dad | record input (rambo) |
+| play1.rzx | 6b7160ce81c84b44698c33f44dfadd71 | record input (rambo) |
