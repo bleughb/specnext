@@ -1396,3 +1396,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ordinary-trainer-1.rzx | fdef6415126b1d710719dbe234fc942f | record input (moley_christmas) |
 | trap-trainer-0-clean.rzx | 20b19e49ba27f8902ee33e6e32e7d6f4 | record input (moley_christmas) |
 | trap-trainer-1.rzx | 7f70d1b69ed31bc687b9ab5452bf8d54 | record input (moley_christmas) |
+
+## monty_is_innocent - `monty_is_innocent/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| monty_is_innocent.pok | 3a1026226b409b15ddcc2f53bf5e454a | not a recording: the archive's two cheats (Infinite lives 56473, Immunity 56440), each checked against the code, for the .nxc |
+| monty_is_innocent.z80 | cc90fbe7e7b6568e5f9d00c3226f215b | TOSEC Monty is Innocent (1985)(Gremlin Graphics Software).z80: the 48K game running (PC in ROM BEEPER, its tune) |
+| montyinnocent.rzx | 6aa90ef3bfe1c294c816ca83aa62d1ec | record input (monty_is_innocent) |
