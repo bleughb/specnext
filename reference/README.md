@@ -937,3 +937,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | dizzy1-enhanced-art.json | 2ff3c3c3333cc3590f70f37945114c9b | record input (dizzy1) |
+
+## double_dragon - `double_dragon/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Double Dragon (1988)(Mastertronic Plus).tap | 11bdbca5dedd65688699b1a646ccd36c | record input (double_dragon) |
+| double_dragon_start.z80 | 4d0e210215d820b31a5d9f4d2809585f | record input (double_dragon) |
+| doubledragon.rzx | 21993330c5b800a068d06c6cda185ef3 | record input (double_dragon) |
