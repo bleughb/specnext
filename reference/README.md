@@ -707,3 +707,25 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | death.rzx | 5384195b422d93678a7452119585efd3 | a one-life fixture: explore's state at frame 9,999 with 0x7AC0 = 1 (lives) and 0x7AD1 bit 5 cleared (start invulnerability), to reach death, game over and attra |
 | explore.rzx | cfeb20c2020750571f452ca27c72c4f3 | record input (beyond_the_ice_palace) |
 | intake.rzx | 13acb231b6461b7b1e45f111a631e4af | record input (beyond_the_ice_palace) |
+
+## bomb_jack - `bomb_jack/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| bj_lvl01.rzx | 1c70aabb91c95d9de95400edd0809188 | record input (bomb_jack) |
+| bj_lvl02.rzx | e9a3137cb70a52e38668516512c042b9 | record input (bomb_jack) |
+| bj_lvl03.rzx | b14a78389e3b5c8b3b6a651f0114c2d2 | record input (bomb_jack) |
+| bj_lvl04.rzx | 68586f24df7b911757be5e61f3a36e10 | record input (bomb_jack) |
+| bj_lvl05.rzx | c8259202a1add6a124e2e4c3d9ca7cd5 | record input (bomb_jack) |
+| bj_lvl06.rzx | 2ca323412665abe86600b9609ec5d0c5 | record input (bomb_jack) |
+| bj_lvl07.rzx | 058fce0c65fd577c6a6c991b5d3462ef | record input (bomb_jack) |
+| bj_lvl08.rzx | 40f3e7b2908ec705a6ad21cd0a0f9621 | record input (bomb_jack) |
+| bj_lvl09.rzx | 1b2ef227b4aec0be107502b1192bc3a4 | record input (bomb_jack) |
+| bj_lvl10.rzx | 726792a8b9bd8f8d3a28130ee0bbc935 | record input (bomb_jack) |
+| bj_lvl11.rzx | 88d63efc01671d1245e979ae6386fea2 | record input (bomb_jack) |
+| bj_lvl12.rzx | b52ada8629070d827983a1e9002d16b4 | record input (bomb_jack) |
+| bj_play.rzx | 94292dd440ba9177d6447bd0e5f00d4e | record input (bomb_jack) |
+| bj_pow1.rzx | d381e9ced9ec5e3c6138528380f8c186 | record input (bomb_jack) |
+| bj_pow3.rzx | bfe11851d69f027b5c6b84bca7fa68db | record input (bomb_jack) |
+| bj_random.rzx | c56ac01ea55a393b3fbc9d621cb10d95 | record input (bomb_jack) |
+| bomb_jack.z80 | 08e760e82721540898b57b8a1f277659 | record input (bomb_jack) |
