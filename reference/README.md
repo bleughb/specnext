@@ -1835,3 +1835,20 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | seymour-loaded.z80 | 4e632265fb3bd35f43f7d5adef3166fb | record input (seymour) |
 | seymour-start.z80 | 92e6b93668187ff91320c291aa154151 | the patch's start state: tap2sna.py -c machine=128 --start 32932 on the TOSEC TZX (the tape loader's entry 0x80A4) |
 | seymour_loading.scr | a8e188e85ca400bd35e8c07e0ae7c06d | record input (seymour) |
+
+## silkworm - `silkworm/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| p1.rzx | 52de5245a73b59063b82e7747c2b0461 | record input (silkworm) |
+| silkworm.256 | a5ab9ff083075971add0d4d16aa80dfa | record input (silkworm) |
+| silkworm.z80 | 8fad50cd8c218ade32bf3c2332c8ee03 | Silkworm (1989)(Virgin Games)(128K).z80, the 128K release at its title: AY music, paging locked at bank 0. |
+| silkworm_colours.bin | 8eaea241f660d8b9616aa35a6b19bf5c | record input (silkworm) |
+| silkworm_loading.scr | ff8f4e3e7648eca89d4bff22ed3ac9f6 | record input (silkworm) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (silkworm) |
+| w0.rzx | 512d20a22365917bee70a9558943f027 | record input (silkworm) |
+| w10.rzx | 8677072a2b4821504793e870cbe0d9e6 | record input (silkworm) |
+| w2.rzx | 4049c146e0cfb9ecb157f01321359622 | record input (silkworm) |
+| w5.rzx | e099139e6de17dfe1adf98ca5ffcf77d | record input (silkworm) |
+| w7.rzx | 8190503b4d272f1b99b2ab57d07c9959 | record input (silkworm) |
+| wend.rzx | bd832e125624f5ab87ed2f2304565452 | record input (silkworm) |
