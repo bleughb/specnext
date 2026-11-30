@@ -980,3 +980,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | exolon_lifecycle.rzx | d1781eec03758e9eb889492761594545 | record input (exolon) |
 | exolon_moving.rzx | 1d0d19f70a770ecf7da7cdb76631f97d | record input (exolon) |
 | source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (exolon) |
+
+## fantasy_world_dizzy - `fantasy_world_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy 3 - Fantasy World Dizzy (1989)(Code Masters)(128K)[a2][a2].z80 | 2f84d85c52046a8b7a2ec6f2ebd415bc | record input (fantasy_world_dizzy) |
+| fwd128_walk1.rzx | 2ea8320807e3cf4be249466615a71b70 | record input (fantasy_world_dizzy) |
+| fwd128_walk2.rzx | 0569e9599e83d7d6dfc935e798b88771 | record input (fantasy_world_dizzy) |
+| fwd128_walk3.rzx | 9ac08c47f585a31db23d38964a41057b | record input (fantasy_world_dizzy) |
