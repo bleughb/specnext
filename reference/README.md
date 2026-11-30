@@ -1187,3 +1187,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ik_gameover.rzx | 00ed15d1e411c4d98d4ce1b47afdf594 | record input (ikari_warriors) |
 | ik_play1.rzx | aa9446c86c779acce7069ce72f60ede7 | record input (ikari_warriors) |
 | ik_tank.rzx | f8d67aa1a577e5eb87db89cc51dc737c | record input (ikari_warriors) |
+
+## incredible_shrinking_fireman-add-GPT6_ASTRA - `incredible_shrinking_fireman-add-GPT6_ASTRA/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| incrediblefireman-add-GPT6_ASTRA.rzx | 8154d148d90b0f3cc94229bc143bac68 | record input (incredible_shrinking_fireman-add-GPT6_ASTRA) |
