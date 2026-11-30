@@ -1355,3 +1355,10 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | martianoids.tap | 136c04825eab6559ea001dadfcf6b832 | record input (martianoids) |
 | martianoids.z80 | 5df07fbd5dabdcb9a909b86cf690a4e8 | record input (martianoids) |
 | original-continuous.rzx | 83ea476571bebcf1aa4be185a8b66e96 | record input (martianoids) |
+
+## match_day - `match_day/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Match_Day_1985_Ocean.rzx | 79427a4aa442948ff7d8f6f15e178512 | record input (match_day) |
+| Match_Day_spectrumcomputing.rzx | 04fd855b05d1849c117a91ee1199b9a3 | record input (match_day) |
