@@ -653,3 +653,12 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | hud.bin | 938916cb9df0867d32a070379bda02ec | record input (movie) |
 | painting.json | 07cf9fb2a3bb8f37301106dfb68136d6 | record input (movie) |
 | palette.bin | b7309f13dfa4ea6070f8ebc1834091b0 | record input (movie) |
+
+## atic_atac - `atic_atac/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Atic_Atac_1983_Ultimate_Play_The_Game_a.z80 | 06b11e63d60401666332a61626a5789c | record input (atic_atac) |
+| t.rzx | c289ea58d3462e6f036a89217c676be1 | record input (atic_atac) |
+| walk1.rzx | 7775e035f5ba77dfe1339dabe5a1fa82 | record input (atic_atac) |
+| walk2.rzx | 9915aed994a27fc36e8cd37c37614d2b | record input (atic_atac) |
