@@ -1404,3 +1404,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | monty_is_innocent.pok | 3a1026226b409b15ddcc2f53bf5e454a | not a recording: the archive's two cheats (Infinite lives 56473, Immunity 56440), each checked against the code, for the .nxc |
 | monty_is_innocent.z80 | cc90fbe7e7b6568e5f9d00c3226f215b | TOSEC Monty is Innocent (1985)(Gremlin Graphics Software).z80: the 48K game running (PC in ROM BEEPER, its tune) |
 | montyinnocent.rzx | 6aa90ef3bfe1c294c816ca83aa62d1ec | record input (monty_is_innocent) |
+
+## monty_on_the_run - `monty_on_the_run/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| monty_on_the_run.pok | a27db54a2224cf75a8e39405120799f1 | not a recording: the archive's cheats; four in the .nxc, each checked against this release's code |
+| monty_on_the_run.z80 | 0acdc707ef4cf3b4aaf94316bd0f285c | TOSEC Monty on the Run (1985)(Gremlin Graphics Software).z80, the 48K game, as the published patch targets |
+| montyontherun.rzx | 0e5f4e0a37671702741dce80edac3dd5 | record input (monty_on_the_run) |
