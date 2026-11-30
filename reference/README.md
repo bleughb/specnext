@@ -1804,3 +1804,23 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | sw_roam1.rzx | b6854ee3d38138bb9464b908b0b42684 | record input (sabre_wulf) |
 | sw_roam2.rzx | 0bd6e245010f778d21e1584fb5e800cd | record input (sabre_wulf) |
 | sw_two.rzx | c9bda75a5ef909f4582774b2ca3a29ca | record input (sabre_wulf) |
+
+## scooby_doo - `scooby_doo/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Scooby-Doo.256 | e22c336b026a51d6b2249d993f7c12a7 | record input (scooby_doo) |
+| a1.rzx | f898a71188aeaa32ee36c712b2dc1deb | record input (scooby_doo) |
+| clean.rzx | c4b172121d01b00b8c43329223070532 | record input (scooby_doo) |
+| emu256_datos.js | 30a8edfad2ef060e107ed20f5a0c3079 | record input (scooby_doo) |
+| lv1.rzx | 44c5f4850404cdd6f729827b23fc276c | record input (scooby_doo) |
+| lv2.rzx | c4784e3a788484b08b2865321aec219b | record input (scooby_doo) |
+| lv3.rzx | c97bd5fbee42e1656cbe87f7b2ffda38 | record input (scooby_doo) |
+| lv4.rzx | 72c10936ee3055a800e5f0c97978be5e | record input (scooby_doo) |
+| lv5.rzx | 0b3d557ee58b3c7b53a82818c8b442cb | record input (scooby_doo) |
+| lv6.rzx | 4e8a68152c9eed57e5a4903591707670 | record input (scooby_doo) |
+| lv7.rzx | 3b0289b7b32dba0251cc29844e4da2d4 | record input (scooby_doo) |
+| lv8.rzx | 5d7faae23ee9ebcba943a0b20769d924 | record input (scooby_doo) |
+| lv9.rzx | 39f4ea7268709a8c7bfcf8581473dac7 | record input (scooby_doo) |
+| scooby_doo.z80 | 8a82e06f6829a2a1c30781491cfbc42e | Scooby Doo in the Castle Mystery (1986)(Elite Systems).z80, the 48K release, stopped in its BASIC loader. |
+| scooby_doo_loading.scr | 56499a0d35fc5113fe24445457d59290 | record input (scooby_doo) |
