@@ -1138,3 +1138,16 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | heartbroken.rzx | f211b806481ce52d8acc31d99ea8fb2c | record input (heartbroken) |
 | heartbroken.z80 | eabd89a2fd007bccfd3dddb7aecf558b | record input (heartbroken) |
 | overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (heartbroken) |
+
+## heartland - `heartland/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| heartR_1.rzx | 9ed29f0cccd2dd137e5c22f6a0cdcb33 | record input (heartland) |
+| heartR_2.rzx | 841ae9ba10437f2ba24838d80f01d422 | record input (heartland) |
+| heartR_3.rzx | 6772e251d73d2a2a38f915adf7f07dab | record input (heartland) |
+| heartR_4.rzx | a315cb3f4f140f1b4a4954a0275b1605 | record input (heartland) |
+| heartR_5.rzx | edec13dbf45bf4075e3629c3c8afa056 | record input (heartland) |
+| heartR_6.rzx | 43916e9acc1857033ca5b0418ac7871c | record input (heartland) |
+| heart_h1.rzx | 0a9d5e28d8f7981521fdbf5952eab281 | record input (heartland) |
+| heartland.z80 | 07bfa8f74d60a53ab64e5b092ffd6cca | record input (heartland) |
