@@ -1700,3 +1700,13 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | renegade3-timeup.rzx | 6b00e2146e2967b69a6b8d87ecb77d38 | record input (renegade_3) |
 | renegade3.rzx | 738a8107fca790ffe274b54fe074caf1 | record input (renegade_3) |
 | renegade_3.z80 | c74603710b5b034e7b1529249b37c2fe | The recording's own start (renegade3.rzx's embedded snapshot): the menu, PC $6064 inside the interrupt routine; game code and data equal to the SpeedLock 4 and  |
+
+## rick_dangerous - `rick_dangerous/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Rick Dangerous (1989)(Firebird Software).scr | c378fbc295882f391a28936795d34157 | record input (rick_dangerous) |
+| Rick Dangerous (1989)(Firebird Software)[48-128K].tap | 84ec8a54ad8c36fcb2017d007662f769 | record input (rick_dangerous) |
+| rick1-start.z80 | 9499cb6ba34aae4f4657dd1372f314b7 | the RZX archive recording's own start: 128K, ROM 0, PC 0xFF00 in the IM 2 handler, at the control menu (the code of the TOSEC Firebird release) |
+| rick1.rzx | 49479f2db12f4772e4c8e5f3e919470c | record input (rick_dangerous) |
+| rick_dangerous-checked.pok | dc831cf503270603fa688d827ac1b194 | record input (rick_dangerous) |
