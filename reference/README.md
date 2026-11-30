@@ -1383,3 +1383,16 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | Midnight_Resistance_1990_Ocean_128K.rzx | b75ecd5f60c3ec67fe463a0aa606f6a1 | record input (midnight_resistance) |
 | Midnight_Resistance_1990_Ocean_128K_V2RZX.rzx | 3e0fa52ae2fbf9fbae62cebb70b83190 | record input (midnight_resistance) |
+
+## moley_christmas - `moley_christmas/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Moley Christmas (1987)(Gremlin Graphics Software - Your Sinclair).z80 | 3a40c5f27fb88a7f36553d75e059d732 | TOSEC covertape snapshot (clean: DEC (HL) at 38302 and 38352). The earlier copy was a poked tape ("pokebyrudy", NOP at 38302). |
+| Moley Christmas.pok | f4826f24d48f3844275f3522735d873f | record input (moley_christmas) |
+| moley-clean.rzx | e8d8c72bee4d869561bb63ef8d8e09af | record input (moley_christmas) |
+| moley_loading.scr | b4b6127c7c6a9bdf8a57ad81ff5d686d | record input (moley_christmas) |
+| ordinary-trainer-0-clean.rzx | 2954db387a88ccb170a17cf105aff726 | record input (moley_christmas) |
+| ordinary-trainer-1.rzx | fdef6415126b1d710719dbe234fc942f | record input (moley_christmas) |
+| trap-trainer-0-clean.rzx | 20b19e49ba27f8902ee33e6e32e7d6f4 | record input (moley_christmas) |
+| trap-trainer-1.rzx | 7f70d1b69ed31bc687b9ab5452bf8d54 | record input (moley_christmas) |
