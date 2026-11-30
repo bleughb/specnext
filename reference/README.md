@@ -884,3 +884,23 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | level0-128.rzx | b05a7755c8c4d028a6637f441a345148 | record input (cybernoid) |
 | level1-128.rzx | ecf355bb31773207e3a2f2356d0214b0 | record input (cybernoid) |
 | level2-128.rzx | 7b3b4629b7ccd457566e405d3d985816 | record input (cybernoid) |
+
+## cyberun - `cyberun/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cyberun (1985)(Ultimate Play The Game).pok | b2b8347b2753160db92c45ed28d2ad7c | record input (cyberun) |
+| Cyberun (1985)(Ultimate Play The Game).tap | 980c804685c585bb16348551869ba891 | record input (cyberun) |
+| Cyberun (1985)(Ultimate Play The Game)[a].z80 | 7df9852d573a1430b305e52d186af87d | record input (cyberun) |
+| cyberun_cheats.z80 | dd069c06a1326d42eb13c6480b39a727 | record input (cyberun) |
+| cyberun_cheats_fullship.z80 | 5a56ea88a0ec636c31189d9f5d27709c | record input (cyberun) |
+| cyberun_cheats_fullship_no3.z80 | 7e31c42334cf766c06d6ed91cb3000cf | record input (cyberun) |
+| cyberun_directed_cargo_delivery.rzx | f8a2b62e6bef5b25044596081fcc2bd9 | record input (cyberun) |
+| cyberun_directed_cargo_pickup.rzx | 87a274dac4aefdb95e973d67534be064 | record input (cyberun) |
+| cyberun_jon1.rzx | 4e29a623996ccb8a1fc70c10a50d6e54 | record input (cyberun) |
+| cyberun_jon3_cheats.rzx | 7965cb61ca409bbd461eb189707d5c43 | record input (cyberun) |
+| cyberun_jon4_fullship.rzx | d92f4a81446369ab974e1dadd59502f9 | record input (cyberun) |
+| cyberun_jon5_fullship_no3.rzx | e6e81529f8dffa4b53f0f1bdcfc6b2a3 | record input (cyberun) |
+| cyberun_loading.scr | db1abf9689189880fbc7b7bd01f85525 | record input (cyberun) |
+| cyberun_m1.rzx | 3f306f58fc09bb70f939dd50a758f6c1 | record input (cyberun) |
+| cyberun_trainers_checked.pok | 0ba4a9c1b2e239336c44fb0c116094d0 | record input (cyberun) |
