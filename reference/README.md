@@ -868,3 +868,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cookie_m2.rzx | 4835522afbec6a1f37ac66e9a493fe2e | record input (cookie) |
 | cookie_m3.rzx | 8afe9a8ccd225722fb6a6190e73792b7 | record input (cookie) |
 | enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (cookie) |
+
+## crystal_kingdom_dizzy - `crystal_kingdom_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| crystal_kingdom_dizzy.pok | f937815ebbbe2e0baeabfa99a959235b | not a recording: the cheats in the .nxc, each checked against this release's code |
