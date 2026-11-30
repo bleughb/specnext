@@ -1347,3 +1347,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | mm_demo.rzx | 42bb30ecb3cd3392eccdd0ef868eb5aa | record input (manic_miner) |
 | mm_kong.rzx | a65d04f1b015eba729fe3c196f587b80 | record input (manic_miner) |
 | mm_play1.rzx | 3b7d23ae550ec0186c328703d2dc7492 | record input (manic_miner) |
+
+## martianoids - `martianoids/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| martianoids.tap | 136c04825eab6559ea001dadfcf6b832 | record input (martianoids) |
+| martianoids.z80 | 5df07fbd5dabdcb9a909b86cf690a4e8 | record input (martianoids) |
+| original-continuous.rzx | 83ea476571bebcf1aa4be185a8b66e96 | record input (martianoids) |
