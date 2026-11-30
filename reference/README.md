@@ -1531,3 +1531,24 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | phantis1_enhanced.bin | c52e55b765ce0187bd38523f3863b633 | record input (phantis) |
 | phantis2.z80 | 55c89bb16ffde2f58a43ed3be7b95bcf | Game Over 2 (1988)(Dinamic)(ES)(en)(Part 2 of 2)[aka Phantis][re-release].z80, the 48K re-release, part 2. |
 | phantis_loading.scr | a5ce3ee058956e3cfcdd885cb3f485af | record input (phantis) |
+
+## platoon - `platoon/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Platoon (1988)(Ocean Software).pok | 4b8c1edad70dc362d0b4cf981ab38f2a | record input (platoon) |
+| Platoon (1988)(Ocean)[128K].z80 | d797e389ac1885bda1fda3998fbacf6e | record input (platoon) |
+| Platoon (1988)(Ocean)[48-128K].tzx | 83c7fc43dc36c8df4d9fd1c9fe11b716 | record input (platoon) |
+| Platoon - 128k.pok | ef35ff3af726eb6121c3796adb66f900 | record input (platoon) |
+| final_7c62.rzx | cc9c708dcee2d2cfbf703ec23332cf35 | record input (platoon) |
+| final_7c85.rzx | 89485a5bba6b3c88f9180c56c77c5f36 | record input (platoon) |
+| final_7d9a.rzx | d1485c54377446639abe2411263fbec9 | record input (platoon) |
+| final_7e59.rzx | ce866f946e403fd890625e6684f761fd | record input (platoon) |
+| final_7e90.rzx | fbe6df01309680b5d4898312d8236e82 | record input (platoon) |
+| final_7ec7.rzx | 7138d8888265b592c64365dc35fb9f70 | record input (platoon) |
+| jungle_8258.rzx | cf5680eaff4ebdb439d52d2ab2bc7ecd | record input (platoon) |
+| loading.scr | fbd7815d275e476af3afa86d275f8060 | record input (platoon) |
+| platoon.rzx | fa8265948008552111434ce50443e336 | record input (platoon) |
+| platoon_start.z80 | 6c5cf69d1872d27b62e00b6e5d778eaf | record input (platoon) |
+| status_panel.rzx | 508815428e67c95859a11818373f6f72 | record input (platoon) |
+| tunnel_7c19.rzx | 2982afd3d039e3afc63be836824aa31c | record input (platoon) |
