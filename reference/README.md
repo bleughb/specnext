@@ -203,6 +203,8 @@ inputs here are also rainbow_z80n's inputs.
 |---|---|---|
 | Dizzy_V.z80 | 703c934aa64c1c1d37d5041dd28cf9c7 | snapshot |
 | Dizzy_V_auto.rzx | 9768b55b1f115db9b5989ac7f12090ec | recording (RZX) |
+| dizzy5_die.rzx | 8efc98d91bd901a9d2ab5009e9902234 | machine-played walk (toolkit recorder, 8,328 frames, seed 3) on Dizzy_V_die.z80: nine lives lost, a game over, a new game; not in the record |
+| Dizzy_V_die.z80 | d3c510405989a270993fa51e4ad67e66 | dizzy5_die.rzx's snapshot: Dizzy_V.z80 with the death check poked (0xC847 JR Z -> JR) so Dizzy dies at once; not the game's own state |
 | dizzy5.nex | c99189f3274a4803f0b25b0217206bdb | plain conversion |
 | dizzy5_sprites.nex | 1f33c467e6aa55585cea79cfbb24bcfe | modified game (sprites) |
 
@@ -224,6 +226,12 @@ inputs here are also rainbow_z80n's inputs.
 | Dizzy VII - Crystal Kingdom Dizzy (1992)(Codemasters).z80 | 9297ffd60d7c845166827d78f92d1636 | snapshot (48K version) |
 | dizzy7128k.z80 | 0cb1cb260b2f17305ef41c30af0e1f8f | snapshot (128K) |
 | dizzy7_auto.rzx | 53fd13edbbf1d77b8436cbc289b0d051 | recording (RZX) |
+| ck_w1.rzx | 8e2f9945de04c75dec2d0be427113d1f | machine-played walk 1 (toolkit recorder, about 9,000 frames) |
+| ck_w2.rzx | 507ee7833a1aa0aaf70c270e33ef531d | machine-played walk 2 (about 9,000 frames) |
+| ck_w3.rzx | 0600bcfcf237ef2f5eeab4d2b4385892 | machine-played walk 3 (about 9,000 frames) |
+| ck_w4.rzx | 20626cc7601aa71e971b630c104b702c | machine-played walk 4 (about 9,000 frames) |
+| ck_die.rzx | 58960499fd914a37837ee3f8a6e5573a | machine-played walk 5 (128K walk recorder, seed 4, 6,013 frames) on dizzy7128k_die.z80: five lives lost, a game over, a new game |
+| dizzy7128k_die.z80 | 467e4ab3518480c6e1fb924cd411e5fc | ck_die.rzx's snapshot: dizzy7128k.z80 with the heart-loss branch poked (0xED89 JR Z -> JR) so a heart loss takes a life; not the game's own state |
 | crystal_kingdom_dizzy.nex | 99975f65172dc86ecefbac07db2c0c00 | plain conversion (= `nexclash.py convert dizzy7128k.z80`, checked 2026-10-12; named as the record's output, was dizzy7.nex) |
 
 ## El Capitan Trueno - removed from main (games/el_capitan_trueno.md)
@@ -263,7 +271,7 @@ Images an agent made for review (they show game graphics) go in docs/review/<gam
 | jetpac_PAINTING_SPRITES_layout.json | d4b1106e3593dea13d05f6fede084442 | its layout |
 | jetpac_REFERENCE_ALL_SPRITES.png | df64f7b62826bd6022256c6f0f36a7f4 | every figure whole, game default colours |
 | jetpac_preview.png | 31264b7a6145ea459016ed1d8085e752 | phase A preview frames (free run) |
-| jetpac_v11_sprites.nex, jetpac_v11_enhanced.nex; jetpac_loading.scr, jetpac_enhanced_colours.json, enNextZX.rom; jetpac_v11_PAINTING_SPRITES_enhanced.png + _layout.json | bd4a51d1, 00cce39c; 68737f5c, 0f01efde, 8c34d957 | Jon Attree's Jet Pac .nxc v1.1, the record's opt-in rework (games/jetpac.md "Rework v1.1"): builds (auto --altrom-fill whole: jetpac_sprites.nex / jetpac_enhanced.nex) and its inputs: the tape's screen, the Spec256 Enhanced map (local only), NextZXOS's ROM for its verifier; its painted sheet |
+| jetpac_v11_sprites.nex, jetpac_v11_enhanced.nex; jetpac_loading.scr, jetpac_enhanced_colours.json (enNextZX.rom: now in _common/); jetpac_v11_PAINTING_SPRITES_enhanced.png + _layout.json | bd4a51d1, 00cce39c; 68737f5c, 0f01efde, 8c34d957 | Jon Attree's Jet Pac .nxc v1.1, the record's opt-in rework (games/jetpac.md "Rework v1.1"): builds (auto --altrom-fill whole: jetpac_sprites.nex / jetpac_enhanced.nex) and its inputs: the tape's screen, the Spec256 Enhanced map (local only), NextZXOS's ROM for its verifier; its painted sheet |
 
 ## Lode Runner - `lode_runner/` (games/lode_runner.md; hardware: untested)
 
@@ -294,7 +302,7 @@ Images an agent made for review (they show game graphics) go in docs/review/<gam
 | match_day_REFERENCE_ALL_SPRITES.png | - | every figure drawn (+ _layout.json), not read back |
 | match_day_PREVIEW.png | - | original / planned at RZX frames 2200, 3760, 5400, 6100 |
 | match_day_PREVIEW_solid.png | - | same, players solid: enclosed gaps in the pitch green (Dean 2026-10-20) |
-| enNextZX.rom; match_day_v2.nex, match_day_v2_sprites.nex; match_day_v2_JNEXT_trophy.png | 8c34d957; 02fd1835, ec0706e9 | Jon Attree's opt-in rework (games/match_day.md "Rework (opt-in)": whole alt ROM image + start-up tail 0xBE00; `auto --altrom-fill whole`): NextZXOS's ROM for its verifier, the builds, and the JNext capture of the trophy screen (Dean's plain / sprites corrupted, the rework's clean) |
+| (enNextZX.rom: now in _common/); match_day_v2.nex, match_day_v2_sprites.nex; match_day_v2_JNEXT_trophy.png | 8c34d957; 02fd1835, ec0706e9 | Jon Attree's opt-in rework (games/match_day.md "Rework (opt-in)": whole alt ROM image + start-up tail 0xBE00; `auto --altrom-fill whole`): NextZXOS's ROM for its verifier, the builds, and the JNext capture of the trophy screen (Dean's plain / sprites corrupted, the rework's clean) |
 | match_day_PREVIEW_dive.png | - | keeper dive at frames 3746-3790: top original (torn), bottom planned (halves locked) |
 
 ## Cyclone - `cyclone/` (games/cyclone.md; sprite build verified in software; hardware: 25c1b1e0 loads, runs and plays for a few minutes, user 2026-10-21)
@@ -469,17 +477,1768 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | WitchElite.z80 | 5fe4ae2cc13c5b8de7aecac075683b80 | same, WitchElite.rzx (PC 0xAB64, others PC 0xFEFE) |
 | ReidquatElite.z80 | c0eefc54f52bd9a7c4c580cafdbc7302 | same, ReidquatElite.rzx |
 | eliteRZX.txt | 9ea3c0773628599f7f5153588df98530 | the author's notes on the recordings |
+## Green Beret - `green_beret/` (games/green_beret.md; 1.3, verified on 4 recordings for both colour choices)
 
+| File | MD5 | What |
+|---|---|---|
+| green_beret.z80 | c1a76349d08289810323bae0e62a9102 | the original snapshot (TOSEC Green Beret (1986)(Imagine)[a2][a2].z80) |
+| gb_nocheat.rzx | 611ba6de6e0153c602c902b6364e4939 | recording, no cheats, 16,778 frames |
+| gb_cheat.rzx | 0bcc05b3d80db4bceadc34612b213f59 | recording with cheats, three stage intros, 26,018 frames |
+| gb_weap.rzx | 1c17398d4693cd650925a084aa085215 | recording, the weapons, 12,012 frames |
+| gb_stage4.rzx | 215f89d38964f24b0d34881ad1b6469d | recording, stage 4, 30,002 frames |
+| green_beret-loading.scr | 3338d3e48b286e44d151d0bbee1b9391 | the tape's loading screen as its loader leaves it (TOSEC Imagine tzx); the start screen and the _loading builds |
+| green_beret.nex | 283484a93a6eda05a4ecc5c7a9d1447b | plain conversion |
+| green_beret_sprites.nex | f9ee0661576e11216db9598d3d591bf4 | sprites, Spectrum colours with the dark grey ring |
+| green_beret_sprites_loading.nex | 3bc3373216912fff9f31b76aaf187167 | the same with the loading screen (the published 1.3 default) |
+| green_beret_enhanced.nex | efb07e67b9148eb57f6e6289e037b5e2 | Enhanced: Jon's painting on per-group palettes, black lines, coloured stage intros |
+| green_beret_enhanced_loading.nex | 75b25faf2d651d2177f7effd21496354 | the same with the loading screen (the published 1.3 Enhanced) |
 
+## The Great Escape - `great_escape/` (games/great_escape.md; 1.1 with the cooler fix, verified on 4 recordings)
 
+| File | MD5 | What |
+|---|---|---|
+| great_escape.z80 | ff5eae3b61188cb5095a6177c3c34a06 | the original snapshot |
+| recordings/great_escape_play1.rzx | a620b9acd1a3cb40e99d1b934a831712 | play recording |
+| recordings/great_escape_play2.rzx | 671be60eff313f3bd5c2749ddea66ca0 | play recording |
+| recordings/great_escape_restart.rzx | 616fb43369de50f27a1eb8dbf55a4afd | recording through a restart |
+| recordings/great_escape_result.rzx | 23055077eb67b146c63c380791e891e7 | controlled native result fixture; not a natural completion |
+| input/great_escape-loading.scr | 6261b45324944deeea455a48a126444c | the original loading picture; not a recording |
+| input/great_escape.pok | 7f61c780cc1d94e0fc2407c4e34206a4 | the archive trainers; not a recording |
+| art/period-v5-mess/colours.bin | 5a370ac41ba0a573bde0315652d66d09 | painting input: Jon's sprite edits and thinner outlines, a first scenery pass, McQueen's film look, the mess hall people (2026-11-09 to 11-27) |
+| art/period-v5-mess/world.bin | 911344b8380ecd217e92669187817dda | painting input (scenery) |
+| art/period-v5-mess/palette.bin | 95b816890860ca9e9f2b32804d87596e | painting input (day palette) |
+| art/period-v5-mess/palette-dusk.bin | 19ff7210d18b3d263c826d6610ee078f | painting input (dusk palette) |
+| great_escape.nex | 326a79986f348693816f6a7d6b6bf535 | plain conversion |
+| great_escape_cpu.nex | 6d59598f8664a8256978bd2cac6497b8 | CPU copy path |
+| great_escape_cpu_enhanced.nex | 0e00340b42de04b2241276b4fcc36cc3 | CPU copy path, Enhanced |
+| great_escape_cpu_enhanced_loading.nex | 2625dae7297a996c26d49285c6f34fb9 | CPU copy path, Enhanced with the loading screen |
+| great_escape_cpu_loading.nex | 9400b357cd6454f94f47a3cc03311d8b | CPU copy path with the loading screen |
+| great_escape_enhanced.nex | cf5a145118186b702f6b56b76e696e6c | Enhanced: period colours on Layer 2 |
+| great_escape_enhanced_loading.nex | b0a2eb65b2196d81ab26704b7558fb5c | Enhanced: period colours on Layer 2 with the loading screen |
+| great_escape_mcqueen.nex | 8681d7ef8491c8a5c71b17ea89f88a31 | McQueen outfit |
+| great_escape_mcqueen_enhanced.nex | 23981f529b0a4e6ca57ce359c203a868 | McQueen + Enhanced (the cooler ball, facing the wall) |
+| great_escape_mcqueen_enhanced_loading.nex | cd20b24059632b6900aa296f71f293a5 | McQueen + Enhanced (the cooler ball, facing the wall) with the loading screen |
+| great_escape_mcqueen_loading.nex | 72dd767a771dcd33690555b63f7f3fe2 | McQueen outfit with the loading screen |
+| great_escape_sprites.nex | ee15439f43bc1cbbe2b87a3ca8856487 | default (the original picture) |
+| great_escape_sprites_loading.nex | 3afab68205cb2cf33f9034889ed5d516 | default (the original picture) with the loading screen |
+## Super Tank Simulator - `super_tank_simulator/` (games/super_tank_simulator.md; only the file below is here, the rest of the folder comes with the game's own reference PR)
+
+| File | MD5 | What |
+|---|---|---|
+| super_tank_simulator-hiscore.rzx | f0e6ba57de07936261ff6fb0fcbab86e | machine-played recording, one segment, 2,946 frames, from the end of super_tank_simulator-bot.rzx segment B at the fortress with the POKEs put back and the score set to 1,500: three deaths, game over, the high-score entry, the table, the title and a new game |
+
+## Turrican II - `turrican_2/` (games/turrican_2.md; only the files below are here, the rest of the folder comes with the game's own reference PR)
+
+| File | MD5 | What |
+|---|---|---|
+| Turrican_II_PAINTING_SPRITES.png | c567e233630751b3279dc5f78beb3309 | the owner's approved painted sheet (Enhanced colours, 1.2); passed to auto as --tape, read by name |
+| Turrican_II_PAINTING_SPRITES_layout.json | e3cbdba0c7de0114b1bd07e408dabe29 | the sheet's layout (which graphics byte and bit each sheet pixel is); 12.9 MB |
+
+## Impossamole - `impossamole/` (games/impossamole.md; only the files below are here, the rest of the folder comes with the game's own reference PR)
+
+| File | MD5 | What |
+|---|---|---|
+| Impossamole (1990)(Gremlin Graphics Software).tzx | 66208dd233f9b994ef743f50f97428d7 | the tape (Gremlin TZX) |
+| impossamole-tape-entry.z80 | 87f938a8549d43f723bb63bfd3e9af55 | the tape entry: SkoolKit 128K LOAD of the TZX to the BASIC USR $CC25 |
+| impossamole-level-1.rzx | ced14507f66bf9d6dc98df100e4a83cf | level 1 section of the archive recording (its own snapshot) |
+| impossamole-level-2.rzx | dff8b1ca590185992ca43fde626f3d66 | level 2 section |
+| impossamole-level-3.rzx | 8a4331d1ffcec78974f1cdb491ad67fa | level 3 section |
+| impossamole-level-4.rzx | 9548fee5fa52b53d169ec641c8fa04b2 | level 4 section |
+| impossamole-level-5.rzx | 8f0157c29efeb59636e98baa12245096 | level 5 section |
+| impossamole-gameover.rzx | cb37c4ae69d8458d5aa39d66e93e672e | machine-played: level 1 start, no input until game over, the title with LAST SCORE |
+
+## 3d_stock_car_championship - `3d_stock_car_championship/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| 3d_stock_car_championship.rzx | e1058a0bf7315e2afc953705683c4d8c | record input (3d_stock_car_championship) |
+| 3d_stock_car_championship.z80 | 56f151581bbcada775bb9e180bf4df9d | record input (3d_stock_car_championship) |
+
+## abu_simbel - `abu_simbel/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| abu_simbel.pok | b7b419c0beebc02d18d6fec8e2520b60 | not a recording: the three archive cheats (Immunity B0EF, Infinite lives BA44, No enemies B335), each tested alone on this release, for the .nxc |
+| abu_simbel.z80 | 2909c2f0f18eca08479a74ad6dc8d193 | record input (abu_simbel) |
+| attract.rzx | 3928e5ffbdeacc81d1161ba09bd3619e | record input (abu_simbel) |
+| c_r1.rzx | 7f4a377fc80f09762d7631a240b72529 | record input (abu_simbel) |
+| c_r16.rzx | 7fbabfb46a9aa13385daf5f190197b21 | record input (abu_simbel) |
+| c_r24.rzx | c40116b8e408eec357b11bf4a2113291 | record input (abu_simbel) |
+| c_r32.rzx | 11bfd0bdd6f50129f5a588d26bb1a73c | record input (abu_simbel) |
+| c_r40.rzx | 44700a0525e54f94d7a2fa842b733120 | record input (abu_simbel) |
+| c_r8.rzx | 82ef895cf62b88b51fb8cbe2f8071a12 | record input (abu_simbel) |
+| gameover.rzx | fc18efd4ebca20d01057d685ae40c9a1 | record input (abu_simbel) |
+| nocheat1.rzx | 8f65776f3040ec82e7ecbe5ecee5d15e | record input (abu_simbel) |
+| rand1.rzx | 93ef3855c756bed29709ec3a267ed027 | record input (abu_simbel) |
+
+## alien_8 - `alien_8/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| alien_8.tap | 59a600437365ada156ec9e7df54f99a2 | record input (alien_8) |
+| alien_8.z80 | 91a07828482c3e9b0fb76564abe3fe87 | Alien 8 (1985)(Ultimate Play The Game).z80, the original 48K release. |
+
+## alien_highway - `alien_highway/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Alien Highway (1986)(Vortex)[aka Encounter 2].tap | deb9dc45642681d6e218c08e2f9930f2 | record input (alien_highway) |
+| Alien Highway - Encounter 2 (1986)(Vortex Software).pok | 4169c19afa59bc954c6d9dbdbf850489 | record input (alien_highway) |
+| Alien Highway.POK | 6a96abedf85384a66c5a80fd4a56b227 | record input (alien_highway) |
+| Alien Highway.SCR | 57f068fba73d9cca231e7753931289d8 | record input (alien_highway) |
+| alienhighway.rzx | 4df84e71eea8591dfd981b734ce29a7e | record input (alien_highway) |
+| overspec-classic.zip | 265294913904e64c16086e0df149ba02 | record input (alien_highway) |
+| start.z80 | cd9b4a722898c9f31f959b5b2767635f | record input (alien_highway) |
+
+## altered_beast - `altered_beast/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Altered Beast (1988)(Activision).tzx | f0aea482013194f4ec6d3f6ce24a2aa8 | record input (altered_beast) |
+| ab_2p.rzx | 1f0c421180e88a59f8d65f00a79508ee | record input (altered_beast) |
+| ab_first.rzx | 741757929bd0c29f2f8c1673ff2afa52 | record input (altered_beast) |
+| ab_level.rzx | 2d8a91e847f7a29239abfbc377b72200 | record input (altered_beast) |
+| ab_walk.rzx | 5ab87d148e1a091e784683be67c0502b | record input (altered_beast) |
+| altered_beast.z80 | 9df49e056fdf38a2f6da21fc4dfbf34f | record input (altered_beast) |
+
+## arc_of_yesod - `arc_of_yesod/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| arc_a1.rzx | f4b47a0ca10c75e89b5b731b9f6db84f | record input (arc_of_yesod) |
+| arc_a2.rzx | bd662a3bb1848e35a59bb1ef9a8b4f33 | record input (arc_of_yesod) |
+| arc_a3.rzx | 195dbf965ee2bf62ec46327fcbcd169d | record input (arc_of_yesod) |
+| arc_a4.rzx | b371df0b56e022feef713e0062f37ec1 | record input (arc_of_yesod) |
+| arc_a5.rzx | bd634955b38e4e1321bc779ffd6eb391 | record input (arc_of_yesod) |
+| arc_a6.rzx | 437974ffc7af9b4b8ce37fe9b0e0159d | record input (arc_of_yesod) |
+| arc_end.rzx | a3b31139f22237be72982b0e39b91956 | record input (arc_of_yesod) |
+| arc_h1.rzx | fefdd9c8fe7731db11aa8904cb1f13b3 | record input (arc_of_yesod) |
+| arc_of_yesod.z80 | f58236395e737aaa0fac1f8476711ad8 | record input (arc_of_yesod) |
+| arc_of_yesod_loading.scr | 6bd06bf856a433460084f151fc75ebad | record input (arc_of_yesod) |
+| arc_over.rzx | 0cbcb9da51f767a3d547dc86a6fac9d3 | record input (arc_of_yesod) |
+| arc_s1.rzx | 4b0c817392bf743abaaadd51ba7fd5cd | record input (arc_of_yesod) |
+| arc_tele.rzx | 13caed59a7255a053ea180163401f847 | record input (arc_of_yesod) |
+
+## arkanoid - `arkanoid/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| ark_demo.rzx | 5ba0bf290c272fd55e57032e7467c50c | record input (arkanoid) |
+| ark_doh.rzx | 8f7d1ae2e48fb0b975182ae3bb1f9818 | record input (arkanoid) |
+| ark_play.rzx | 4c610277d707d4cfb9c05a794cd33abf | record input (arkanoid) |
+| ark_r17.rzx | c997392952e94f2868165f454afce5ce | record input (arkanoid) |
+| ark_r25.rzx | f708f9983888ef93d09233e0ae450071 | record input (arkanoid) |
+| ark_r9.rzx | c0daeb93d809f1ab1bc146f6794da5b0 | record input (arkanoid) |
+| arkanoid.z80 | 1f0faef52a701cfc9434e2745ccb7fc2 | record input (arkanoid) |
+
+## army_moves - `army_moves/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Army Moves (Part 1) (English).256 | cff317d26df3749cc3916b3fc22ac671 | record input (army_moves) |
+| Army Moves (Part 2) (English).256 | b8f4aa91ed6d84333e56dcc94c43a758 | record input (army_moves) |
+| army_moves.z80 | 9c14e2564e3f9956ff6ff973dac77537 | Army Moves (1987)(Imagine)(128K)[re-release].z80, the 128K re-release: both parts in one snapshot, AY music. |
+| army_moves_loading.scr | 288afbcde9dafeb403db600468753e1b | record input (army_moves) |
+| p1cheat.rzx | 8cb9720d9347e5a8598bf0bfe06f94dd | record input (army_moves) |
+| p1full.rzx | e14dea10cd36b6653bbcbcdcaf505774 | record input (army_moves) |
+| p2cheat.rzx | 7f0cb9ad6ab67f6a0e544010625de632 | record input (army_moves) |
+| p2full.rzx | 50b1928e1879dee86850f1767a520332 | record input (army_moves) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (army_moves) |
+
+## movie - `art/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| colours.bin | bff12e787feef2cef0480341cbe5f686 | record input (movie) |
+| hud.bin | 938916cb9df0867d32a070379bda02ec | record input (movie) |
+| painting.json | 07cf9fb2a3bb8f37301106dfb68136d6 | record input (movie) |
+| palette.bin | b7309f13dfa4ea6070f8ebc1834091b0 | record input (movie) |
+
+## atic_atac - `atic_atac/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Atic_Atac_1983_Ultimate_Play_The_Game_a.z80 | 06b11e63d60401666332a61626a5789c | record input (atic_atac) |
+| t.rzx | c289ea58d3462e6f036a89217c676be1 | record input (atic_atac) |
+| walk1.rzx | 7775e035f5ba77dfe1339dabe5a1fa82 | record input (atic_atac) |
+| walk2.rzx | 9915aed994a27fc36e8cd37c37614d2b | record input (atic_atac) |
+
+## atom_ant - `atom_ant/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| atom_ant.256 | 057fea528187ea2d518e77fd7b146aaa | record input (atom_ant) |
+| atom_ant.tap | 404e992b4edceb10ef8fae9dfaac364b | record input (atom_ant) |
+| atom_ant.z80 | 2ae624d49075367226a59766c860ea21 | Derived start state: Atom Ant (1990)(Hi-Tec)(48K-128K).tap (MD5 404e992b) loaded on a 128K machine and stopped at 9FF4, the game's own start once the AY music b |
+| atom_ant_loading.scr | 9f8b3417ce05f83346309e643bb58536 | record input (atom_ant) |
+| atom_ant_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (atom_ant) |
+| atom_ant_panel.bin | b8fc47099bb732034ec47e346ad29371 | record input (atom_ant) |
+| k1.rzx | df71849a88441ad93352ef77b126df8a | record input (atom_ant) |
+| k2.rzx | 191fb968108fb2d690ee83341aac85a0 | record input (atom_ant) |
+
+## auf_wiedersehen_monty - `auf_wiedersehen_monty/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| auf_wiedersehen_monty.pok | 2ac624d13fb1790dbba8b90ad03dccca | not a recording: the archive's five cheats, each checked against the 128K release's code, for the .nxc |
+| auf_wiedersehen_monty.z80 | f9a864d1fec2a17e88d8e3259861182d | the snapshot in aufmonty.rzx, extracted: the verification start (the release targets TOSEC Auf Wiedersehen Monty (1987)(Gremlin Graphics Software)[128K].z80, sa |
+| aufmonty.rzx | 52de68f47777eaaab706b7b547aa79a6 | record input (auf_wiedersehen_monty) |
+
+## batman - `batman/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Batman_PAINTING_SPRITES_painted.png | 006a3d9c4e1677c81ade69fc0b922e6d | record input (batman) |
+| batman-target.pictures | 762f896feb4d51f8d5567b6ab075a9ca | record input (batman) |
+| batman1.pictures | 7583111419417eb072f28a5ebf6f9cca | record input (batman) |
+| Batman (1986)(Ocean Software Ltd).Tap | 371a3d3745f88359e7ac2d712837b591 | record input (batman) |
+| Batman (1986)(Ocean Software Ltd).z80 | af9f1a6fb79c47bdf9a3ac15a5fef9c7 | record input (batman) |
+| Batman_PAINTING_SPRITES_layout.json | 66d20e72054b3d446517af3998504928 | record input (batman) |
+| batman-target.rzx | dc2777673dee05ec7591157bebdbd97b | record input (batman) |
+| batman1.rzx | 68b2492b14d871ea925ba989d2a88bcd | record input (batman) |
+
+## beyond_the_ice_palace - `beyond_the_ice_palace/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| beyond_the_ice_palace.pok | 8bbdf4702cfaf4ba950e93496fb034b8 | not a recording: the five archive cheats translated to this 128K release (the archive's POK has 48K addresses), for the .nxc |
+| beyond_the_ice_palace.scr | a3b227dd3655d4d4db6ad5960b9c83cb | not a recording: the matching tape's loading screen (6,912 bytes) |
+| beyond_the_ice_palace.z80 | 1c1af4775bc0114f7b94edb7de2d4070 | record input (beyond_the_ice_palace) |
+| death.rzx | 5384195b422d93678a7452119585efd3 | a one-life fixture: explore's state at frame 9,999 with 0x7AC0 = 1 (lives) and 0x7AD1 bit 5 cleared (start invulnerability), to reach death, game over and attra |
+| explore.rzx | cfeb20c2020750571f452ca27c72c4f3 | record input (beyond_the_ice_palace) |
+| intake.rzx | 13acb231b6461b7b1e45f111a631e4af | record input (beyond_the_ice_palace) |
+
+## bomb_jack - `bomb_jack/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| bj_lvl01.rzx | 1c70aabb91c95d9de95400edd0809188 | record input (bomb_jack) |
+| bj_lvl02.rzx | e9a3137cb70a52e38668516512c042b9 | record input (bomb_jack) |
+| bj_lvl03.rzx | b14a78389e3b5c8b3b6a651f0114c2d2 | record input (bomb_jack) |
+| bj_lvl04.rzx | 68586f24df7b911757be5e61f3a36e10 | record input (bomb_jack) |
+| bj_lvl05.rzx | c8259202a1add6a124e2e4c3d9ca7cd5 | record input (bomb_jack) |
+| bj_lvl06.rzx | 2ca323412665abe86600b9609ec5d0c5 | record input (bomb_jack) |
+| bj_lvl07.rzx | 058fce0c65fd577c6a6c991b5d3462ef | record input (bomb_jack) |
+| bj_lvl08.rzx | 40f3e7b2908ec705a6ad21cd0a0f9621 | record input (bomb_jack) |
+| bj_lvl09.rzx | 1b2ef227b4aec0be107502b1192bc3a4 | record input (bomb_jack) |
+| bj_lvl10.rzx | 726792a8b9bd8f8d3a28130ee0bbc935 | record input (bomb_jack) |
+| bj_lvl11.rzx | 88d63efc01671d1245e979ae6386fea2 | record input (bomb_jack) |
+| bj_lvl12.rzx | b52ada8629070d827983a1e9002d16b4 | record input (bomb_jack) |
+| bj_play.rzx | 94292dd440ba9177d6447bd0e5f00d4e | record input (bomb_jack) |
+| bj_pow1.rzx | d381e9ced9ec5e3c6138528380f8c186 | record input (bomb_jack) |
+| bj_pow3.rzx | bfe11851d69f027b5c6b84bca7fa68db | record input (bomb_jack) |
+| bj_random.rzx | c56ac01ea55a393b3fbc9d621cb10d95 | record input (bomb_jack) |
+| bomb_jack.z80 | 08e760e82721540898b57b8a1f277659 | record input (bomb_jack) |
+
+## booty - `booty/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 78afb53af394c607ce855ce291227f7f | record input (booty) |
+| booty.256 | 62ccf9b7af0e5d58e3186388107fd70b | record input (booty) |
+| booty.z80 | 0b2cb0c5a033e853d62c3a5e492f8bc0 | Booty (1984)(Firebird).z80, the main dump at its title (48K, beeper). |
+| booty_loading.scr | d09b4390902bd3d61a35554eb4f06e6e | record input (booty) |
+| die.rzx | b11f5d670217fc435256a179f5f347bb | record input (booty) |
+| hid.rzx | ae23a51543b9478d5ae9f82e970b966c | record input (booty) |
+| over.rzx | 9b94c738232d24fcc4c8e956afe2337b | record input (booty) |
+| rooms.rzx | cef0d72dfb456e41b47aeb95966a601d | record input (booty) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (booty) |
+
+## bravestarr - `bravestarr/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| BraveStarr (1987)(Go!).pok | 700632cb65ce3155ad89d5d68875c30b | record input (bravestarr) |
+| BraveStarr (1987)(Go!).tzx | e390b47e8d6ef140b6536baf862deb95 | record input (bravestarr) |
+| BraveStarr (1987)(Go!)[128K].z80 | 54806bd3eb71452ae2342a5d034ac015 | record input (bravestarr) |
+| bravestarr.rzx | ec73d291688ded0ff9545d02a37548da | record input (bravestarr) |
+| loading.scr | 4362c0b070148efa29c4019d4a4a0d78 | record input (bravestarr) |
+| overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (bravestarr) |
+| start.z80 | 86cb9986114e24cd1f2d4e47d0a467c8 | record input (bravestarr) |
+
+## bruce_lee - `bruce_lee/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| BRUCE.scr | fd3cce1f2481373716de0fed62335674 | record input (bruce_lee) |
+| bruce_continuous.rzx | e6e9311f0b88531ab725d47020bc89b7 | record input (bruce_lee) |
+| bruce_death_gameover.rzx | dc4516eb4947a4de95d0ffd8016100ba | record input (bruce_lee) |
+| bruce_lee.z80 | 6e088cc665d1cdbcd32effa061ad6e8e | record input (bruce_lee) |
+| colour-source.256 | eba01279d6c7bf307a28b25782aa2083 | record input (bruce_lee) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (bruce_lee) |
+
+## bubbler - `bubbler/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| bubbler.z80 | 85d7841306333321838d372ea8797ff2 | record input (bubbler) |
+| continuous-play.rzx | 284fab24e97cc2e3b7665cf7379a7c34 | record input (bubbler) |
+| next-level-complete-coverage.rzx | 6b77f6cf7d446e9370300e4b2302a885 | record input (bubbler) |
+
+## cabal - `cabal/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cabal (1988)(Ocean Software)(128k).pok | 5379d423bb306570999a49c0eb1705ad | record input (cabal) |
+| Cabal (1988)(Ocean)[128K].tap | 76c5e8a03ff562d2c89908b0586e6247 | record input (cabal) |
+| Cabal (1988)(Ocean)[128K].z80 | 567b14cb6be3b9cd0c30bdacbb2be0c0 | record input (cabal) |
+| Cabal - 128k.pok | e4ea9b362792c81c83f2a1e4d8991165 | record input (cabal) |
+| boss-silhouettes.json | d1d934377535098e052ef783688f7f24 | record input (cabal) |
+| cabal-gameover.rzx | ef4b4f7e7a971b6737f0963a33c88f08 | record input (cabal) |
+| cabal.rzx | 5811924f8836d9cb5d4f8ac758a10b4d | record input (cabal) |
+| cabal.z80 | c6a59faf1619e08b2ae621b04c6b8642 | record input (cabal) |
+| cabal_checked.pok | fb80679f35d217dcca7acf9b82d3e2f4 | record input (cabal) |
+| cabal_loading.scr | 5c1221b6c4d63bf9fa87f0695d159010 | record input (cabal) |
+
+## cauldron - `cauldron/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cauldron (1985)(Palace).z80 | d0788bcf0f43328508bba9d1a1d7370d | record input (cauldron) |
+| cauldron.rzx | 6974898953de6e279369a77d796407ea | record input (cauldron) |
+
+## cauldron_2 - `cauldron_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cauldron II - The Pumpkin Strikes Back (1986)(Palace Software).pok | e25bbd120977edc7129a14731990aa7b | record input (cauldron_2) |
+| Cauldron II - The Pumpkin Strikes Back (1986)(Palace Software).tap | 96a4417aac819d1c40b4ee70280fc506 | record input (cauldron_2) |
+| cauldron2-gameover.rzx | 35c33c1943893580700807fbdfbd1eef | record input (cauldron_2) |
+| cauldron2-play.rzx | 2f95c1656fa5f1af6f10657ec263d7d0 | record input (cauldron_2) |
+| cauldron2-start.z80 | 8c6aaadb35bb9811ea5ecf0a4d4325bf | cauldron2.rzx's start state (the title, IM 2): the game body equals the TOSEC Palace TAP's headerless block; 42 game bytes are run-time state, carried by the .n |
+| cauldron2.rzx | af6ab07c3967fd824266bb497c59ad94 | record input (cauldron_2) |
+
+## chase_hq - `chase_hq/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| chase_hq.z80 | cedb31d5860815ef7e871ee249744de5 | Chase H.Q. (1989)(Ocean)(128K).z80, the archive's 128K snapshot at the menu. |
+| chase_hq_art.bin | 83797b5c34542c17b23d610722d54283 | record input (chase_hq) |
+| chase_hq_loading.scr | aed0ca7e0dc3b00f1a0a55c12f5359f6 | record input (chase_hq) |
+
+## chuckie_egg - `chuckie_egg/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Chuckie_Egg.rzx | 7697943d44c33dbef1c073332e36dfc0 | record input (chuckie_egg) |
+
+## cobra - `cobra/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cobra.z80 | 0268fb4d76200708849269c9747b65ff | record input (cobra) |
+| cobra_colour_all.rzx | 03fd4a0c9201a852cec29cf71f2d6553 | record input (cobra) |
+| cobra_colour_lives.rzx | fc88a7c3a48ca12986a21665c01c67dc | record input (cobra) |
+| cobra_colour_nocheat.rzx | 9fca29663b99a44dd2422312d58a6ae1 | record input (cobra) |
+| cobra_mono_all.rzx | 91a9635ae07cfcda15f69c22e476cd78 | record input (cobra) |
+
+## comando_quatro - `comando_quatro/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 14fb1848abad9e9b03e3742350ec9397 | record input (comando_quatro) |
+| a2.rzx | b6c3b91d7f6a27c87baa8a3347a6bb15 | record input (comando_quatro) |
+| a3.rzx | 74f732e1946ae22de18da86dad157ad1 | record input (comando_quatro) |
+| comando_quatro.z80 | 47ff99afedc9f0af0030b63d1fa4d098 | Comando Quatro (1989)(Zigurat)(ES).z80, the 48K beeper game; Spanish menu, no English release in the archive. |
+| comando_quatro_loading.scr | d5f1b3bd3e27d3920f8d253883fc6b26 | record input (comando_quatro) |
+
+## comando_tracer - `comando_tracer/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Comando Tracer (1989)(Dinamic Software)(es).pok | e16754a88d233332f1116c34178b9570 | record input (comando_tracer) |
+| Comando Tracer (1989)(Dinamic Software)(es).z80 | 61c124653c2c389fe483992517441933 | record input (comando_tracer) |
+| Comando Tracer (1989)(Dinamic Software)(es)[48-128K].tap | e510b52d529c96dfd9ea2a79e7ab1162 | record input (comando_tracer) |
+| Comando Tracer (1989)(Dinamic Software)(es)[48-128K].tzx | 589028f15b3966805e5881d38c1a84cb | record input (comando_tracer) |
+| Last Commando, The (1992)(Summit Software)[48-128K][aka Comando Tracer].tzx | 404b5708b5e24f60784239dd051cd3ba | record input (comando_tracer) |
+| comtracer.rzx | 7fc715a9e960892d5fbc90e01accaccf | record input (comando_tracer) |
+| gameover-play.rzx | c63f4a4319ac091ce0a7a4102dfae454 | record input (comando_tracer) |
+| loading.scr | d9b47a59cff1eadc95a76034464bd8a3 | record input (comando_tracer) |
+| overspec-comando-core.zip | 63b482733d607ab022dad59b2e54c720 | record input (comando_tracer) |
+| recording-start.z80 | 2c5f5b7c991fe2fb6b8db3c652216153 | record input (comando_tracer) |
+| target-play.rzx | 1ea21e29f2c01eaf0b5f6dfcb74cc1af | record input (comando_tracer) |
+
+## cookie - `cookie/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cookie.z80 | be8173da315689ba0aa6e9e1643a0f23 | TOSEC "Cookie (1983)(Ultimate Play The Game)[a][16K].z80": the 16K game at its menu. The tape: "Cookie (1983)(Ultimate Play The Game)[16K].tzx". |
+| cookie_colours.json | cbf33af1f5040ba17617c7272f604a19 | record input (cookie) |
+| cookie_loading.scr | c155a924e406c59e90cf9f75ba87ccb1 | record input (cookie) |
+| cookie_m2.rzx | 4835522afbec6a1f37ac66e9a493fe2e | record input (cookie) |
+| cookie_m3.rzx | 8afe9a8ccd225722fb6a6190e73792b7 | record input (cookie) |
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (cookie) |
+
+## crystal_kingdom_dizzy - `crystal_kingdom_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| crystal_kingdom_dizzy.pok | f937815ebbbe2e0baeabfa99a959235b | not a recording: the cheats in the .nxc, each checked against this release's code |
+
+## cybernoid - `cybernoid/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cybernoid - The Fighting Machine (1988)(Hewson Consultants)(128K).z80 | 92ad5a23acfe06f0756ae2d503ab31cc | record input (cybernoid) |
+| death-restart-128.rzx | 656f7319057a13e7e2dc1abfcfc9d81c | record input (cybernoid) |
+| level0-128.rzx | b05a7755c8c4d028a6637f441a345148 | record input (cybernoid) |
+| level1-128.rzx | ecf355bb31773207e3a2f2356d0214b0 | record input (cybernoid) |
+| level2-128.rzx | 7b3b4629b7ccd457566e405d3d985816 | record input (cybernoid) |
+
+## cyberun - `cyberun/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Cyberun (1985)(Ultimate Play The Game).pok | b2b8347b2753160db92c45ed28d2ad7c | record input (cyberun) |
+| Cyberun (1985)(Ultimate Play The Game).tap | 980c804685c585bb16348551869ba891 | record input (cyberun) |
+| Cyberun (1985)(Ultimate Play The Game)[a].z80 | 7df9852d573a1430b305e52d186af87d | record input (cyberun) |
+| cyberun_cheats.z80 | dd069c06a1326d42eb13c6480b39a727 | record input (cyberun) |
+| cyberun_cheats_fullship.z80 | 5a56ea88a0ec636c31189d9f5d27709c | record input (cyberun) |
+| cyberun_cheats_fullship_no3.z80 | 7e31c42334cf766c06d6ed91cb3000cf | record input (cyberun) |
+| cyberun_directed_cargo_delivery.rzx | f8a2b62e6bef5b25044596081fcc2bd9 | record input (cyberun) |
+| cyberun_directed_cargo_pickup.rzx | 87a274dac4aefdb95e973d67534be064 | record input (cyberun) |
+| cyberun_jon1.rzx | 4e29a623996ccb8a1fc70c10a50d6e54 | record input (cyberun) |
+| cyberun_jon3_cheats.rzx | 7965cb61ca409bbd461eb189707d5c43 | record input (cyberun) |
+| cyberun_jon4_fullship.rzx | d92f4a81446369ab974e1dadd59502f9 | record input (cyberun) |
+| cyberun_jon5_fullship_no3.rzx | e6e81529f8dffa4b53f0f1bdcfc6b2a3 | record input (cyberun) |
+| cyberun_loading.scr | db1abf9689189880fbc7b7bd01f85525 | record input (cyberun) |
+| cyberun_m1.rzx | 3f306f58fc09bb70f939dd50a758f6c1 | record input (cyberun) |
+| cyberun_trainers_checked.pok | 0ba4a9c1b2e239336c44fb0c116094d0 | record input (cyberun) |
+
+## cyclone - `cyclone/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cyclone.rzx | 77010f7b6d806fbe44bf6c5dcfc7bec8 | record input (cyclone) |
+| cyclone_scc_aircraft_167000.rzx | 6044da5a8458ad042f9e0cb55bc5e38d | record input (cyclone) |
+| cyclone_scc_aircraft_24500.rzx | c737e6252c1a7a8457263e151b2a4448 | record input (cyclone) |
+| cyclone_scc_crash_17800.rzx | 1e29775cc6df7f289dd2094169a410ba | record input (cyclone) |
+| cyclone_scc_gameover_179500.rzx | 5f792e811ed695461f950e87b30bb567 | record input (cyclone) |
+
+## darkman - `darkman/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| DARKMAN1.RZX | 8080888a7eafb62affbc686ee4d10bb9 | record input (darkman) |
+| DARKMAN1_start.z80 | 506154677af3a61237ce3cfc10bdefe5 | record input (darkman) |
+| DARKMAN2.RZX | e9566f76bcb5921ed3219d383353994c | record input (darkman) |
+| DARKMAN2_start.z80 | abf8eae5139664a3efd1a2217a904131 | record input (darkman) |
+| Darkman (1991)(Ocean Software)(128k).pok | 330efabe6806734e3dcf2e31a9904420 | record input (darkman) |
+| Darkman (1991)(Ocean)[128K].tzx | df83ed0c07669720b9a98ec73e0ca2fd | record input (darkman) |
+| Darkman (1991)(Ocean)[128K].z80 | 1d778f5a9691fcf4dbec960078a76d91 | record input (darkman) |
+| Darkman.scr | 41362d2840e91c42a1440549fea3ce4e | record input (darkman) |
+| darkman_tape_start.z80 | 5b736ef022a435976edf069b5cd4e736 | Zero-filled 128K start with the relocated BOOT bytes from the original Ocean tape, produced by darkman.tape_start. |
+| darkman_type10.rzx | e29e3ff3489e08f6af0a98d806d38092 | Level 5 directed type-10 figure recording. Sprite experiment only. |
+| level3_reset_contact.rzx | 25ecf5ef3635beb4e6aae6a0733cd499 | record input (darkman) |
+| target_level2_contact.rzx | c43e53f112f7072202e695d809da71a8 | record input (darkman) |
+
+## dizzy1 - `dizzy_ultimate_cartoon_adventure/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| dizzy1-enhanced-art.json | 2ff3c3c3333cc3590f70f37945114c9b | record input (dizzy1) |
+
+## double_dragon - `double_dragon/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Double Dragon (1988)(Mastertronic Plus).tap | 11bdbca5dedd65688699b1a646ccd36c | record input (double_dragon) |
+| double_dragon_start.z80 | 4d0e210215d820b31a5d9f4d2809585f | record input (double_dragon) |
+| doubledragon.rzx | 21993330c5b800a068d06c6cda185ef3 | record input (double_dragon) |
+
+## dynamite_dan - `dynamite_dan/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| dynamite_dan.z80 | 3470d12b21edb24d6b665dfac5e8d84d | record input (dynamite_dan) |
+| n1.rzx | 55dd68308812cf2490e6e15330e81b79 | record input (dynamite_dan) |
+| t1.rzx | f11c4b5902bfd78eb20b7515db1d9d29 | record input (dynamite_dan) |
+
+## dynamite_dan_2 - `dynamite_dan_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dynamite Dan II - Dr. Blitzen and the Islands of Arcanum (1986)(Mirrorsoft).tzx | c9485e5da096085181c8a7b77e6c0d39 | not a recording: the TOSEC tape, the .nxc target (TAP1 from it with dynamite_dan_2.z80 as the start; the loading picture at offset 652) |
+| dynamite_dan_2.pok | a24210c43bf12f2f11b835b4146825a9 | the archive .pok (12 entries), each checked against this release's code (games/dynamite_dan_2.md Cheats) |
+| dynamite_dan_2.rzx | 5843f6b67ce96762d15b4420d0136506 | record input (dynamite_dan_2) |
+| dynamite_dan_2.z80 | f2e0362acd3fc5df433c4de7c80ece22 | dynamitedan2-start.z80: the title, PC in the ROM BEEPER called by the game's sound player; the TOSEC TZX's code block in 38,893 of 38,910 bytes (the other 17 ar |
+| dynamite_dan_2_nxc.pok | 921557f0d3ef03d99af894684d57edcb | not a recording: the 8 menu cheats with their original bytes (5 archive entries as published, 2 replaced by targeted jumps, Super jump new) |
+
+## everyones_a_wally_updated - `everyones_a_wally/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| wallyrzx.rzx | 72c7d1f6c99407bc21d892d423e89964 | record input (everyones_a_wally_updated) |
+
+## exolon - `exolon/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| EXOLON.scr | e57f1a46fed24dfb566ff09f95e64a38 | record input (exolon) |
+| colour-source.256 | 7c7348250d324c2a4211236414e1dbd4 | record input (exolon) |
+| exolon.z80 | 87515df87645c4179a9ef90663774c7f | record input (exolon) |
+| exolon_lifecycle.rzx | d1781eec03758e9eb889492761594545 | record input (exolon) |
+| exolon_moving.rzx | 1d0d19f70a770ecf7da7cdb76631f97d | record input (exolon) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (exolon) |
+
+## fantasy_world_dizzy - `fantasy_world_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy 3 - Fantasy World Dizzy (1989)(Code Masters)(128K)[a2][a2].z80 | 2f84d85c52046a8b7a2ec6f2ebd415bc | record input (fantasy_world_dizzy) |
+| fwd128_walk1.rzx | 2ea8320807e3cf4be249466615a71b70 | record input (fantasy_world_dizzy) |
+| fwd128_walk2.rzx | 0569e9599e83d7d6dfc935e798b88771 | record input (fantasy_world_dizzy) |
+| fwd128_walk3.rzx | 9ac08c47f585a31db23d38964a41057b | record input (fantasy_world_dizzy) |
+
+## father_christmas - `father_christmas/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| deep1.rzx | 6dc6434bc006cb0a9e1f71393e164500 | record input (father_christmas) |
+| father_christmas.z80 | 71dd57b2ece2787dfff915bf3ba50d3f | Official Father Christmas Game, The (1989)(Alternative).z80, the 48K game stopped at its options menu with the tune playing; the archive has no 128K release. |
+| full1.rzx | a26887ce8127e88b95dbc35953feda02 | record input (father_christmas) |
+| full2.rzx | cca35c29a9ef5a1a33ee70bc6248bcb1 | record input (father_christmas) |
+| s1.rzx | 63b831f2689f719a26e0c1e6ca59fe93 | record input (father_christmas) |
+
+## finders_keepers - `finders_keepers/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| finders_keepers.pok | cb3a55627bde8b2732089797e8ecf0cf | not a recording: the cheats in the .nxc, each checked against this release's code |
+| finders_keepers.z80 | 0244e9b61aa18d6a9f1e77d102da1ea9 | TOSEC Finders Keepers (1985)(Mastertronic)[Magic Knight 1].z80, the 48K game (same file) |
+| fk_rooms.rzx | 77b308d34cd1027d4f95f825abd3caba | record input (finders_keepers) |
+| fk_s1.rzx | 25f65d59dbc2da108f436471ae8a4651 | record input (finders_keepers) |
+| fk_s2.rzx | eee69339117239f63d25eed54cdc8b31 | record input (finders_keepers) |
+| fk_s3.rzx | 221cac9f20119f7f401b8fee6e911599 | record input (finders_keepers) |
+
+## firelord - `firelord/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| FIRELORDENDING1.RZX | e9518e7ceafdaecf5d638f2b0001648b | record input (firelord) |
+| FIRELORDENDING2.RZX | 5a4b805b81f727961beb5856029f37b7 | record input (firelord) |
+| FIRELORD_FIRST.RZX | a7c8487af6472e9c8d2839203e94acd5 | record input (firelord) |
+| Firelord (1986)(Hewson Consultants).pok | 28bfad581eab1a5480308926daff50b6 | record input (firelord) |
+| Firelord (1986)(Hewson Consultants).tap | b4a945e13e2f86e29bc523428820fc66 | record input (firelord) |
+| Firelord (1986)(Hewson Consultants).z80 | 2c034bd9fe180798fb26fcfca3da0c18 | record input (firelord) |
+| firelord-candidates.pok | aefe04e6c3622704cdfceb90311c1827 | record input (firelord) |
+| firelord-charm-hint.rzx | 96809b6122c3d7a40c4b0a978ae6cd7e | record input (firelord) |
+| firelord-magic-place.rzx | 7b9e91124bcd4ea7d270d344c4c3686f | record input (firelord) |
+| firelord-tape-play.rzx | f6b3d4febce3061ba52bc3cccf5cc17d | record input (firelord) |
+| firelord-tape-start.z80 | e5d6ace5bf589a84ad8af4fce195302a | record input (firelord) |
+| firelord-trial-play.rzx | 9709eabdb3f68c480ebf4b0d483155ba | record input (firelord) |
+| firelord-trial.rzx | 8a9e1d1544f468fa60a0712fce8eb587 | record input (firelord) |
+| firelord.scr | 1250ad77d50b6ba1f601d4d431b438aa | record input (firelord) |
+| firelord.z80 | f0286cf8a9ff67e1cf6dbfbfea5a35ac | record input (firelord) |
+
+## flying_shark - `flying_shark/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| deep1.rzx | de807e87a8ebac5b2fb29163894b4b98 | record input (flying_shark) |
+| flying_shark.z80 | c545645a8688f24428492937125fbfcd | Flying Shark (1987)(Firebird).z80, the 48K loader snapshot at its PAUSE 0 with the game packed and the real loading screen shown; the archive has no 128K releas |
+| full1.rzx | 14d881f9e88e7ffc730b0267008fb71c | record input (flying_shark) |
+| s1.rzx | 4a09a43c5417063f204a9fd74c2a7f25 | record input (flying_shark) |
+
+## game_over - `game_over/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Game Over (Part 1) (English).256 | a09c38625d29b755c1234700943bf703 | record input (game_over) |
+| Game Over (Part 2) (English).256 | e15865a5b8ea0fab3c56ddc43effc1af | record input (game_over) |
+| game_over.z80 | e1c2ff3cfbd4f6f5a84034d57b666acf | Game Over (1987)(Imagine)(128K)[re-release].z80, the 128K re-release: both worlds in one snapshot, AY music. |
+| game_over_loading.scr | 3cdb0cbbd8b15c7eae4c3d52b7f6b4b5 | record input (game_over) |
+| play.rzx | 357694c819a45c29cca70a957d9ffb7a | record input (game_over) |
+| unlock.rzx | 8cad9cc1ca0e9718679b8df8874f5f2b | record input (game_over) |
+| w1b.rzx | 03f2ef0dad9137d1d90c091742b966de | record input (game_over) |
+| w1full.rzx | 79fa16a66c92698910c0b99130538917 | record input (game_over) |
+| w2full.rzx | 2f664cc96b00ddf3dac224aaa6016d84 | record input (game_over) |
+| walk.rzx | 7c319ec6ee3650814f7500ebd44c009a | record input (game_over) |
+
+## gauntlet, gauntlet_tape - `gauntlet/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Gauntlet (1986)(US Gold)(Side A).tzx | 51cc150a2cf4db091f61764d1156110e | record input (gauntlet_tape) |
+| Gauntlet (1986)(US Gold)(Side B).tzx | 2c64dd178f2dab735f002f066cdba2ca | record input (gauntlet_tape) |
+| gauntlet_colours.json | fde153bd0cc9b6f875b6e9fabc2f45a1 | record input (gauntlet) |
+| gauntlet_p1.rzx | d233f99220810698919fea1125b3c21f | record input (gauntlet) |
+| gauntlet_p1.z80 | b665f16dee469ee766a4ebccdccc03f6 | The rzxarchive's recording of the tape's first level block (Gauntlet RZX/Loading Blocks/1.rzx, SPIN 0.5, a 128K snapshot inside), cut at frame 1501: level 1 in  |
+| gauntlet_start.rzx | cdc7deee85d5d1f91042c2ddf2e76600 | record input (gauntlet_tape) |
+| gauntlet_start.z80 | 596acf039452f18c2b052671886279bf | The rzxarchive's Main Title.rzx (a 128K snapshot inside: the tape's front end loaded, the main game not yet), cut at frame 72: its "stop tape and press space" a |
+
+## ghosts_n_goblins - `ghosts_n_goblins/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| c0.rzx | d084850ff6f30fb556ea20e98fd1fd4d | record input (ghosts_n_goblins) |
+| c10.rzx | 42d602dadef75d3bf5cbd622a965828d | record input (ghosts_n_goblins) |
+| c2.rzx | 68327e074a999bd6743931cbd8300b4d | record input (ghosts_n_goblins) |
+| c4.rzx | 01e8345a498a3d04010da94fe3f727fe | record input (ghosts_n_goblins) |
+| c6.rzx | 73f4c9ac745a18b4cb01757e8368800a | record input (ghosts_n_goblins) |
+| c8.rzx | 8215dbe936fa91f5e4a3d5a07e3e2a20 | record input (ghosts_n_goblins) |
+| ghosts_n_goblins.z80 | 23d69f517506104c36ba429cb2148fa5 | record input (ghosts_n_goblins) |
+| ghosts_n_goblins_loading.scr | 1877b4a11a3d964fc2df2e76bebf8c42 | record input (ghosts_n_goblins) |
+| n1.rzx | 5736dfb21cc73cb00679447f6526094f | record input (ghosts_n_goblins) |
+| n2.rzx | 37fa00cab6a4c003b0ae65f1794e0d91 | record input (ghosts_n_goblins) |
+
+## gryzor - `gryzor/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Gryzor (1987)(Ocean)[128K].tap | e106c1e64aaf60efbcfec40e35617f21 | record input (gryzor) |
+| Gryzor_1987_Ocean_Software.dsk | 4a27e83a02039014fda1552c3c53e932 | record input (gryzor) |
+| c1.rzx | d0108afb83091d38879e88035c02a7da | record input (gryzor) |
+| c2.rzx | 6b28d0e61c7dc9d98657d8534026b7c1 | record input (gryzor) |
+| c3.rzx | 0397361333782305c0d856d54817c262 | record input (gryzor) |
+| gryzor.z80 | fdab5fb61b2cb01ce38edcfa85ea9e80 | record input (gryzor) |
+| n2.rzx | a0458e0b8cefd70f9f42ccd69eaf7b6e | record input (gryzor) |
+| n3.rzx | 27dd03cde109598268e0698aae17d789 | record input (gryzor) |
+
+## gunfright - `gunfright/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| duel-trigger.rzx | bf4a5999c6132d683d74dc37fecc6215 | record input (gunfright) |
+| gunfright.tap | 374e052c7b423e12e3d68f701fa2f5e7 | record input (gunfright) |
+| gunfright.z80 | 0cd9e86a2c6c7afa22025f8d593af093 | Gunfright (1985)(Ultimate Play The Game).z80, the original 48K release (stopped in its BASIC loader). |
+| town.rzx | 0846333e993b8d8bc837dc9d4b499a06 | record input (gunfright) |
+
+## gunrunner - `gunrunner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 5ad71428de913c81856e291b68f0f96e | record input (gunrunner) |
+| gunrunner.256 | 63866a2bdf48934940a486c7d5996c9d | record input (gunrunner) |
+| gunrunner.z80 | c9d8ff6b87d413df486a42c988c7079e | Gunrunner (1987)(Hewson Consultants).z80, the 48K game; the published patch's target. |
+| gunrunner_loading.scr | 0e91e97044f364484428d4db07b3db98 | record input (gunrunner) |
+| gunrunner_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (gunrunner) |
+| lv9.rzx | 911a2d343caedcf3bdbc3313f255f1d1 | record input (gunrunner) |
+
+## head_over_heels - `head_over_heels/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| colours.bin | eccfadb46671eee398b617295c304ad1 | record input (head_over_heels) |
+| head_over_heels.scr | 9ce8b2d53cd49ed8341a39a8de6c2e1c | record input (head_over_heels) |
+| head_over_heels.z80 | 757bbabf443a643cbe376ebfb11baa79 | record input (head_over_heels) |
+| head_over_heels_death.rzx | c7f8d7457c8adbf0a27af9b558b64298 | record input (head_over_heels) |
+| head_over_heels_game_over.rzx | 1e4c07e1a6083f9cda747d97aeffd85f | record input (head_over_heels) |
+| head_over_heels_walk.rzx | 08552b0445b2658eb16e50a99e4e0bce | record input (head_over_heels) |
+| palette.bin | d57f9dfbcf2c66931979568b89822155 | record input (head_over_heels) |
+
+## heartbroken - `heartbroken/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Heartbroken (1989)(Atlantis Software).tap | 7d3b5f6c8fefaa84eba29cfb6b1cc2b5 | record input (heartbroken) |
+| contact-start.z80 | 5f07db198d052f30a94915e96872125d | record input (heartbroken) |
+| contact.rzx | 3770ffc116a7d2a5a63e04277e2036cc | record input (heartbroken) |
+| heartbroken-checked.pok | a8ab6b29593c5079bd0cfd6620ad8a13 | record input (heartbroken) |
+| heartbroken.rzx | f211b806481ce52d8acc31d99ea8fb2c | record input (heartbroken) |
+| heartbroken.z80 | eabd89a2fd007bccfd3dddb7aecf558b | record input (heartbroken) |
+| overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (heartbroken) |
+
+## heartland - `heartland/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| heartR_1.rzx | 9ed29f0cccd2dd137e5c22f6a0cdcb33 | record input (heartland) |
+| heartR_2.rzx | 841ae9ba10437f2ba24838d80f01d422 | record input (heartland) |
+| heartR_3.rzx | 6772e251d73d2a2a38f915adf7f07dab | record input (heartland) |
+| heartR_4.rzx | a315cb3f4f140f1b4a4954a0275b1605 | record input (heartland) |
+| heartR_5.rzx | edec13dbf45bf4075e3629c3c8afa056 | record input (heartland) |
+| heartR_6.rzx | 43916e9acc1857033ca5b0418ac7871c | record input (heartland) |
+| heart_h1.rzx | 0a9d5e28d8f7981521fdbf5952eab281 | record input (heartland) |
+| heartland.z80 | 07bfa8f74d60a53ab64e5b092ffd6cca | record input (heartland) |
+
+## highway_encounter - `highway_encounter/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| HIGHWAY.scr | be406c30814d5149a1b9053be25a8d58 | record input (highway_encounter) |
+| colour-source.256 | f2fb116ed79269c2412f210edc45675f | record input (highway_encounter) |
+| highway_collision_route.rzx | ed4388a5a36721310f21a2b78a8b15b4 | record input (highway_encounter) |
+| highway_continuous1.rzx | e80c9b1f6a3492e62290342e445cebb1 | record input (highway_encounter) |
+| highway_demo.rzx | af345bc576fdd54d4c740a190cdc2c98 | record input (highway_encounter) |
+| highway_encounter.z80 | ecfe7da10ba9aa395ae54c44301be1af | record input (highway_encounter) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (highway_encounter) |
+
+## hysteria - `hysteria/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Hysteria (1987)(Software Projects).pok | e2ba5d1340766664a68088062ae3a08f | record input (hysteria) |
+| Hysteria (1987)(Software Projects).tap | 7356a290783e96a906d0b6df9e1880bb | record input (hysteria) |
+| Hysteria (1987)(Software Projects).z80 | 744a9304515fb959cc2cc2abdef7eb80 | record input (hysteria) |
+| hysteria-loading.scr | 4bb503bcb4a1c1f5ee5b2492524fd7e8 | record input (hysteria) |
+| hysteria-start.z80 | d498c9919a8350d1f47d7034c0b829fc | record input (hysteria) |
+| hysteria.rzx | 25be58fa3a156f510777efab7cfddba2 | record input (hysteria) |
+
+## ikari_warriors - `ikari_warriors/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| ik_2p.rzx | ae13f910692376158e218a6623ccaf3b | record input (ikari_warriors) |
+| ik_2pw.rzx | 08f44dc34a3407b9ce5beb103b4de5c8 | record input (ikari_warriors) |
+| ik_att.rzx | b946a703910347ec2751de4d99f2a26c | record input (ikari_warriors) |
+| ik_bot2_1.rzx | d7161332ec81549162a5895f13d071d5 | record input (ikari_warriors) |
+| ik_cheat1.rzx | 856299605798df587b18624efd579a09 | record input (ikari_warriors) |
+| ik_gameover.rzx | 00ed15d1e411c4d98d4ce1b47afdf594 | record input (ikari_warriors) |
+| ik_play1.rzx | aa9446c86c779acce7069ce72f60ede7 | record input (ikari_warriors) |
+| ik_tank.rzx | f8d67aa1a577e5eb87db89cc51dc737c | record input (ikari_warriors) |
+
+## incredible_shrinking_fireman-add-GPT6_ASTRA - `incredible_shrinking_fireman-add-GPT6_ASTRA/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| incrediblefireman-add-GPT6_ASTRA.rzx | 8154d148d90b0f3cc94229bc143bac68 | record input (incredible_shrinking_fireman-add-GPT6_ASTRA) |
+
+## incredible_shrinking_fireman-add-OPUS - `incredible_shrinking_fireman-add-OPUS/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| incrediblefireman.rzx | 8154d148d90b0f3cc94229bc143bac68 | record input (incredible_shrinking_fireman-add-OPUS) |
+
+## movie - `input/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| movie-loading.scr | b7677ca3f0e7b857d0f95a30feb3a4f5 | record input (movie) |
+| movie.z80 | facf9b90032759b7012abd91602b4b45 | record input (movie) |
+
+## into_the_eagles_nest - `into_the_eagles_nest/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| c1.rzx | ebe7acb74310153bace228b2ba57f9c9 | record input (into_the_eagles_nest) |
+| f0.rzx | 85c582fcc5bd2419b2b95bf791fca98d | record input (into_the_eagles_nest) |
+| f2.rzx | fe60ab0568c516a9ffa3bd2bf0fef982 | record input (into_the_eagles_nest) |
+| f4.rzx | a7dd65fc73cc3317094da6c0c1d5bfbf | record input (into_the_eagles_nest) |
+| f6.rzx | 1cc4bcb8d72d1e64554356419b72577a | record input (into_the_eagles_nest) |
+| into_the_eagles_nest.z80 | 0566e3b37d49c6fa6f62e81eb883ad0c | Into the Eagle's Nest (1987)(Pandora)(128K)[a][a].z80, the 128K dump already at its menu (the plain (128K) dump stops in 128K BASIC). |
+| into_the_eagles_nest_colours.bin | ebb3a64e09f87a700584b7981a8c2f3d | record input (into_the_eagles_nest) |
+| into_the_eagles_nest_loading.scr | e06b6a4d45527eeddf7d53a10ce825d6 | record input (into_the_eagles_nest) |
+| p1.rzx | d0984e56652467f1a7607a44ba518546 | record input (into_the_eagles_nest) |
+
+## jack_the_nipper - `jack_the_nipper/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| jack_the_nipper.pok | 0ab81024d52ec7f4c108c6788d9239b8 | the cheats checked against the code: Immunity 44285 = 58 (the archive's); Infinite lives 43516 = 24, 43517 = 35 (ours: JR over the decrement and the lives redra |
+| jack_the_nipper.z80 | 4c5398b8bcfd88ebd83656f01c3aca21 | TOSEC Jack the Nipper (1986)(Gremlin Graphics Software)[a].z80: 48K, in game |
+| jacknipper.rzx | 82d55e2ddfb90e988fccc3cfbd94611d | record input (jack_the_nipper) |
+
+## jack_the_nipper_2 - `jack_the_nipper_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| jack_the_nipper_2.pok | 3fa5c8d8a023a216fc5f89a93fdb680f | the cheats checked against the code: Infinite lives 43251 = 0, Infinite ammo 38306 = 0 (the archive's); Immunity 43219 = 201 (ours: RET after the death routine  |
+| jack_the_nipper_2.z80 | 6f5d708c439f3356a930ea4f176a0c8f | TOSEC Jack the Nipper II - In Coconut Capers (1987)(Gremlin Graphics Software)[a].z80: 48K, in game |
+| jacknipper2.rzx | 5b8cd64db568ec3bccd77e7efbacd6b9 | record input (jack_the_nipper_2) |
+
+## jet_set_willy - `jet_set_willy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| jet_set_willy.z80 | a4963e747af1145fe0f2710da592abc6 | record input (jet_set_willy) |
+| jsw_idle.rzx | 35c93f0bfb094dcead7eda7a5374cb05 | record input (jet_set_willy) |
+| jsw_play1.rzx | cb89e62430891efa2291e2cc3ef37d0c | record input (jet_set_willy) |
+| jsw_rope.rzx | e60ac37dd32da84ba2cacef7aa5100db | record input (jet_set_willy) |
+
+## jillys_farm - `jillys_farm/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 1726ce9df506ad1b589ac574951ecfac | record input (jillys_farm) |
+| editor.rzx | 542a7b86b88cf0304d4bcc2cff39462a | record input (jillys_farm) |
+| editor2.rzx | 694c4de9313371bc46b99a85aa266a13 | record input (jillys_farm) |
+| jillys_farm.256 | 34a22ecc05c805464303e7e0f49db611 | record input (jillys_farm) |
+| jillys_farm.tap | 86a5e1dc43e4cfe45582e91eb7cd1cf3 | record input (jillys_farm) |
+| jillys_farm.z80 | 34e23d4a382e4187de49eb77a33a4758 | Derived start state: Jilly's Farm Volume 1 - SokoBAArn! (2017)(Bob's Stuff).tap (MD5 86a5e1dc) loaded by SkoolKit's tap2sna to the game's USR 33280 (games/jilly |
+| jillys_farm_loading.scr | 8a2b35914b9d038f27443578bb999475 | record input (jillys_farm) |
+| jillys_farm_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (jillys_farm) |
+| levels.rzx | dd7c9e3e8cce92d03396bb1008f4b6b4 | record input (jillys_farm) |
+
+## knight_lore - `knight_lore/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| knight_lore.z80 | af32432ce87b3b094fadfe379f3abe1d | Archive bootstrap of Knight Lore (1984)(Ultimate Play The Game).z80 (MD5 0f2006bf897b786f48e8dd3d68924046); the pilot's work/bootstrap.py reproduces it. |
+
+## knight_tyme - `knight_tyme/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| kt_cmds.rzx | e6477aaaca1122d281ae6b5b24b73c36 | record input (knight_tyme) |
+| kt_over.rzx | 8484e46662805162d6b34a2d2094702a | record input (knight_tyme) |
+| kt_rooms.rzx | c326031537b36a0999f853ea74a59c8f | record input (knight_tyme) |
+| kt_t1.rzx | 71bd4d94e1f66b6c05901e5757e77713 | record input (knight_tyme) |
+
+## kosmos - `kosmos/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Kosmos (1989)(Atlantis Software).pok | 124d9626a7d2fcd398f330ecd395cff2 | record input (kosmos) |
+| Kosmos (1989)(Atlantis Software).tap | 233daab99713289f0edd132c36a74481 | record input (kosmos) |
+| Kosmos (1989)(Atlantis Software).tzx | 7a0d70c3f3800685944e4ba1fab0603c | record input (kosmos) |
+| Kosmos (1989)(Atlantis Software).z80 | 6a31ea3298d9bd29b14220e631e60811 | record input (kosmos) |
+| checked-trainers.pok | ad23e174924d7c0a6996b6becef0c7c6 | record input (kosmos) |
+| flash.rzx | 19dad2f81957447e717bd31879463dd0 | record input (kosmos) |
+| flash.z80 | 324a587a488e680c57298e7cbe577dd8 | record input (kosmos) |
+| keyboard.rzx | 75995f987c7530b4d5cdc684013e7873 | record input (kosmos) |
+| keyboard.z80 | 0ce0aba1862d673ecc0dd20fea2f442d | record input (kosmos) |
+| kosmos.rzx | add63143106412390bc7d3de3328620e | record input (kosmos) |
+| kosmos.z80 | 1f0cfabc02d5dbc6d6be1a79c54ca442 | record input (kosmos) |
+| loading.scr | 308453ff92b8636d8dd02730d8f364b0 | record input (kosmos) |
+| overspec-classic.zip | a16c6d201023531d33164727edf8d80b | record input (kosmos) |
+
+## lode_runner - `lode_runner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| LODERUNN.B00 | e1d2e9e10741069bdc91dd3e8fdf84b5 | record input (lode_runner) |
+| LODERUNN.rzx | d491e25234e137d244121ba656f310c7 | record input (lode_runner) |
+| Lode Runner (1984)(Software Projects)(128K).tzx | 0a3275c42d414200d1bb12a3c653873a | record input (lode_runner) |
+| Lode Runner (1984)(Software Projects)(128K).z80 | 41360f6c33e7a02ca6450881cb385ade | record input (lode_runner) |
+| lr128_lc1.rzx | 79a3a927cc0fc3012e83f53f77d5101d | record input (lode_runner) |
+| lr128_paths1.rzx | 68c2e38d16390e073643b9c5e77637cc | record input (lode_runner) |
+| lr128_trap12.rzx | d2f3b75f743f236a5096ea616b96aea2 | record input (lode_runner) |
+| lr128_trap14.rzx | b77522111ee1ca126d23fffa87bc53b0 | record input (lode_runner) |
+| lr128_trap16.rzx | 50647481fe0ef1ff25a3e80c29dfdc01 | record input (lode_runner) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (lode_runner) |
+
+## lunar_jetman - `lunar_jetman/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Jetpac.256 | 95d29dd6fb1cbbb5c04e734ced59f73a | not a recording: the Spec256 Jetpac conversion, source of Jetman's Enhanced suit |
+| p1.rzx | 11d459e3c9bf5c5903e46cce9faaf412 | record input (lunar_jetman) |
+| p2.rzx | 771af9512d0f03138e8abec05440502f | record input (lunar_jetman) |
+| p3.rzx | f2046105a166fe0cfdf8fbc12cc3b681 | record input (lunar_jetman) |
+
+## mad_mix_2 - `mad_mix_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 8b631bfc098fad13291dae5f2bd351df | record input (mad_mix_2) |
+| a2.rzx | ac54b017f88493b810156b31dcdd0a1f | record input (mad_mix_2) |
+| fx1.rzx | 900625afa8063d78dbe2899b4a412ea0 | record input (mad_mix_2) |
+| mad_mix_2.z80 | f5f5262f7a41d3c55408b45878c31d00 | Mad Mix 2 - en el Castillo de los Fantasmas (1990)(Topo Soft)(128K)(ES).z80, the 128K release, AY music. |
+| mad_mix_2_enhanced.bin | d37c129e6ec91774f93ce6a7cfc4f804 | record input (mad_mix_2) |
+| mad_mix_2_loading.scr | c551765e986c0fa8c51b967bee022e58 | record input (mad_mix_2) |
+| stg.rzx | 5313b06c286b8f115e7e871f77d73dcf | record input (mad_mix_2) |
+
+## magicland_dizzy - `magicland_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy 4 - Magicland Dizzy (1990)(Code Masters)(128K).z80 | 7ebfab28186697409f9026b552ccbf84 | record input (magicland_dizzy) |
+| ml128_walk1.rzx | 6b75099b4b6c682d8a5af7008741c751 | record input (magicland_dizzy) |
+| ml128_walk2.rzx | e1b46f7a48c424a87739f834ace862ee | record input (magicland_dizzy) |
+| ml128_walk3.rzx | 577ac3970ed3e1249e299e04969955f8 | record input (magicland_dizzy) |
+
+## manic_miner - `manic_miner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| manic_miner.z80 | d8face31a18a9543b093443b6f115f84 | record input (manic_miner) |
+| mm_bot.rzx | 3bef95414dc109e99e6699e8c184a1b9 | record input (manic_miner) |
+| mm_demo.rzx | 42bb30ecb3cd3392eccdd0ef868eb5aa | record input (manic_miner) |
+| mm_kong.rzx | a65d04f1b015eba729fe3c196f587b80 | record input (manic_miner) |
+| mm_play1.rzx | 3b7d23ae550ec0186c328703d2dc7492 | record input (manic_miner) |
+
+## martianoids - `martianoids/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| martianoids.tap | 136c04825eab6559ea001dadfcf6b832 | record input (martianoids) |
+| martianoids.z80 | 5df07fbd5dabdcb9a909b86cf690a4e8 | record input (martianoids) |
+| original-continuous.rzx | 83ea476571bebcf1aa4be185a8b66e96 | record input (martianoids) |
+
+## match_day - `match_day/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Match_Day_1985_Ocean.rzx | 79427a4aa442948ff7d8f6f15e178512 | record input (match_day) |
+| Match_Day_spectrumcomputing.rzx | 04fd855b05d1849c117a91ee1199b9a3 | record input (match_day) |
+
+## match_day_2 - `match_day_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Match Day II (1987)(Ocean).tap | 5bc9cf45db398bbaaf94425bad836668 | not a recording: the Ocean original (= the 2011 Super Collection .Tap), the .nxc target; the SCREEN$ data at offset 194 |
+| match_day_2.pok | 54c144772c4c35b2e88f1e31ad10321b | the archive .pok (2 entries), both wrong as published: fixed in match_day_2_nxc.pok (games/match_day_2.md Cheats) |
+| match_day_2.z80 | 632999640fb999ab04a9326708117487 | tap2sna.py --start 41052 of the Ocean .tap: the tape loaded, PC at RANDOMIZE USR 41052 (the game builds its player graphics after the joystick menu); the .nxc s |
+| match_day_2_boot.rzx | 0de92feaca154b1a805fe7b66a585444 | record input (match_day_2) |
+| match_day_2_cup_league.rzx | 88e6d05083913ac5b7d3fa7c2b6d16e7 | record input (match_day_2) |
+| match_day_2_nxc.pok | b589934c58703402dd01595b4f7bee0e | not a recording: the menu's 3 cheats with their original bytes (2 archive entries fixed, Clock stopped new) |
+| match_day_2_twin_pause.rzx | a5ea6331f0c93da57422287240369a5e | record input (match_day_2) |
+| matchdy2-start.z80 | 6d127f31304ee4cc720fbcdbc64c873a | not a recording: the stage 0 start (the options menu), the other recordings' start and the atlas source (graphics built, keepers facing as at flag 0xB0AF = 0xFF |
+| matchdy2.rzx | 0a5f59468ee3e15ddebf7259bb3a9a8d | record input (match_day_2) |
+
+## midnight_resistance - `midnight_resistance/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Midnight_Resistance_1990_Ocean_128K.rzx | b75ecd5f60c3ec67fe463a0aa606f6a1 | record input (midnight_resistance) |
+| Midnight_Resistance_1990_Ocean_128K_V2RZX.rzx | 3e0fa52ae2fbf9fbae62cebb70b83190 | record input (midnight_resistance) |
+
+## moley_christmas - `moley_christmas/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Moley Christmas (1987)(Gremlin Graphics Software - Your Sinclair).z80 | 3a40c5f27fb88a7f36553d75e059d732 | TOSEC covertape snapshot (clean: DEC (HL) at 38302 and 38352). The earlier copy was a poked tape ("pokebyrudy", NOP at 38302). |
+| Moley Christmas.pok | f4826f24d48f3844275f3522735d873f | record input (moley_christmas) |
+| moley-clean.rzx | e8d8c72bee4d869561bb63ef8d8e09af | record input (moley_christmas) |
+| moley_loading.scr | b4b6127c7c6a9bdf8a57ad81ff5d686d | record input (moley_christmas) |
+| ordinary-trainer-0-clean.rzx | 2954db387a88ccb170a17cf105aff726 | record input (moley_christmas) |
+| ordinary-trainer-1.rzx | fdef6415126b1d710719dbe234fc942f | record input (moley_christmas) |
+| trap-trainer-0-clean.rzx | 20b19e49ba27f8902ee33e6e32e7d6f4 | record input (moley_christmas) |
+| trap-trainer-1.rzx | 7f70d1b69ed31bc687b9ab5452bf8d54 | record input (moley_christmas) |
+
+## monty_is_innocent - `monty_is_innocent/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| monty_is_innocent.pok | 3a1026226b409b15ddcc2f53bf5e454a | not a recording: the archive's two cheats (Infinite lives 56473, Immunity 56440), each checked against the code, for the .nxc |
+| monty_is_innocent.z80 | cc90fbe7e7b6568e5f9d00c3226f215b | TOSEC Monty is Innocent (1985)(Gremlin Graphics Software).z80: the 48K game running (PC in ROM BEEPER, its tune) |
+| montyinnocent.rzx | 6aa90ef3bfe1c294c816ca83aa62d1ec | record input (monty_is_innocent) |
+
+## monty_on_the_run - `monty_on_the_run/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| monty_on_the_run.pok | a27db54a2224cf75a8e39405120799f1 | not a recording: the archive's cheats; four in the .nxc, each checked against this release's code |
+| monty_on_the_run.z80 | 0acdc707ef4cf3b4aaf94316bd0f285c | TOSEC Monty on the Run (1985)(Gremlin Graphics Software).z80, the 48K game, as the published patch targets |
+| montyontherun.rzx | 0e5f4e0a37671702741dce80edac3dd5 | record input (monty_on_the_run) |
+
+## nemesis_the_warlock - `nemesis_the_warlock/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| nemesis_the_warlock.rzx | c46e94525128df6f98993f0ebde5c49c | record input (nemesis_the_warlock) |
+
+## new_zealand_story - `new_zealand_story/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| New Zealand Story, The (1989)(Ocean)(48K-128K)(Side B).tzx | f1c1ee16beacf5c9b4ef19c5b539765e | record input (new_zealand_story) |
+| New Zealand Story, The (1989)(Ocean)(48K-128K).tap | d5f47d90cbfbed45a4da7bf86637dfd3 | record input (new_zealand_story) |
+| New Zealand Story, The (1989)(Ocean)(48K-128K).tzx | b0711e0daa7e1906e641ecfe513a0c7e | record input (new_zealand_story) |
+| new_zealand_story.z80 | 737d576c8cd067fbeded45de1dbc208f | record input (new_zealand_story) |
+
+## nightshade - `nightshade/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | bff8d8a4c819f9714a68c6213d7df88b | record input (nightshade) |
+| a2.rzx | 564cd4d483a8fc4e318a5f55fbc5123e | record input (nightshade) |
+| rec1.rzx | 1917b7f9e3de5f56b96c84d7b216a9c6 | record input (nightshade) |
+| rec2.rzx | 4a8df473b12443ef0a01b6db39fe987e | record input (nightshade) |
+
+## nodes_of_yesod - `nodes_of_yesod/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| nodes_of_yesod.z80 | 4dd5e967592f0eabd20f113cb64f740e | record input (nodes_of_yesod) |
+| nodes_of_yesod_loading.scr | 3afc516842c5c51bc082ac7eb1847221 | record input (nodes_of_yesod) |
+
+## north_star - `north_star/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| North Star (1988)(Gremlin Graphics Software).z80 | d3b9ee33a44caecfdbd50334b7d3bfda | record input (north_star) |
+| north_star.scr | c65a36e6de854e30e0f454e1723cacda | record input (north_star) |
+| northstar-idle-start.z80 | ef68ab378bdbbb7ff454ac006355f60e | record input (north_star) |
+| northstar-idle.rzx | c700f851d66d880adeb6874f3c3c5dd1 | record input (north_star) |
+| northstar.rzx | d5bed9b4f4539833ef2d5c110601d94d | record input (north_star) |
+| overspec-classic.zip | 5adea428b827b5caaea31e498a64571b | record input (north_star) |
+
+## olli_and_lissa - `olli_and_lissa/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| olli_and_lissa.z80 | 5967a2ea00bd0ff5cea81778fb72eb0e | The 128K snapshot inside the rzxarchive's "Olli and Lissa no rollback" recording: the 48K game at its title. The tape: Olli & Lissa - The Ghost of Shilmoore Cas |
+| olli_and_lissa_colours.json | f1109b8b68531fe0a147dd82056711cd | record input (olli_and_lissa) |
+| olli_b.rzx | 857d39bc31e399802f621899de3fe4d4 | record input (olli_and_lissa) |
+| olli_nr.rzx | 0818d6537491133ee3dd59fa2f7961a3 | record input (olli_and_lissa) |
+
+## olli_and_lissa_2 - `olli_and_lissa_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| olli2.rzx | f765882a8dc52ce0c360d8df354f1a6b | record input (olli_and_lissa_2) |
+| olli_and_lissa_2.z80 | 27523b55f786a871ba4bf7fae1be255a | The recording's own snapshot: the 48K game at its title menu, two bytes (no code) from TOSEC "Olli & Lissa II - Halloween (1987)(Silverbird Software).z80". The  |
+| olli_and_lissa_2_colours.json | 9b5c1ac329cf4761fe4296f48b4b5b77 | record input (olli_and_lissa_2) |
+
+## olli_and_lissa_3 - `olli_and_lissa_3/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| olli3_car1.rzx | b9e89b92d462963268531bbe6ecc13e2 | record input (olli_and_lissa_3) |
+| olli3_car2.rzx | 96dd763d42677115cbdc320675c9e3b9 | record input (olli_and_lissa_3) |
+| olli_and_lissa_3.z80 | ae77b4f151932e0228b99f6a257ea4de | TOSEC "Olli & Lissa III - The Candlelight Adventure (1989)(Codemasters).z80": the 48K game at its title menu. The tape: the same name .tap, MD5 d720d69b. |
+| olli_and_lissa_3_colours.json | 239733df9a921753cd2e137c2c8cfeb1 | record input (olli_and_lissa_3) |
+
+## pac_mania - `pac_mania/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| pac_mania.pok | 6cdf764c7aae80aee48fecfe5f7310e9 | not a recording: the five archive cheats, each tested alone on this release, values fixed, for the .nxc |
+| pac_mania.z80 | e9cb908bc86661ff81732665741393cc | record input (pac_mania) |
+| pm_b11.rzx | 8bc6d4b11ea67f4284a0818e35244656 | record input (pac_mania) |
+| pm_b12.rzx | 5d182d4cecc0d468e69052287f872773 | record input (pac_mania) |
+| pm_first.rzx | d1085f0bba37802a4b1209df81fa1801 | record input (pac_mania) |
+| pm_idle.rzx | 3ad2e8684720618ebb49c9a55a703da6 | record input (pac_mania) |
+| pm_l4.rzx | f6ca1e8e257f99a53fdde2da09e4ead9 | record input (pac_mania) |
+| pm_l5.rzx | 2ec3290fe8eee523604b39450ad51ccf | record input (pac_mania) |
+| pm_lives.rzx | 0112720b53aadc53b750780e96278137 | record input (pac_mania) |
+| pm_rounds.rzx | 47dca4b8476cb9338246abc710c416f7 | record input (pac_mania) |
+
+## page_pharaoh - `page_pharaoh/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | d4bb7e7a3d22930aafcfecc3f0035d17 | record input (page_pharaoh) |
+| page_pharaoh.256 | b1961046825ce0fd1ed45624d58845b7 | record input (page_pharaoh) |
+| page_pharaoh.tap | 5237d25deb5ff67f461c7de61e5d2df3 | record input (page_pharaoh) |
+| page_pharaoh.z80 | 5d884aa2608879727e43589dfba44bb7 | Derived start state: Page and the Curse of the Pharaoh (2015-01-23)(T.D.F. micro-visions)(48K-128K).tap (MD5 5237d25d) loaded by SkoolKit's tap2sna to the game' |
+| page_pharaoh_loading.scr | 93efbf5304ce3397d0cf0c684c16ea37 | record input (page_pharaoh) |
+| page_pharaoh_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (page_pharaoh) |
+| rooms.rzx | 3687d0a1a810a7a453a29fe04df4eee0 | record input (page_pharaoh) |
+
+## pentagram - `pentagram/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| pentagram.tap | 25a607235780039bd2133f2801a1501a | record input (pentagram) |
+| pentagram.z80 | 75b969b9da612b72c7780e11a862dbdd | record input (pentagram) |
+| play-26.rzx | de93ba0cff3012c1f09dc279ace8589b | record input (pentagram) |
+
+## phantis, phantis2 - `phantis/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| p1a.rzx | 5327d93143e67bb2fe8cd63ac52058d4 | record input (phantis) |
+| p1b.rzx | f066cc469e9062037d09a9694b39aa0f | record input (phantis) |
+| p1li.rzx | 3feb542683c37a5b49559ae4b4e93330 | record input (phantis) |
+| p2a.rzx | fee72c85065f45ccb0f7ef61fdd5eda4 | record input (phantis2) |
+| p2b.rzx | f3d6e34089aa03c5626a7c81be00f6f0 | record input (phantis2) |
+| p2c.rzx | 3914786daf87b4da45b17d2df1a64a71 | record input (phantis2) |
+| p2li.rzx | 4f2bddb7c99cd0c70a3456710a78fa16 | record input (phantis2) |
+| phantis1.z80 | c39caed696ba547f693546b707c9cee8 | Game Over 2 (1988)(Dinamic)(ES)(en)(Part 1 of 2)[aka Phantis][re-release].z80, the 48K re-release, part 1. |
+| phantis1_enhanced.bin | c52e55b765ce0187bd38523f3863b633 | record input (phantis) |
+| phantis2.z80 | 55c89bb16ffde2f58a43ed3be7b95bcf | Game Over 2 (1988)(Dinamic)(ES)(en)(Part 2 of 2)[aka Phantis][re-release].z80, the 48K re-release, part 2. |
+| phantis_loading.scr | a5ce3ee058956e3cfcdd885cb3f485af | record input (phantis) |
+
+## platoon - `platoon/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Platoon (1988)(Ocean Software).pok | 4b8c1edad70dc362d0b4cf981ab38f2a | record input (platoon) |
+| Platoon (1988)(Ocean)[128K].z80 | d797e389ac1885bda1fda3998fbacf6e | record input (platoon) |
+| Platoon (1988)(Ocean)[48-128K].tzx | 83c7fc43dc36c8df4d9fd1c9fe11b716 | record input (platoon) |
+| Platoon - 128k.pok | ef35ff3af726eb6121c3796adb66f900 | record input (platoon) |
+| final_7c62.rzx | cc9c708dcee2d2cfbf703ec23332cf35 | record input (platoon) |
+| final_7c85.rzx | 89485a5bba6b3c88f9180c56c77c5f36 | record input (platoon) |
+| final_7d9a.rzx | d1485c54377446639abe2411263fbec9 | record input (platoon) |
+| final_7e59.rzx | ce866f946e403fd890625e6684f761fd | record input (platoon) |
+| final_7e90.rzx | fbe6df01309680b5d4898312d8236e82 | record input (platoon) |
+| final_7ec7.rzx | 7138d8888265b592c64365dc35fb9f70 | record input (platoon) |
+| jungle_8258.rzx | cf5680eaff4ebdb439d52d2ab2bc7ecd | record input (platoon) |
+| loading.scr | fbd7815d275e476af3afa86d275f8060 | record input (platoon) |
+| platoon.rzx | fa8265948008552111434ce50443e336 | record input (platoon) |
+| platoon_start.z80 | 6c5cf69d1872d27b62e00b6e5d778eaf | record input (platoon) |
+| status_panel.rzx | 508815428e67c95859a11818373f6f72 | record input (platoon) |
+| tunnel_7c19.rzx | 2982afd3d039e3afc63be836824aa31c | record input (platoon) |
+
+## dizzy6 - `prince_of_the_yolkfolk/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy 6 - Dizzy, Prince of the YolkFolk (1991)(Code Masters)(128K)[a][a][aka Dizzy VI - Prince of the Yolkfolk].z80 | 292c1b1ca9f78dac32045533c9ba5361 | record input (dizzy6) |
+| try1.rzx | 60f0d2157d7da48e3e1b038455ebd9e8 | record input (dizzy6) |
+| try2.rzx | 2bb26be393be7a1117d820513d868667 | record input (dizzy6) |
+| try3.rzx | 285581685fd15c3e096e85999984b245 | record input (dizzy6) |
+| yolk128_mirror1.rzx | 799703ff63220929af245dbbcf75aeea | record input (dizzy6) |
+| yolk128_mirror2.rzx | 08eed9332c80ee1a05c65a9222a33195 | record input (dizzy6) |
+| yolk128_walk1.rzx | c9fbe93155bdbcdd8985057c88638e12 | record input (dizzy6) |
+| yolk128_walk2.rzx | 2310ad59c3765fb38bbeb2fb17705ed2 | record input (dizzy6) |
+| yolk128_walk3.rzx | 2cf991742abda5d53090066658407881 | record input (dizzy6) |
+
+## pssst - `pssst/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (pssst) |
+| pssst.z80 | 6515eb52c5216370de6f1ef2bbcaad4c | TOSEC "Pssst (1983)(Ultimate Play The Game)[a][16K].z80": the 16K game at its menu. The tape: "Pssst (1983)(Ultimate Play The Game)[16K].tzx". |
+| pssst_colours.json | 1c06a618d582446ad15cadb05471f652 | record input (pssst) |
+| pssst_loading.scr | 6a50e4972029d63cea0ebbaf0b287ea0 | record input (pssst) |
+| pssst_m2.rzx | 082ca95560d51b9bf46aa393aae3054c | record input (pssst) |
+| pssst_m3.rzx | 29b61290f011aaa6069378d056f8955f | record input (pssst) |
+
+## pyjamarama - `pyjamarama/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| p_o1.rzx | 0e3386311123a506eb8e94d1d65db1a8 | record input (pyjamarama) |
+| p_o2.rzx | 1d913e85b3fce9bffa874d2a2505f1b3 | record input (pyjamarama) |
+| p_r00.rzx | df28869e4204aa77ddfc73e8f7879951 | record input (pyjamarama) |
+| p_r01.rzx | 839e37dd4a4ae223c37a9a808d81a054 | record input (pyjamarama) |
+| p_r02.rzx | 7f2f0b5f72320a0fd90425b116093bb1 | record input (pyjamarama) |
+| p_r03.rzx | f6820ca036475925867e9c21dd0b63b6 | record input (pyjamarama) |
+| p_r04.rzx | 0fbad0e4c20301b0cd20003665d61d9d | record input (pyjamarama) |
+| p_r05.rzx | 1122adf17a4f5d21b0e3312b7317f2be | record input (pyjamarama) |
+| p_r06.rzx | 1215db92b885dc8eff804a6ae0266b96 | record input (pyjamarama) |
+| p_r07.rzx | 69873b48939be2ee68a175c71a09c1d2 | record input (pyjamarama) |
+| p_r08.rzx | 0d51ed49b40719e9b290b4a63ba9de40 | record input (pyjamarama) |
+| p_r09.rzx | 70d7ddec3431e7c86fc46aba25647197 | record input (pyjamarama) |
+| p_r10.rzx | e4416513833d7dda8f214ee95f200e8b | record input (pyjamarama) |
+| p_r11.rzx | b1c1bb9f5232f6bfff7e3d285042100d | record input (pyjamarama) |
+| p_r12.rzx | f35b497256bbf4b73b67b59daa3de733 | record input (pyjamarama) |
+| p_r13.rzx | 6a333349e939a50f1792b0a6f88c8d62 | record input (pyjamarama) |
+| p_r14.rzx | da7829379d8139b4d3634ecc30e2b7be | record input (pyjamarama) |
+| p_r15.rzx | ddb8f14433687924568d71a5499ba396 | record input (pyjamarama) |
+| p_r16.rzx | f451365a8831a3164f4e82265db044be | record input (pyjamarama) |
+| p_r17.rzx | 84609ef7afd664a431e33c9979ad4fd2 | record input (pyjamarama) |
+| p_r18.rzx | 17417453a6ea0a74374bc909dbaf5096 | record input (pyjamarama) |
+| p_r19.rzx | 092106ac64f73fafd80e51d81a123d8d | record input (pyjamarama) |
+| p_r20.rzx | 733ed47caf3e9aaaa052865d7837985f | record input (pyjamarama) |
+| p_r21.rzx | e7550e4311de847292c9d4cdf8b57857 | record input (pyjamarama) |
+| p_r22.rzx | 9a608d71d80a5cd828a89d7206d71c25 | record input (pyjamarama) |
+| p_r23.rzx | e20df474b322deb3297573b3a3ec1115 | record input (pyjamarama) |
+| p_r24.rzx | f983727ee301986fddf543f9d006ef3a | record input (pyjamarama) |
+| p_r25.rzx | 4064aa8898c3ff462814b274a0fc01e9 | record input (pyjamarama) |
+| p_r26.rzx | 3397bf2d0a53a365922277978846b074 | record input (pyjamarama) |
+| p_r27.rzx | d255573582405ffdfc40c4c1224fc4f6 | record input (pyjamarama) |
+| p_r28.rzx | 48ed8c343d2851109b6db07bf69e337f | record input (pyjamarama) |
+| p_r29.rzx | e5297273a027475cb90a504c48d89c84 | record input (pyjamarama) |
+| p_s0.rzx | 7f399f6f193c188304b6fa03f8224325 | record input (pyjamarama) |
+| p_s1.rzx | 45c9358142fa03b15912719828369056 | record input (pyjamarama) |
+| p_s10.rzx | 996526e211f39eac73b2b5e22f0090f1 | record input (pyjamarama) |
+| p_s11.rzx | 11cf1580c3260548e0d0ca4d0f0189dc | record input (pyjamarama) |
+| p_s12.rzx | 90e9fe76ec757a0480575a31189bca95 | record input (pyjamarama) |
+| p_s13.rzx | 422976f0a4274bc16c1d5c78c155c56a | record input (pyjamarama) |
+| p_s14.rzx | c3abd7bd5b66c996e095a83616d8466d | record input (pyjamarama) |
+| p_s15.rzx | cd423ee5bcacf4d3c8dfde9b8dabdf7d | record input (pyjamarama) |
+| p_s16.rzx | 6c783df504d50a20d8851868de662379 | record input (pyjamarama) |
+| p_s17.rzx | b650508e65c3144db79f9807066f32c6 | record input (pyjamarama) |
+| p_s18.rzx | de32d6425589416b4a1a8b08b3fe6d96 | record input (pyjamarama) |
+| p_s19.rzx | e4c37b6c45f0efca5095919115df4329 | record input (pyjamarama) |
+| p_s2.rzx | a0d4759f28a7cfdeeb27dd9061659812 | record input (pyjamarama) |
+| p_s20.rzx | aad1ed9a00d22eb4c7cf518faeed8b22 | record input (pyjamarama) |
+| p_s21.rzx | 9d90a9d283ce6c1bab8c4329ea9db944 | record input (pyjamarama) |
+| p_s22.rzx | 40067e7417bf76d48b2c5319b4e06e7c | record input (pyjamarama) |
+| p_s23.rzx | 983e3e3c206c0551b98fe2030a5c8999 | record input (pyjamarama) |
+| p_s24.rzx | 3ca45f5c29b2477e52a6da7d285365f3 | record input (pyjamarama) |
+| p_s25.rzx | 154c8d060aad9462bbcf8582ee15e30d | record input (pyjamarama) |
+| p_s26.rzx | 724a50f6630bf58ac1b12f2c06dbcae0 | record input (pyjamarama) |
+| p_s27.rzx | adfcadb849a9d8b5f454fa525e2edf47 | record input (pyjamarama) |
+| p_s28.rzx | 28e8b1b9bea613cfb7ee80abcf4ccac5 | record input (pyjamarama) |
+| p_s29.rzx | 9a436a51313965403df4ff5e6612a8a8 | record input (pyjamarama) |
+| p_s3.rzx | ddaaec5d63a9a9f294dc9ac08c402492 | record input (pyjamarama) |
+| p_s4.rzx | d1612a5c28bc927f0716db5f6a8205d8 | record input (pyjamarama) |
+| p_s5.rzx | 53918e772244a9cb6a52987937ecd070 | record input (pyjamarama) |
+| p_s6.rzx | ea3bc9d674c278ac7184e88ebc623be9 | record input (pyjamarama) |
+| p_s7.rzx | 7709ce3f202857db456bb203b1ea3142 | record input (pyjamarama) |
+| p_s8.rzx | 11089d51c6573016b1778817cda3e049 | record input (pyjamarama) |
+| p_s9.rzx | 4094988c248bc6364692721111ecf05f | record input (pyjamarama) |
+| pyjamarama.z80 | 1ff279754d0730e503816199ac6976f3 | record input (pyjamarama) |
+
+## rainbow, rainbow_z80n - `rainbow_islands/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| leebee_ending.rzx | 85ef7d40191c957abfc7eb473acbb985 | record input (rainbow_z80n) |
+| leebee_r01_island1_round1.rzx | 01b6cca0cbd9f1de98e0193adfa7e46c | record input (rainbow_z80n) |
+| leebee_r04_island1_round4.rzx | 86439299b7d4cb646b8d5cda35c0227f | record input (rainbow_z80n) |
+| leebee_r05_island2_round1.rzx | 84c7f6a887ed2bce611270b71be5f797 | record input (rainbow_z80n) |
+| leebee_r08_island2_round4.rzx | 96694a8f7cb8a361c8de7a35e4111456 | record input (rainbow_z80n) |
+| leebee_r09_island3_round1.rzx | 14ce2388bbe7f8aa6242cbe844e19215 | record input (rainbow_z80n) |
+| leebee_r12_island3_round4.rzx | 1028abfe7b2161ba1b0b1c43d5d448fa | record input (rainbow_z80n) |
+| leebee_r13_island4_round1.rzx | 62a14f85569e8e57b322442b8cf4518f | record input (rainbow_z80n) |
+| leebee_r17_island5_round1.rzx | 87a29f5190cc7b476bc18e1b837102e4 | record input (rainbow_z80n) |
+| leebee_r21_island6_round1.rzx | c3b372bb5c40cf18bae8ed2c7a266b5b | record input (rainbow_z80n) |
+| leebee_r24_island6_round4.rzx | 8cbefcf72c101cf3be7cfad5e052a68b | record input (rainbow_z80n) |
+| leebee_r25_island7_round1.rzx | 63c8919ef45b10edec1fc5e5a748f066 | record input (rainbow_z80n) |
+| leebee_r28_island7_round4.rzx | 06db1242613dd3415ff480b36cf6ea11 | record input (rainbow_z80n) |
+| rainbow.rzx | 55046d1893bba0a4faf314ecd3a9638b | record input (rainbow) |
+| rainbownew.rzx | 47bb2b163a947724c343a2bc1b039458 | record input (rainbow) |
+
+## rambo - `rambo/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| mix2.rzx | ed370e68f21dd067092c784ae9781611 | record input (rambo) |
+| north1.rzx | bb38c96d3c3abb7578efb8e02cd58dad | record input (rambo) |
+| play1.rzx | 6b7160ce81c84b44698c33f44dfadd71 | record input (rambo) |
+
+## movie - `recordings/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| movie_end_reset.rzx | c364b51382f395871a8aa403ce11d8a1 | record input (movie) |
+| movie_reference.rzx | ed296bab637743381deecaf3c900be1f | record input (movie) |
+| movie_source_start.rzx | a2ad075dc2f5a527e9010433615b7145 | record input (movie) |
+
+## renegade - `renegade/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| levels.rzx | ee8b83e19b6cba4676df5ffa8f6d8bfb | record input (renegade) |
+| nocheat.rzx | 8c9784064feee5b0d1db23c215c9f3ce | record input (renegade) |
+| nodeath1.rzx | 38bca63dd3e6bc3c4f8fea7c39b750c4 | record input (renegade) |
+| renegade_enhanced_colours.json | 1cdd863a0f86d96b8c7f08492b8298b8 | record input (renegade) |
+| run2.rzx | 005970e558a2623abb33ccdfc9de73c3 | record input (renegade) |
+
+## renegade_3 - `renegade_3/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| renegade3-gameover.rzx | af511c489158450fdb78c021f8dd1840 | record input (renegade_3) |
+| renegade3-timeup.rzx | 6b00e2146e2967b69a6b8d87ecb77d38 | record input (renegade_3) |
+| renegade3.rzx | 738a8107fca790ffe274b54fe074caf1 | record input (renegade_3) |
+| renegade_3.z80 | c74603710b5b034e7b1529249b37c2fe | The recording's own start (renegade3.rzx's embedded snapshot): the menu, PC $6064 inside the interrupt routine; game code and data equal to the SpeedLock 4 and  |
+
+## rick_dangerous - `rick_dangerous/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Rick Dangerous (1989)(Firebird Software).scr | c378fbc295882f391a28936795d34157 | record input (rick_dangerous) |
+| Rick Dangerous (1989)(Firebird Software)[48-128K].tap | 84ec8a54ad8c36fcb2017d007662f769 | record input (rick_dangerous) |
+| rick1-start.z80 | 9499cb6ba34aae4f4657dd1372f314b7 | the RZX archive recording's own start: 128K, ROM 0, PC 0xFF00 in the IM 2 handler, at the control menu (the code of the TOSEC Firebird release) |
+| rick1.rzx | 49479f2db12f4772e4c8e5f3e919470c | record input (rick_dangerous) |
+| rick_dangerous-checked.pok | dc831cf503270603fa688d827ac1b194 | record input (rick_dangerous) |
+
+## road_runner - `road_runner/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Road Runner and Wile E. Coyote (1991)(Hi-Tec Software)[48-128K].tzx | 06239d172b509dce5c78598a7c63ccd6 | record input (road_runner) |
+| roadrunner.rzx | 1bf2616b97949464c54be40a989b929c | record input (road_runner) |
+| rzx-start-128.z80 | bda2300cc779e088be051c2f51f63500 | record input (road_runner) |
+
+## robin_of_the_wood - `robin_of_the_wood/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| bishop_coverage.rzx | 3b921e8e5ab438ab69ec93098892026f | record input (robin_of_the_wood) |
+| journey.rzx | 93d58083a376957125e91e79bccc4f34 | record input (robin_of_the_wood) |
+| lifecycle.rzx | 75f96b83b74dc4843ebea025ab121ab8 | record input (robin_of_the_wood) |
+
+## ruff_and_reddy - `ruff_and_reddy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| q1.rzx | 19fd8f5f4e8afa8fd0c052d92abea935 | record input (ruff_and_reddy) |
+| ruff_and_reddy.256 | 44155d7090a44a6a142181fa37cad834 | record input (ruff_and_reddy) |
+| ruff_and_reddy.z80 | 4b6c490438881cb23d0993d4b32788a2 | Ruff and Reddy in the Space Adventure (1990)(Hi-Tec)(128K).z80, the 128K release (bank 3 holds the AY music); the published patch's target. |
+| ruff_and_reddy_loading.scr | 312507e5921cd11e4ec4faefe0743dbc | record input (ruff_and_reddy) |
+| ruff_and_reddy_palette.json | cc822d044ec89ffcffbfb3a122f4d088 | record input (ruff_and_reddy) |
+| ruff_and_reddy_panel.bin | 1b64b3c29f8525023d0ef52e9495ce20 | record input (ruff_and_reddy) |
+| s1.rzx | 17b0fd3c12d6258871a9dd1dc0b47676 | record input (ruff_and_reddy) |
+| s2.rzx | 10c098e87803069e3db7c76f8504c84d | record input (ruff_and_reddy) |
+| s3.rzx | aae44b620368d5d6d92dd68904ea1375 | record input (ruff_and_reddy) |
+
+## nodes_of_yesod - `rzx/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| b1.rzx | 7991fa22cfff8c41960027674e584208 | record input (nodes_of_yesod) |
+| n1.rzx | abee5411e9ffb29340a023d465c6c294 | record input (nodes_of_yesod) |
+| n2.rzx | 31d68b21eaaba5b3cb324e32300586cb | record input (nodes_of_yesod) |
+| n3.rzx | d42f943e9de95a5880623f36308c6c89 | record input (nodes_of_yesod) |
+| r100.rzx | cac6f482b3bd292eb7984a52a3061a4a | record input (nodes_of_yesod) |
+| r106.rzx | 6c731067e4998f37acc320d4caef4e6a | record input (nodes_of_yesod) |
+| r112.rzx | dd99072732fd540b3e540e47c96b7554 | record input (nodes_of_yesod) |
+| r118.rzx | be761dacf9a91d179126af6cad195ecd | record input (nodes_of_yesod) |
+| r124.rzx | 3bfc714572fba4ad991c672a74730d42 | record input (nodes_of_yesod) |
+| r130.rzx | 6fcaaf4867813f2f3852add87d799496 | record input (nodes_of_yesod) |
+| r136.rzx | b08196bbf1ac256ea9fe862c811ad73c | record input (nodes_of_yesod) |
+| r142.rzx | debb7ac14dc3e7ff225252ff10c5abd9 | record input (nodes_of_yesod) |
+| r148.rzx | 54ddc54c9c68f145456d78c398401dd0 | record input (nodes_of_yesod) |
+| r154.rzx | 144f43f37ac4419b3a0a2bd53c526a55 | record input (nodes_of_yesod) |
+| r16.rzx | 4cf5146bcc2085354c3cc8300e37d82a | record input (nodes_of_yesod) |
+| r160.rzx | 670f794e8da8fe8171aba067384a74fd | record input (nodes_of_yesod) |
+| r166.rzx | 0536a14fd29ac76457fb021ba13a84db | record input (nodes_of_yesod) |
+| r172.rzx | 02e057c624a3ccde16c352ef90d7a11d | record input (nodes_of_yesod) |
+| r178.rzx | 28e59f7dab40aa75b4507b087a27df11 | record input (nodes_of_yesod) |
+| r18.rzx | c08d26446ecdb9e8adff8f46c163b1e7 | record input (nodes_of_yesod) |
+| r184.rzx | b16bfda338606b96f278c85934bd6510 | record input (nodes_of_yesod) |
+| r190.rzx | 3352ead95d3c59c6267a775861c86bff | record input (nodes_of_yesod) |
+| r196.rzx | 5290aec39b983cc6850beba5829783cb | record input (nodes_of_yesod) |
+| r202.rzx | f65a12b023abe1d51f1c101b855094b8 | record input (nodes_of_yesod) |
+| r208.rzx | 9f40cabe4b17e6bc06d76adf41a5e387 | record input (nodes_of_yesod) |
+| r214.rzx | 70a361795df698adacf0f6022cb6886f | record input (nodes_of_yesod) |
+| r22.rzx | 8678099319a2f253eb605a5da9a73402 | record input (nodes_of_yesod) |
+| r220.rzx | 02220d6c3ddf72641aa6c25c0827dedf | record input (nodes_of_yesod) |
+| r226.rzx | 7402a8e5405f771650945c2b5f180d64 | record input (nodes_of_yesod) |
+| r232.rzx | 6aa1308efa4bcf3e6b0424c4606d35ca | record input (nodes_of_yesod) |
+| r238.rzx | d181f11d4f8f97b7e8e06a89f0f1d2ef | record input (nodes_of_yesod) |
+| r244.rzx | 953ebc78ef160432839988df1ab790e1 | record input (nodes_of_yesod) |
+| r250.rzx | 2bc6658894feee00ef21c72deb9d9690 | record input (nodes_of_yesod) |
+| r28.rzx | 2d9341338f2835da59b57791bb180c7f | record input (nodes_of_yesod) |
+| r34.rzx | 73463cb572c299f182fb9a1d64795065 | record input (nodes_of_yesod) |
+| r40.rzx | e28e7c91cefe2d07f37d329a93db03d0 | record input (nodes_of_yesod) |
+| r46.rzx | 7d64602ef343087d51403a525eac7641 | record input (nodes_of_yesod) |
+| r52.rzx | f614e2c5bb16d36d8f44f43a7c7d866e | record input (nodes_of_yesod) |
+| r58.rzx | def4f8a5ba62b730414cdd4c997a42b8 | record input (nodes_of_yesod) |
+| r60.rzx | 47f444bc53e161b16821499f10aa99ef | record input (nodes_of_yesod) |
+| r64.rzx | 48ad8513ff980a4826631e241ea577ae | record input (nodes_of_yesod) |
+| r70.rzx | 01199af2353b5cac929492bd5a9234c1 | record input (nodes_of_yesod) |
+| r76.rzx | 237590006fa1d5f9f712f271851775ac | record input (nodes_of_yesod) |
+| r82.rzx | fbdfd800e76693cf6d9ab18ba66cf0d3 | record input (nodes_of_yesod) |
+| r88.rzx | b2ac9afab2fdc5ab7bd58b486099ffe0 | record input (nodes_of_yesod) |
+| r90.rzx | 9dcefc56f7f649cda35fdde22e0e784b | record input (nodes_of_yesod) |
+| r94.rzx | 0ff22e5df4e4af60ae59c6ed6fdab982 | record input (nodes_of_yesod) |
+| w1.rzx | 0e759ba68c9c6d1f4304e4ac8ae8234a | record input (nodes_of_yesod) |
+
+## sabre_wulf - `sabre_wulf/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| sabre_wulf.z80 | d8fb649ba5d8fa086cac43d0cd1c497e | record input (sabre_wulf) |
+| sw_ending.rzx | d1f764a839eb30f6550fa45a1f409518 | record input (sabre_wulf) |
+| sw_nocheat.rzx | 61160ddc364b44c924a4549f4e471f56 | record input (sabre_wulf) |
+| sw_roam1.rzx | b6854ee3d38138bb9464b908b0b42684 | record input (sabre_wulf) |
+| sw_roam2.rzx | 0bd6e245010f778d21e1584fb5e800cd | record input (sabre_wulf) |
+| sw_two.rzx | c9bda75a5ef909f4582774b2ca3a29ca | record input (sabre_wulf) |
+
+## scooby_doo - `scooby_doo/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Scooby-Doo.256 | e22c336b026a51d6b2249d993f7c12a7 | record input (scooby_doo) |
+| a1.rzx | f898a71188aeaa32ee36c712b2dc1deb | record input (scooby_doo) |
+| clean.rzx | c4b172121d01b00b8c43329223070532 | record input (scooby_doo) |
+| emu256_datos.js | 30a8edfad2ef060e107ed20f5a0c3079 | record input (scooby_doo) |
+| lv1.rzx | 44c5f4850404cdd6f729827b23fc276c | record input (scooby_doo) |
+| lv2.rzx | c4784e3a788484b08b2865321aec219b | record input (scooby_doo) |
+| lv3.rzx | c97bd5fbee42e1656cbe87f7b2ffda38 | record input (scooby_doo) |
+| lv4.rzx | 72c10936ee3055a800e5f0c97978be5e | record input (scooby_doo) |
+| lv5.rzx | 0b3d557ee58b3c7b53a82818c8b442cb | record input (scooby_doo) |
+| lv6.rzx | 4e8a68152c9eed57e5a4903591707670 | record input (scooby_doo) |
+| lv7.rzx | 3b0289b7b32dba0251cc29844e4da2d4 | record input (scooby_doo) |
+| lv8.rzx | 5d7faae23ee9ebcba943a0b20769d924 | record input (scooby_doo) |
+| lv9.rzx | 39f4ea7268709a8c7bfcf8581473dac7 | record input (scooby_doo) |
+| scooby_doo.z80 | 8a82e06f6829a2a1c30781491cfbc42e | Scooby Doo in the Castle Mystery (1986)(Elite Systems).z80, the 48K release, stopped in its BASIC loader. |
+| scooby_doo_loading.scr | 56499a0d35fc5113fe24445457d59290 | record input (scooby_doo) |
+
+## seymour - `seymour/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Seymour at the Movies (1991)(Code Masters Ltd).pok | 02a609589660b30be52995c10b5ed735 | record input (seymour) |
+| Seymour at the Movies (1991)(Codemasters)[128K].tzx | c1d1e7fea23bc9543064d17ee3ecc917 | record input (seymour) |
+| seymour-bot.rzx | cde19574f1eb67a767252b1cf8f8b3a9 | record input (seymour) |
+| seymour-loaded.z80 | 4e632265fb3bd35f43f7d5adef3166fb | record input (seymour) |
+| seymour-start.z80 | 92e6b93668187ff91320c291aa154151 | the patch's start state: tap2sna.py -c machine=128 --start 32932 on the TOSEC TZX (the tape loader's entry 0x80A4) |
+| seymour_loading.scr | a8e188e85ca400bd35e8c07e0ae7c06d | record input (seymour) |
+
+## silkworm - `silkworm/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| p1.rzx | 52de5245a73b59063b82e7747c2b0461 | record input (silkworm) |
+| silkworm.256 | a5ab9ff083075971add0d4d16aa80dfa | record input (silkworm) |
+| silkworm.z80 | 8fad50cd8c218ade32bf3c2332c8ee03 | Silkworm (1989)(Virgin Games)(128K).z80, the 128K release at its title: AY music, paging locked at bank 0. |
+| silkworm_colours.bin | 8eaea241f660d8b9616aa35a6b19bf5c | record input (silkworm) |
+| silkworm_loading.scr | ff8f4e3e7648eca89d4bff22ed3ac9f6 | record input (silkworm) |
+| spec256-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (silkworm) |
+| w0.rzx | 512d20a22365917bee70a9558943f027 | record input (silkworm) |
+| w10.rzx | 8677072a2b4821504793e870cbe0d9e6 | record input (silkworm) |
+| w2.rzx | 4049c146e0cfb9ecb157f01321359622 | record input (silkworm) |
+| w5.rzx | e099139e6de17dfe1adf98ca5ffcf77d | record input (silkworm) |
+| w7.rzx | 8190503b4d272f1b99b2ab57d07c9959 | record input (silkworm) |
+| wend.rzx | bd832e125624f5ab87ed2f2304565452 | record input (silkworm) |
+
+## simpsons_l1, simpsons_l2, simpsons_l3, simpsons_l4, simpsons_l5, simpsons_single - `simpsons/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| simpsons.tap | 8e08c32c3265f6c4a65cf7e5f72b9913 | record input (simpsons_single) |
+| simpsons_colours.json | 7e02d6bd31e57ed5a853eda1341f7738 | record input (simpsons_l1) |
+| simpsons_colours_1_2.json | f1155f494539dea17d6262181e7b6067 | record input (simpsons_single) |
+| simpsons_l1.rzx | 4a00fbb3c2d1a9a9fd4431dec2831d17 | record input (simpsons_l1) |
+| simpsons_l1.z80 | 14ee8b0b105fbf8b58bfeaed03e97a13 | The 128K snapshot inside the rzxarchive's recording of level 1 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l2.rzx | 9d1846297f43207dbad891068f0bdbbb | record input (simpsons_l2) |
+| simpsons_l2.z80 | 158c2124965358c39522f131d680ca55 | The 128K snapshot inside the rzxarchive's recording of level 2 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l3.rzx | 43b1d2f011a34b9cdad4a7321f808d58 | record input (simpsons_l3) |
+| simpsons_l3.z80 | 86666cbdb6b702b83454dd1fb7d041b4 | The 128K snapshot inside the rzxarchive's recording of level 3 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l4.rzx | f1ffac722d96d843926db345e143e811 | record input (simpsons_l4) |
+| simpsons_l4.z80 | e5e2f2ef480f31f602f6574015a27bd8 | The 128K snapshot inside the rzxarchive's recording of level 4 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+| simpsons_l5.rzx | e6cf1a493bf999eae6b78324eff1ad8c | record input (simpsons_l5) |
+| simpsons_l5.z80 | 7702fa208c2096445f0372c3ad37e833 | The 128K snapshot inside the rzxarchive's recording of level 5 (SPIN 0.5): the tape's load of that level, the level about to start. The tape: Simpsons - Bart vs |
+
+## smash_tv - `smash_tv/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Smash_TV.rzx | ed4ee1a08ce14101cb7b1246dcdaf040 | record input (smash_tv) |
+
+## solomons_key - `solomons_key/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| sk_d1.rzx | 785be81e3687d020cdc1a19459745729 | record input (solomons_key) |
+| sk_h1.rzx | 1f9641efabdfdd94f46d671ac35e0a70 | record input (solomons_key) |
+| sk_l0.rzx | 39cdc4b5799519a44864bae08f5f70e2 | record input (solomons_key) |
+| sk_l1.rzx | 8c7ff6d9839bdaf55ee00f7e735d4366 | record input (solomons_key) |
+| sk_o1.rzx | f676e9060e332eb628c44c25fb4ebac7 | record input (solomons_key) |
+| sk_x1.rzx | ff23a6db99c0add81afcc68d1a1692b5 | record input (solomons_key) |
+| solomons_key.z80 | 23ee5b2123dbc8a9a5daccbd51db4db0 | record input (solomons_key) |
+
+## space_harrier - `space_harrier/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Space Harrier (1986)(Elite Systems).pok | 590387091d89c33f3c63b14c1761e574 | record input (space_harrier) |
+| Space Harrier (1986)(Elite Systems).tzx | ce9361970e6a05db043656a5baf34022 | record input (space_harrier) |
+| Space Harrier (1986)(Elite Systems).z80 | 016f0165b184de742cd25977efa06bfe | record input (space_harrier) |
+| loading.scr | 61b6ff375cc648d4b36236437597ba1d | record input (space_harrier) |
+| redefine.rzx | 48bcc152959358489a55893b16238623 | record input (space_harrier) |
+| space_harrier.z80 | b4314905f2d391b4a9ffa965a543062d | record input (space_harrier) |
+| spaceharrier.rzx | fdea3c56426094b94c3d259a3c1c3421 | record input (space_harrier) |
+
+## dizzy5 - `spellbound_dizzy/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Dizzy_V_auto.rzx | 9768b55b1f115db9b5989ac7f12090ec | record input (dizzy5) |
+
+## spellbound_magic_knight - `spellbound_magic_knight/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| t1.rzx | cffcfedb21ec24ed8f1b73e0770f72c3 | record input (spellbound_magic_knight) |
+| t2.rzx | 2a3e914408590fbc20dd1869f7d1874c | record input (spellbound_magic_knight) |
+| t3.rzx | fa2fc4736732ecdc4dd34ba48fa5c98e | record input (spellbound_magic_knight) |
+| t4.rzx | 69d49f418626f928cd42eedc07df990f | record input (spellbound_magic_knight) |
+| t_balls.rzx | 7d129df10d7d0bc4a3ef2427ca3fb19e | record input (spellbound_magic_knight) |
+| t_chars.rzx | 7df3f5fa22f71ebcde4cc4091605b028 | record input (spellbound_magic_knight) |
+| t_over.rzx | 9c64ad064c3ec7e652fe2cc2c5f43272 | record input (spellbound_magic_knight) |
+| t_rooms.rzx | eb35179bb10cf85c84c876d6f7bec7f3 | record input (spellbound_magic_knight) |
+| t_walk.rzx | a973d466126cd7c8cc82ac62afa8e13c | record input (spellbound_magic_knight) |
+
+## starquake - `starquake/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| b1.rzx | f97002a92782a9bc3878f4827778b2db | record input (starquake) |
+| b2.rzx | ec808caa0cb5935c51051949d908b5bf | record input (starquake) |
+| b3.rzx | 2c341560a2903edf4cb6e6aef95f94d0 | record input (starquake) |
+| m1.rzx | 3ce343cd05406ca27d827f4e2ea73038 | record input (starquake) |
+| m2.rzx | 3c920c963bdd102f096c2019c8d7d925 | record input (starquake) |
+| m3.rzx | 483901c4dbebd1c4395eb315c8815f8c | record input (starquake) |
+| m4.rzx | d40bf1abe2ddc8274ff226fc338184b3 | record input (starquake) |
+| m5.rzx | 121d358946ced6caab126a9e76510a08 | record input (starquake) |
+| t1.rzx | f65b348e7df3df65685547dff6730351 | record input (starquake) |
+
+## stormbringer - `stormbringer/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| sb_cmds.rzx | 525096004f25556e2f49893121c432b2 | record input (stormbringer) |
+| sb_cmds2.rzx | 48e3a7b130bab341524a0497f3d0a508 | record input (stormbringer) |
+| sb_rooms.rzx | d310eab6833d29d1fe365b375e6c759c | record input (stormbringer) |
+| sb_walk.rzx | 7e44da58174ed219553e701ffe78d4c1 | record input (stormbringer) |
+| stormbringer.z80 | d462589b7b7e63cb7e958323d00d165a | Stormbringer (1987)(Mastertronic Added Dimension)[128K][Magic Knight 4].z80 from the archive: title menu, 7FFD 0x10. |
+
+## super_tank_simulator - `super_tank_simulator/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Super Tank Simulator (1989)(Code Masters Ltd).pok | 77638ddbf4fbe3d6c925b8c83e95ce9f | record input (super_tank_simulator) |
+| Super Tank Simulator (1989)(Codemasters).tap | 3ae7b167f53fc2e0e2bd45bb48cbd5d0 | record input (super_tank_simulator) |
+| super_tank_simulator-bot.rzx | 6ae0d00c92975fce993f29ff00adb65e | record input (super_tank_simulator) |
+| super_tank_simulator-loaded.z80 | 99470652edf60d1fa4afcec9cd02bd82 | record input (super_tank_simulator) |
+| super_tank_simulator-start.z80 | 4043b03c0cd83a6efc95f597393f4873 | the patch's start state: tap2sna.py --tape-stop 5 --start 24576 on the TOSEC TZX (the tape's 62-byte loader at 0x6000; BASIC and system variables, no game code) |
+| super_tank_simulator_loading.scr | 6148a66b5d9c16a4087d4ee69ad1a279 | record input (super_tank_simulator) |
+
+## target_renegade - `target_renegade/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Renegade_II_Target_Renegade_1988_Imagine_Software_128K.rzx | 464d4eeaa005e2d16fb1d65737325285 | record input (target_renegade) |
+| target_renegade_enhanced.json | 95c08b333064b3321f518ad2c111fb54 | record input (target_renegade) |
+| target_renegade_loading.scr | 18681406b9972e6adb5abca58dd42f6c | record input (target_renegade) |
+
+## that_sinking_feeling - `that_sinking_feeling/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| a1.rzx | 5cea5f035eeea5450522bc6f236047fd | record input (that_sinking_feeling) |
+| over.rzx | adc104184ef88cd2d9d81bac9c4e8c19 | record input (that_sinking_feeling) |
+| room0.rzx | f4e6768990a1b13f7acd768d1d33e4df | record input (that_sinking_feeling) |
+| room1.rzx | fd18a61fca81fdce9bc17b2dd5c78c7b | record input (that_sinking_feeling) |
+| room10.rzx | 945e2e8365b094662e3920e0b46cfe58 | record input (that_sinking_feeling) |
+| room11.rzx | e06240266ad457f224d2f099f9dcc780 | record input (that_sinking_feeling) |
+| room12.rzx | b3e32bc2e0d776246921cdc8db768981 | record input (that_sinking_feeling) |
+| room13.rzx | c7ff2a5e118c8156149a88314f70ff91 | record input (that_sinking_feeling) |
+| room14.rzx | f5b7c1e79b1338bc9c0cef55fc7bfb81 | record input (that_sinking_feeling) |
+| room15.rzx | 89d4656f27d7b80b78be4048e3cfd1df | record input (that_sinking_feeling) |
+| room16.rzx | cb5d09a982787395a42c60ef287983a1 | record input (that_sinking_feeling) |
+| room17.rzx | fed09cba6943135650bee9853890ded4 | record input (that_sinking_feeling) |
+| room18.rzx | c938a17f09fdb76a5b9e6244550bd03f | record input (that_sinking_feeling) |
+| room19.rzx | f2445baace9f007f02d1abf731d53a6e | record input (that_sinking_feeling) |
+| room2.rzx | 82b14abc8ba6b5068424761721c3cb1d | record input (that_sinking_feeling) |
+| room20.rzx | b7f96e778f6ce093adbae100e1e5576a | record input (that_sinking_feeling) |
+| room21.rzx | bf3162a3fe456531832b2715047c22c9 | record input (that_sinking_feeling) |
+| room22.rzx | 400395a15acba26dcbc332a590e89530 | record input (that_sinking_feeling) |
+| room23.rzx | 4b1d65ecbbff7403c8c1b460142338df | record input (that_sinking_feeling) |
+| room24.rzx | 9169b867a185731f3a9dded4ecfc383b | record input (that_sinking_feeling) |
+| room25.rzx | 6b2d7066ce40a741ec0547f53ff4f067 | record input (that_sinking_feeling) |
+| room3.rzx | eb0e9d3ffcaa52be66a6110c72f12080 | record input (that_sinking_feeling) |
+| room4.rzx | d806c008e83d669b41f7c84e68ddead6 | record input (that_sinking_feeling) |
+| room5.rzx | 3a0f66f026757ddc6486ff0a8535e8ed | record input (that_sinking_feeling) |
+| room6.rzx | d4fcb36ec15867cc5a82d2fa9beb9e60 | record input (that_sinking_feeling) |
+| room7.rzx | b6c7c1f8792ff429f11bfb16e6d43ba8 | record input (that_sinking_feeling) |
+| room8.rzx | 7a25d11ead86cb47a72a542f98763b52 | record input (that_sinking_feeling) |
+| room9.rzx | 09d60b79103edb75e4fc1eaeea5928b2 | record input (that_sinking_feeling) |
+| that_sinking_feeling.256 | a10321c6576f04cf8afc4c90618ed4e6 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B00 | 9e8a82c1a2e210fa3a4868b1a47d6b49 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B01 | af853fee9da3ce952f3f757987de6dba | record input (that_sinking_feeling) |
+| that_sinking_feeling.B02 | ac927d60ac44b84a4eda13e9b3180e09 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B03 | 6629b92e57a6c076dc322c9e41457f16 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B04 | cf55f8deb9cafc35b1256e20f125eac8 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B05 | 3ec9e8371b22ccf2090413e4085e76c9 | record input (that_sinking_feeling) |
+| that_sinking_feeling.B06 | edea278ab1cdf8a8e4a312466eac6934 | record input (that_sinking_feeling) |
+| that_sinking_feeling.tap | 5123adf2c0e828a380b9e260942def4a | record input (that_sinking_feeling) |
+| that_sinking_feeling.z80 | ff400566fee18b14e2b52647ae64eaae | Derived start state: That Sinking Feeling (2017-08-02)(Sunteam)(48K-128K).tap (MD5 5123adf2) loaded by SkoolKit's tap2sna on a 128K machine to USR 25511, so the |
+| that_sinking_feeling_loading.scr | 56e2886a9e1c74956b96db96fd9f0bb4 | record input (that_sinking_feeling) |
+| tour.rzx | 3095adc1a4de48bc33593befb1e79121 | record input (that_sinking_feeling) |
+
+## three_weeks - `three_weeks/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| t128_gameover.rzx | 22ed255e693cd39e1a84f1e2608171e8 | record input (three_weeks) |
+| t128_pend.rzx | 3b8f4683e13141c62c19f48a2f72b72f | record input (three_weeks) |
+| t128_r10.rzx | 0041375479a49faf6a36751fee8103c9 | record input (three_weeks) |
+| t128_r11.rzx | 8c373185e227895438a191c81fa4b3fa | record input (three_weeks) |
+| t128_r12.rzx | 06b30e5e253075cac8a2bbcf39656b30 | record input (three_weeks) |
+| t128_r18.rzx | f635d0534c4551403c9f1929bfde9d62 | record input (three_weeks) |
+| t128_r19.rzx | dc5cbcb8c2f3d6cbac4cb846972e3fc2 | record input (three_weeks) |
+| t128_r20.rzx | 6b1513cbaa9a8bd137f62388bbda4056 | record input (three_weeks) |
+| t128_r21.rzx | d31d1f40b0566bf83e29b17bc9076a53 | record input (three_weeks) |
+| t128_r23.rzx | f7b4bdaa21acec23c4cf571f492ac99a | record input (three_weeks) |
+| t128_r24.rzx | 1601dd27fd05bbe6a17846ecfae35aa5 | record input (three_weeks) |
+| t128_r31.rzx | d7bcd5c156f298c174e40ac6374e6bac | record input (three_weeks) |
+| t128_r6.rzx | 9ea08b1411f65683c3275266f0d46040 | record input (three_weeks) |
+| t128_r8.rzx | bbc31538d37f6ed4b8de1f78ccec488e | record input (three_weeks) |
+| t128_r9.rzx | 76fcc2e50a738f5d57e81ef825fdea56 | record input (three_weeks) |
+| t128_tour.rzx | 6689a6c612186e7fce3f8f051d303441 | record input (three_weeks) |
+
+## trantor - `trantor/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Trantor - The Last Stormtrooper (1987)(Go!).pok | e2ba3f87a39093cea0919aa11b4e1072 | record input (trantor) |
+| Trantor - The Last Stormtrooper (1987)(Go!).tap | 30b91cf0db341b8ae95a00aa0f42df68 | record input (trantor) |
+| Trantor - The Last Stormtrooper (1987)(Go!).z80 | 50c665e674e5831125889f5e89ff2eec | record input (trantor) |
+| overspec-classic-00f286f.zip | 51196de671b75e9a0ff30100ff15747b | record input (trantor) |
+| trantor.rzx | 461910bb5981b584e8818d67ee5e5f22 | record input (trantor) |
+| trantor.scr | 3bf7fd570e1270535951ae6c4b43dc3b | record input (trantor) |
+| trantor_contact.rzx | f0c793dd5d65351377e5e4c11e8a196b | record input (trantor) |
+| trantor_contact_start.z80 | 792da166ffbbb0cf0a150ebdbde641c9 | record input (trantor) |
+| trantor_idle.rzx | 9cc3b62fdbf970c12ff82e9bfd64674e | record input (trantor) |
+| trantor_idle_start.z80 | d4012c40ee4ef6a7d523a25b1fbd8d74 | record input (trantor) |
+| trantor_start.z80 | ac8f34429915e545ad645a649d3f20b9 | record input (trantor) |
+
+## tranz_am - `tranz_am/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (tranz_am) |
+| tranz_am.z80 | 8dc717670aa7fc8817e83e8f63a22f72 | TOSEC "Tranz Am (1983)(Ultimate Play The Game)[a2][16K].z80": the 16K game at its menu. The tape: "Tranz Am (1983)(Ultimate Play The Game)[16K].tzx". |
+| tranz_am_colours.json | 196aa7851e2ad83911e79dd02f83e41c | record input (tranz_am) |
+| tranz_am_loading.scr | dc7bc0fdb5722ba7e2015cf65d08bcf7 | record input (tranz_am) |
+| tranz_am_m2.rzx | d67376ef04f97ec5a92513f94fd322c1 | record input (tranz_am) |
+| tranz_am_m3.rzx | 888777678088e221c3082ea1b7d1f8bb | record input (tranz_am) |
+
+## crystal_kingdom_dizzy, treasure_island_dizzy - `treasure_island_dizzy/` (files the toolkit records name, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| DIZZY2.scr | 91b2df45ff454c507e7563f66fa6a29b | record input (treasure_island_dizzy) |
+| Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(128K).z80 | db6ccbeb2f9c601476efab3cfd28b131 | record input (treasure_island_dizzy) |
+| colour-source.256 | c052161bad97f56f6bd952c8012f10e9 | record input (crystal_kingdom_dizzy) |
+| source-palette.pal | b095dc99a047bab844b87b06657b0a7a | record input (crystal_kingdom_dizzy) |
+| tid128_room_route.rzx | faed5ab14cc5190967836607d374768f | record input (treasure_island_dizzy) |
+| tid128_walk1.rzx | 43ccde8a7c7e8dfc83106c3e231b0e8a | record input (treasure_island_dizzy) |
+| tid128_walk2.rzx | b4f0d8e56c6c239d956d119fee62204d | record input (treasure_island_dizzy) |
+| tid128_walk3.rzx | e599381fdc08d9f997f6d7f2534dc489 | record input (treasure_island_dizzy) |
+| tid128_water4.rzx | 8e8f8765f2cb7a0e6de346252133b598 | record input (treasure_island_dizzy) |
+
+## turrican_2 - `turrican_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Turrican II - The Final Fight (1991)(Rainbow Arts)[48-128K].tzx | fa0fc0af32703563f3038e9698d89bae | record input (turrican_2) |
+| 1.1.rzx | f4232177ae620eac9f3460683c70ff60 | record input (turrican_2) |
+| 1.2.rzx | 0c92b94baff7fbd4e855c8073b127daa | record input (turrican_2) |
+| 2.1.rzx | 3a11f667d408f581dacbf65732d648d5 | record input (turrican_2) |
+| 2.2.rzx | 7f033afe1b027453cb62b6fce5668224 | record input (turrican_2) |
+| 3.1.rzx | 122d0d612c4fd7fd690f0948c7649132 | record input (turrican_2) |
+| 3.2.rzx | f1866d550ae9ace8ea76bb9ddadfba3f | record input (turrican_2) |
+| 3.3.rzx | 46afdc32785745cd4d7883ad16868146 | record input (turrican_2) |
+| 4.1.rzx | b370eb0fb7cf7fbccffa8e4618b9360c | record input (turrican_2) |
+| 4.2.rzx | 373d03cb6e025264db42b59848917cc1 | record input (turrican_2) |
+| 5.1.rzx | be0b9a325f553ed245e292846b7d60e7 | record input (turrican_2) |
+| 5.2.rzx | 22a2ef53388a6c090ab25d1f39f61ac0 | record input (turrican_2) |
+| turrican_2_start.z80 | 52d99942c924d1c88a61dd08037bee6e | record input (turrican_2) |
+
+## underwurlde - `underwurlde/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| end.rzx | 8d8296b9bcb323cd7c2edfdad3338cb1 | record input (underwurlde) |
+| g0.rzx | a9857876d1865cb42cea16f16d9c23c3 | record input (underwurlde) |
+| over.rzx | 60096c4c2788a401145b15f4c0ad70ff | record input (underwurlde) |
+| play1.rzx | e7e28999ed3c7cf2c5df426d3278cbe0 | record input (underwurlde) |
+| play2.rzx | c3aaaab602d38fea827888db5420f031 | record input (underwurlde) |
+| rand1.rzx | b740d0f756239dd2f8ece3af6eb51a74 | record input (underwurlde) |
+| t00.rzx | 6fb2a98aa862516d3fc539ce6d1e4bdf | record input (underwurlde) |
+| t01.rzx | 4eb39b79e9a1e17836e5807b3a4f1023 | record input (underwurlde) |
+| t02.rzx | af20101773a4500aebf120f95cd5a7df | record input (underwurlde) |
+| t03.rzx | 86c228056d533c71017c18220c03623a | record input (underwurlde) |
+| t04.rzx | fddc19627ef25fd51f4472b6965c6d0d | record input (underwurlde) |
+| t05.rzx | ce5335f41c626594730c22ee03e1ca80 | record input (underwurlde) |
+| t06.rzx | 4d9ff33ebb302461dd6bfc70e4b7b668 | record input (underwurlde) |
+| t07.rzx | a2d12a7295a68169c7e16cfd58dac704 | record input (underwurlde) |
+| t08.rzx | 598db3e7f4ecebe23be668eec9d6c36c | record input (underwurlde) |
+| t09.rzx | 3b66a420c9de4de9eb32484283c0ef3c | record input (underwurlde) |
+| t10.rzx | 78f24a5ea0e02d90b18db30ddd799d3a | record input (underwurlde) |
+| t11.rzx | 209c077adc177389e8eefe61520d79be | record input (underwurlde) |
+| t12.rzx | 4004697e49729a3c154943c165d27e4d | record input (underwurlde) |
+| t13.rzx | 040b600a9f67f57a18eae06f9c39bfad | record input (underwurlde) |
+| t14.rzx | f82ebca34a8c66f1b3037d9dd0956aa2 | record input (underwurlde) |
+| t15.rzx | 59162d4fc233c690d5d6496d4f50dedc | record input (underwurlde) |
+| t16.rzx | 9602e860ff663077be7d57fb19e56ab9 | record input (underwurlde) |
+| t17.rzx | 65b4a7ce4c03f2127e74c315ffcf5e91 | record input (underwurlde) |
+| t18.rzx | 36984012b3c860048b3de98e3c9fc3eb | record input (underwurlde) |
+| t19.rzx | dddce99e1f7274e1c9e6fbb19088db7a | record input (underwurlde) |
+| t20.rzx | fa2764459dd053439de6b86067aacf42 | record input (underwurlde) |
+| t21.rzx | b71ff0683fd9418e9872f49312274c16 | record input (underwurlde) |
+| t22.rzx | cacabdc880172176481f5abbf4c29275 | record input (underwurlde) |
+| t23.rzx | cd9e25046dcd952ed3b781f73bc00d33 | record input (underwurlde) |
+| t24.rzx | ddd125781373fb032828ac00cce5b815 | record input (underwurlde) |
+| t25.rzx | 47ffbda181dc3791a887df3d411c93cb | record input (underwurlde) |
+| t26.rzx | 7991879a5c34e5d74a303cbffd317fec | record input (underwurlde) |
+| underwurlde.z80 | 9f2db0ec44da647aa1d7469f1f25ed67 | Derived exact archive bootstrap before USR26610 LDIR; NXC targets the original archive MD5 9a031797ed0cc96a9ec286ed22a32317. work/bootstrap.py reproduces this i |
+
+## wanted_monty_mole - `wanted_monty_mole/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software).pok | d73cc82a028d65513861b279976bbde6 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software).tap | b0e0ce98a04c2372e679698f25fd56e1 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole (1984)(Gremlin Graphics Software).z80 | 2435c5b4870ee326f7ebab0de5efa4c2 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole.SCR | cd97095afb65334ee71ab150bb235981 | record input (wanted_monty_mole) |
+| Wanted! Monty Mole.pok | 1a9186a6112976691403565463c4e6eb | record input (wanted_monty_mole) |
+| fall.rzx | 71a93947aa283ed2d48dcd24c2f25624 | record input (wanted_monty_mole) |
+| options.rzx | 68d471680d3ff5514e80c6f956568d99 | record input (wanted_monty_mole) |
+| scripted.rzx | 99b61ddd5d9e5a2acf8f903c1f662d59 | record input (wanted_monty_mole) |
+| wanted.rzx | ce1d095fb60fe61819b4954a49a9e3a2 | record input (wanted_monty_mole) |
+| wantedold.rzx | b000db958867bcd4b873b6cbc18701d1 | record input (wanted_monty_mole) |
+
+## yie_ar_kung_fu - `yie_ar_kung_fu/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| t1.rzx | 31cbfb60cdc2de6598f6e568b58db19a | record input (yie_ar_kung_fu) |
+| t2.rzx | 9b486fa3ebffc7effccb602d5eb63bf4 | record input (yie_ar_kung_fu) |
+| t3.rzx | 7fd960fd3c8da26737ed5f5a4f136a72 | record input (yie_ar_kung_fu) |
+| yie_ar_kung_fu.pok | e27d85c207ecd80e900aa29ab0562c55 | two archive cheats checked against this release (games/yie_ar_kung_fu.md Cheats) |
+| yie_ar_kung_fu.z80 | 954472db58451ab0183075154cd70169 | 128K edition (7FFD 0x17), from the pilot run |
+
+## cisco_heat - `cisco_heat/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| cisco_heat.z80 | ff69b2836af7163b521d2ee2469c5a8c | the snapshot embedded in ciscoheat1.rzx (nexclash.py rzx extract) |
+| cisco_heat_loading.scr | dcada32d9b00f736b583beae1cc4760d | the tape's SCREEN$ block (Ciscoheat.tap, block cisco$) |
+| ciscoheat1.rzx | a17c44e0564db5129c1188ece12e3c12 | recording (the RZX archive) |
+| ciscoheat2.rzx | 412f13d2cbcc5b44139c3499b2f61b0f | recording (the RZX archive) |
+| ciscoheat3.rzx | b1385f5d1f8d19171072e4524259d4d1 | recording (the RZX archive) |
+| ciscoheat4.rzx | df8b2f38c4d762a8a54828576230c9bf | recording (the RZX archive) |
+| ciscoheat5.rzx | 2a083d71a982fe613e66241403101ca0 | recording (the RZX archive) |
+| ciscoheat_end.rzx | 89d0e14c890da441c8541fb0685e8dc5 | recording (the RZX archive) |
+
+## herberts_dummy_run - `herberts_dummy_run/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Herbert's Dummy Run (1985)(Mikro-Gen).z80 | b5570016396fc2ec823da33a2a095ba3 | TOSEC Herbert's Dummy Run (1985)(Mikro-Gen).z80, the target of the published nxc 1.5 |
+| herbert_loading.scr | 9cf7ce8c786899f9aff11745d6c4a3fe | record input (herberts_dummy_run) |
+
+## jetpac - `jetpac/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (jetpac) |
+
+## kosmos - `kosmos/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Kosmos (1989)(Atlantis).tap | 0659cf9de38630962d0cb45fb3db77ab | record input (kosmos) |
+| Kosmos (1989)(Atlantis).tzx | 259d90d83b30a590f4c2e969f988e232 | record input (kosmos) |
+| Kosmos (1989)(Atlantis).z80 | 4065615456fa92b7f5eb0372828cfa00 | record input (kosmos) |
+| Kosmos (1989)(Atlantis)[a].tap | 07d6f420979a917f291f0b83dbd794fe | record input (kosmos) |
+| Kosmos (1989)(Atlantis)[a].z80 | fc23e88a05b8df159941a062ed3e6530 | record input (kosmos) |
+
+## match_day - `match_day/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| enNextZX.rom | 8c34d957fb2cbbd0be423cea3b370fd5 | record input (match_day) |
+
+## metabolis - `metabolis/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Metabolis (1985)(Gremlin Graphics Software).pok | 2b2405862cca23f8aee6ca0921e0efd9 | record input (metabolis) |
+| Metabolis (1985)(Gremlin Graphics Software).tap | 847624804c9cd25ef7fc5e8c901fd722 | record input (metabolis) |
+| Metabolis (1985)(Gremlin Graphics Software).z80 | 3ed7616a0f06647a0a97e0027291d897 | TOSEC Metabolis (1985)(Gremlin Graphics Software).z80, the target of the published nxc 1.0 (its IM 1 stack returns to the title wipe at E8A9) |
+| metabolis-attract.rzx | b7f5d60529229c1b24f7d6779946888e | record input (metabolis) |
+| metabolis-contact-start.z80 | 388268db8d2de934ef939ad0caa1d17d | record input (metabolis) |
+| metabolis-contact.rzx | 1a500c69e65d76eb158b96d2322d2b09 | record input (metabolis) |
+| metabolis-pickup-start.z80 | bd119febce7f3dec3258ef0b360e40ac | record input (metabolis) |
+| metabolis-pickup.rzx | eea1b47321b161a9ff62cb539d1133e2 | record input (metabolis) |
+| metabolis-rising-start.z80 | 8e16208fd9667a5978156884c91b9eb2 | record input (metabolis) |
+| metabolis-rising.rzx | 112b3a1341373e156d981d941656a137 | record input (metabolis) |
+| metabolis-rzx-start.z80 | 2e60d9c35a83857a4d6c0781522954e5 | record input (metabolis) |
+| metabolis-title-start.z80 | 84dc18c09112b2b5ea0b0c41d9b91800 | record input (metabolis) |
+| metabolis-wizard-exit-start.z80 | b103942ff2ef0f249990e093839dec87 | record input (metabolis) |
+| metabolis-wizard-exit.rzx | c1485b5f7dc1100d7aa25f469b119a56 | record input (metabolis) |
+| metabolis.rzx | cf63bd37e8b6e3e3eeac42ed31528849 | record input (metabolis) |
+| metabolis.scr | 2aa792ea0cd7ab9e16cd47402caf48db | record input (metabolis) |
+
+## quazatron - `quazatron/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Quazatron (1986)(Hewson Consultants)[aka Ziggurat].z80 | ac51eb58af87fdac9c0c7077db98c90a | TOSEC Quazatron (1986)(Hewson Consultants)[aka Ziggurat].z80 at CONTROL SELECTION, the target of the published nxc 1.5 |
+| quazatron-b1.rzx | bb9741aaba7a874699c6ea60e160b743 | record input (quazatron) |
+| quazatron-b2.rzx | c536eb67a0b6c3d06545cdae3468621d | record input (quazatron) |
+| quazatron-c1.rzx | 50337166a31d83c806304a95b98ae48d | record input (quazatron) |
+| quazatron-d1.rzx | dd231867886ffd979b3a605b59375f8b | record input (quazatron) |
+| quazatron-r6.rzx | ea43f892ec385f2e22460c60b55a0272 | record input (quazatron) |
+| quazatron-r7.rzx | 4190c2d786819c6f23d803f8b28fcc19 | record input (quazatron) |
+| quazatron-r8.rzx | c6a31d30152bb416ae02667c8e754380 | record input (quazatron) |
+| quazatron-t5.rzx | 1de474dcd3a66fc7062e653f03b40700 | record input (quazatron) |
+| quazatron-u2.rzx | fd342b75a76c60bd8f9bddd506d89309 | record input (quazatron) |
+| quazatron-u3.rzx | 253d5a5b2852fd1a3da5f537ccdbaec2 | record input (quazatron) |
 
 ## Fairlight (128K) - `fairlight/` (games/fairlight.md; software verified, CSpect / JNext play-checked, hardware untested)
 
 Owner's fairlight128.rzx ec72430b (full playthrough, 102,513 frames; the verify recording) and Fairlight1.tap
 da6da4d8 (owner's tape, not a build input); fairlight.z80 a6c8fa2e is the RZX's own embedded start snapshot,
-extracted unchanged (user decision 2026-11-29). Stamped builds: fairlight.nex f7d686f7 (the original game, its
+extracted unchanged (user decision 2026-11-29). Stamped builds (rebuilt with the pace hooks): fairlight.nex 53c1d2e8 (the original game, its
 seven paging OUT (FD),A sent to port 0x7FFD by alt ROM hooks, since a Next takes the game's ports 0x10FD..0x14FD
-as 7FFD only at non-+3 timing with 1FFD decoding off) and fairlight_colour.nex d1253acb (the same, plus figures in
+as 7FFD only at non-+3 timing with 1FFD decoding off) and fairlight_colour.nex 07b0a4ad (the same, plus figures in
 a per-room body colour on a Layer 2 overlay above the untouched ULA). These replace the NR 0x82 builds (4d5bec59 /
 772cf023), which crashed on ENTER on the owner's Next. Both play through the intro into the first room in JNext and
 in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM 2 bus byte is 0x00).
