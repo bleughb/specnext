@@ -789,6 +789,9 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cabal.z80 | c6a59faf1619e08b2ae621b04c6b8642 | record input (cabal) |
 | cabal_checked.pok | fb80679f35d217dcca7acf9b82d3e2f4 | record input (cabal) |
 | cabal_loading.scr | 5c1221b6c4d63bf9fa87f0695d159010 | record input (cabal) |
+| Cabal (1988)(Ocean)[128K].tzx | a7b463bd597e602fca98ade51a9e3f3b | record input (cabal) |
+| Cabal_PAINTING_SPRITES.png | 2611c4f66cbb89137d1039dbd60607b3 | the owner's approved Enhanced painting |
+| Cabal_PAINTING_SPRITES_layout.json | 5d34a1d968cb3fa092925a59ae9276fd | layout of the painting sheet |
 
 ## cauldron - `cauldron/` (files the toolkit record names, added 2026-11-30)
 
@@ -1711,6 +1714,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | rick1-start.z80 | 9499cb6ba34aae4f4657dd1372f314b7 | the RZX archive recording's own start: 128K, ROM 0, PC 0xFF00 in the IM 2 handler, at the control menu (the code of the TOSEC Firebird release) |
 | rick1.rzx | 49479f2db12f4772e4c8e5f3e919470c | record input (rick_dangerous) |
 | rick_dangerous-checked.pok | dc831cf503270603fa688d827ac1b194 | record input (rick_dangerous) |
+| Rick Dangerous (1989)(Firebird Software).pok | 180d06fcd7ee1d2513ae257819ace01a | record input (rick_dangerous) |
+| Rick Dangerous (1989)(Firebird Software).z80 | 0b8d708f4400441cbdc9827ed1e258b0 | record input (rick_dangerous) |
+| Rick Dangerous (1989)(Firebird Software)[48-128K].tzx | 0975e1ad69f58b70b899c1cf5ca6a8a1 | record input (rick_dangerous) |
+| Rick_Dangerous_PAINTING_SPRITES.png | 3c593a64c859f37696f46a7e98c31924 | the owner's approved Enhanced painting |
+| Rick_Dangerous_PAINTING_SPRITES_layout.json | 5dee651f61bbcdba3b0e1c3bfb0c1579 | layout of the painting sheet |
 
 ## road_runner - `road_runner/` (files the toolkit record names, added 2026-11-30)
 
@@ -2249,3 +2257,23 @@ as 7FFD only at non-+3 timing with 1FFD decoding off) and fairlight_colour.nex 0
 a per-room body colour on a Layer 2 overlay above the untouched ULA). These replace the NR 0x82 builds (4d5bec59 /
 772cf023), which crashed on ENTER on the owner's Next. Both play through the intro into the first room in JNext and
 in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM 2 bus byte is 0x00).
+
+## rick_dangerous_2 - `rick_dangerous_2/` (files the toolkit record names, added 2026-11-30)
+
+| File | MD5 | What |
+|---|---|---|
+| Rick Dangerous 2 (1990)(Micro Style)(128k).slt | bf75c20841c05e3cdc34524d1d0c0aed | record input (rick_dangerous_2) |
+| Rick Dangerous 2 (1990)(Micro Style)(Side A).tzx | 3481ff6dbe9c6727ca3e6b89b032ae7b | record input (rick_dangerous_2) |
+| Rick Dangerous 2 (1990)(Micro Style)(Side B).tzx | 80cb5c4df33634b75324431d5975b4ed | record input (rick_dangerous_2) |
+| Rick Dangerous 2 (1990)(Micro Style).pok | 8dbcdb38b8cbd9eb318bcd9453b7ef71 | record input (rick_dangerous_2) |
+| Rick Dangerous 2 (1990)(Micro Style).tap | c17a9e368a24030bd625458d39112910 | record input (rick_dangerous_2) |
+| Rick_Dangerous_2_PAINTING_SPRITES.png | e2fec5ebb9a93eaf7aa46b93b14b2c69 | the owner's approved Enhanced painting |
+| Rick_Dangerous_2_PAINTING_SPRITES_layout.json | 2afc096d1913b88748ff4abdd48943df | layout of the painting sheet |
+| rick2-1.rzx | 054cd54042ae58c481615eee627dea40 | record input (rick_dangerous_2) |
+| rick2-2.rzx | b6c6e21a00905e059d7f0d8dbca012c2 | record input (rick_dangerous_2) |
+| rick2-3.rzx | 028ea72da3890c350f8cecc27d813dfb | record input (rick_dangerous_2) |
+| rick2-4.rzx | c94e3880dcc1698fb0ef385a407ad4a7 | record input (rick_dangerous_2) |
+| rick2-5.rzx | 092577d95c589dca21ec26ea098f2db2 | record input (rick_dangerous_2) |
+| rick2-gates.rzx | 146838c9741ad77c287e6da4ce87e1a7 | record input (rick_dangerous_2) |
+| rick_dangerous_2-checked.pok | 2d4bb364849cc900d2ae7654f4905877 | record input (rick_dangerous_2) |
+| rick_dangerous_2_start.z80 | 1ea8e2db5aa8d72a98dcc1c4d3a9c2fb | record input (rick_dangerous_2) |
