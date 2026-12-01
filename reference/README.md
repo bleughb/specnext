@@ -1955,6 +1955,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | super_tank_simulator-loaded.z80 | 99470652edf60d1fa4afcec9cd02bd82 | record input (super_tank_simulator) |
 | super_tank_simulator-start.z80 | 4043b03c0cd83a6efc95f597393f4873 | the patch's start state: tap2sna.py --tape-stop 5 --start 24576 on the TOSEC TZX (the tape's 62-byte loader at 0x6000; BASIC and system variables, no game code) |
 | super_tank_simulator_loading.scr | 6148a66b5d9c16a4087d4ee69ad1a279 | record input (super_tank_simulator) |
+| Super_Tank_Simulator_SCENERY_TILES_PAINTED.png | 790b00833aaa08585b5ddb09354a417d | the owner's painted scenery tiles (1.1 Painted scenery) |
+| Super_Tank_Simulator_HUD_PAINTED.png | 4e597b0393394469fec0fbb1043afe38 | the owner's painted panel (1.1 Painted scenery) |
+| Super_Tank_Simulator_HUD_FONT_PAINTED.png | b11758175b69a493c0bb3483544d47be | the painted score strip font (1.1) |
+| Super_Tank_Simulator_SCENERY_TILES_layout.json | cc27a4fc3633dab156346379a3896b14 | layout of the scenery tile sheet |
+| Super_Tank_Simulator_HUD_layout.json | 21f3fae0746b0de3c08f118e8b37df6b | layout of the panel sheet |
 
 ## target_renegade - `target_renegade/` (files the toolkit record names, added 2026-11-30)
 
