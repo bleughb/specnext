@@ -1,0 +1,49 @@
+{
+  "name": "Kosmos keyboard",
+  "start": [],
+  "play_from": 0,
+  "dirs": [
+    "o",
+    "p"
+  ],
+  "jump": [
+    "q"
+  ],
+  "fire": [
+    "m"
+  ],
+  "probe": "0xa7f3",
+  "state": [
+    "0xe32e",
+    "0xe336",
+    "0xe342",
+    "0xe3ba",
+    "0xe356"
+  ],
+  "reach": [
+    "0xe32e",
+    "0xe336",
+    "0xe342"
+  ],
+  "probe_rearm": "0xa7f6",
+  "probe_opcode": "0x2a",
+  "restart": [
+    [
+      "8",
+      24
+    ],
+    [
+      "1",
+      24
+    ],
+    [
+      "space",
+      6
+    ],
+    [
+      "1",
+      24
+    ]
+  ],
+  "restart_every": 320
+}
