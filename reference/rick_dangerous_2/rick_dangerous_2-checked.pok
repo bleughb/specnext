@@ -1,0 +1,19 @@
+NInfinite lives
+Z 8 35376 0 61
+NInfinite ammo
+M 8 34541 0 61
+Z 8 38303 0 61
+NInfinite bombs
+M 8 34574 0 61
+Z 8 39745 0 61
+N255 ammo and bombs
+Z 8 31987 255 6
+NImmune to enemies
+Z 8 35943 58 205
+NImmune to moving objects
+Z 8 42101 58 220
+NImmune to bomb blasts
+Z 8 37812 58 218
+NImmunity
+Z 8 37840 201 58
+Y
