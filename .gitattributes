@@ -1,0 +1,6 @@
+# Check every file out byte-for-byte as committed, on every platform.
+# NexClash records pin the MD5 of each reference file's committed bytes. With Git for Windows' default
+# core.autocrlf=true a fresh clone rewrote LF to CRLF in the text files here (.json, .pok, .txt, .md, .py),
+# so their checksums stopped matching and games were skipped. Some files are committed with CRLF and
+# their records expect those bytes, so no normalisation either way. Same rule as bleughb/nexclash.
+* -text
