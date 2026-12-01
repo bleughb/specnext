@@ -2231,3 +2231,14 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | quazatron-t5.rzx | 1de474dcd3a66fc7062e653f03b40700 | record input (quazatron) |
 | quazatron-u2.rzx | fd342b75a76c60bd8f9bddd506d89309 | record input (quazatron) |
 | quazatron-u3.rzx | 253d5a5b2852fd1a3da5f537ccdbaec2 | record input (quazatron) |
+
+## Fairlight (128K) - `fairlight/` (games/fairlight.md; software verified, CSpect / JNext play-checked, hardware untested)
+
+Owner's fairlight128.rzx ec72430b (full playthrough, 102,513 frames; the verify recording) and Fairlight1.tap
+da6da4d8 (owner's tape, not a build input); fairlight.z80 a6c8fa2e is the RZX's own embedded start snapshot,
+extracted unchanged (user decision 2026-11-29). Stamped builds (rebuilt with the pace hooks): fairlight.nex 53c1d2e8 (the original game, its
+seven paging OUT (FD),A sent to port 0x7FFD by alt ROM hooks, since a Next takes the game's ports 0x10FD..0x14FD
+as 7FFD only at non-+3 timing with 1FFD decoding off) and fairlight_colour.nex 07b0a4ad (the same, plus figures in
+a per-room body colour on a Layer 2 overlay above the untouched ULA). These replace the NR 0x82 builds (4d5bec59 /
+772cf023), which crashed on ENTER on the owner's Next. Both play through the intro into the first room in JNext and
+in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM 2 bus byte is 0x00).
