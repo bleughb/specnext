@@ -799,6 +799,7 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | Cauldron (1985)(Palace).z80 | d0788bcf0f43328508bba9d1a1d7370d | record input (cauldron) |
 | cauldron.rzx | 6974898953de6e279369a77d796407ea | record input (cauldron) |
+| cauldron_loading.scr | bcf80ab6873551cbf934e7610eed6c3a | record input (cauldron v11/v14 reworks): the tape's loading screen, bytes 158-7069 of TOSEC Cauldron (1985)(Palace)(Side A)[m tzxtools].tap |
 
 ## cauldron_2 - `cauldron_2/` (files the toolkit record names, added 2026-11-30)
 
@@ -1963,6 +1964,11 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | super_tank_simulator-loaded.z80 | 99470652edf60d1fa4afcec9cd02bd82 | record input (super_tank_simulator) |
 | super_tank_simulator-start.z80 | 4043b03c0cd83a6efc95f597393f4873 | the patch's start state: tap2sna.py --tape-stop 5 --start 24576 on the TOSEC TZX (the tape's 62-byte loader at 0x6000; BASIC and system variables, no game code) |
 | super_tank_simulator_loading.scr | 6148a66b5d9c16a4087d4ee69ad1a279 | record input (super_tank_simulator) |
+| Super_Tank_Simulator_SCENERY_TILES_PAINTED.png | 790b00833aaa08585b5ddb09354a417d | the owner's painted scenery tiles (1.1 Painted scenery) |
+| Super_Tank_Simulator_HUD_PAINTED.png | 4e597b0393394469fec0fbb1043afe38 | the owner's painted panel (1.1 Painted scenery) |
+| Super_Tank_Simulator_HUD_FONT_PAINTED.png | b11758175b69a493c0bb3483544d47be | the painted score strip font (1.1) |
+| Super_Tank_Simulator_SCENERY_TILES_layout.json | cc27a4fc3633dab156346379a3896b14 | layout of the scenery tile sheet |
+| Super_Tank_Simulator_HUD_layout.json | 21f3fae0746b0de3c08f118e8b37df6b | layout of the panel sheet |
 
 ## target_renegade - `target_renegade/` (files the toolkit record names, added 2026-11-30)
 
@@ -2166,6 +2172,7 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | cisco_heat.z80 | ff69b2836af7163b521d2ee2469c5a8c | the snapshot embedded in ciscoheat1.rzx (nexclash.py rzx extract) |
+| Ciscoheat.tap | 7cf4c47830a587bb0d79fbbc72bb0992 | the player's tape, the NXC target (inputs.tapes, added 2026-12-01): its stage blocks are the tape banks the NXC 1.3 stage loader reads |
 | cisco_heat_loading.scr | dcada32d9b00f736b583beae1cc4760d | the tape's SCREEN$ block (Ciscoheat.tap, block cisco$) |
 | ciscoheat1.rzx | a17c44e0564db5129c1188ece12e3c12 | recording (the RZX archive) |
 | ciscoheat2.rzx | 412f13d2cbcc5b44139c3499b2f61b0f | recording (the RZX archive) |
@@ -2239,6 +2246,17 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | quazatron-t5.rzx | 1de474dcd3a66fc7062e653f03b40700 | record input (quazatron) |
 | quazatron-u2.rzx | fd342b75a76c60bd8f9bddd506d89309 | record input (quazatron) |
 | quazatron-u3.rzx | 253d5a5b2852fd1a3da5f537ccdbaec2 | record input (quazatron) |
+
+## Fairlight (128K) - `fairlight/` (games/fairlight.md; software verified, CSpect / JNext play-checked, hardware untested)
+
+Owner's fairlight128.rzx ec72430b (full playthrough, 102,513 frames; the verify recording) and Fairlight1.tap
+da6da4d8 (owner's tape, not a build input); fairlight.z80 a6c8fa2e is the RZX's own embedded start snapshot,
+extracted unchanged (user decision 2026-11-29). Stamped builds (rebuilt with the pace hooks): fairlight.nex 53c1d2e8 (the original game, its
+seven paging OUT (FD),A sent to port 0x7FFD by alt ROM hooks, since a Next takes the game's ports 0x10FD..0x14FD
+as 7FFD only at non-+3 timing with 1FFD decoding off) and fairlight_colour.nex 07b0a4ad (the same, plus figures in
+a per-room body colour on a Layer 2 overlay above the untouched ULA). These replace the NR 0x82 builds (4d5bec59 /
+772cf023), which crashed on ENTER on the owner's Next. Both play through the intro into the first room in JNext and
+in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM 2 bus byte is 0x00).
 
 ## rick_dangerous_2 - `rick_dangerous_2/` (files the toolkit record names, added 2026-11-30)
 

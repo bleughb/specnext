@@ -1,0 +1,845 @@
+{
+ "format": "Super Tank Simulator HUD sheet v1",
+ "panel": {
+  "file": "Super_Tank_Simulator_HUD.png",
+  "size": [
+   256,
+   192
+  ],
+  "source": "the tape's loading picture (SCREEN$ block, .tap offset 191); the game never redraws it: over the whole recording no panel or border pixel or colour outside the play area and the two text rows changes",
+  "play_area": [
+   8,
+   16,
+   160,
+   144
+  ],
+  "play_area_note": "transparent: the game copies its buffer there"
+ },
+ "font": {
+  "file": "Super_Tank_Simulator_HUD_FONT.png",
+  "source": 42049,
+  "glyph": "8 x 8, white = ink",
+  "printer": "0xA3B5 (also prints the play-area messages: title, LEVEL, GAME OVER, into the buffer)",
+  "glyphs": [
+   {
+    "code": 32,
+    "char": " ",
+    "box": [
+     6,
+     16,
+     8,
+     8
+    ],
+    "source": 42049
+   },
+   {
+    "code": 33,
+    "char": "!",
+    "box": [
+     26,
+     16,
+     8,
+     8
+    ],
+    "source": 42057
+   },
+   {
+    "code": 34,
+    "char": "\"",
+    "box": [
+     46,
+     16,
+     8,
+     8
+    ],
+    "source": 42065
+   },
+   {
+    "code": 35,
+    "char": "#",
+    "box": [
+     66,
+     16,
+     8,
+     8
+    ],
+    "source": 42073
+   },
+   {
+    "code": 36,
+    "char": "$",
+    "box": [
+     86,
+     16,
+     8,
+     8
+    ],
+    "source": 42081
+   },
+   {
+    "code": 37,
+    "char": "%",
+    "box": [
+     106,
+     16,
+     8,
+     8
+    ],
+    "source": 42089
+   },
+   {
+    "code": 38,
+    "char": "&",
+    "box": [
+     126,
+     16,
+     8,
+     8
+    ],
+    "source": 42097
+   },
+   {
+    "code": 39,
+    "char": "'",
+    "box": [
+     146,
+     16,
+     8,
+     8
+    ],
+    "source": 42105
+   },
+   {
+    "code": 40,
+    "char": "(",
+    "box": [
+     166,
+     16,
+     8,
+     8
+    ],
+    "source": 42113
+   },
+   {
+    "code": 41,
+    "char": ")",
+    "box": [
+     186,
+     16,
+     8,
+     8
+    ],
+    "source": 42121
+   },
+   {
+    "code": 42,
+    "char": "*",
+    "box": [
+     206,
+     16,
+     8,
+     8
+    ],
+    "source": 42129
+   },
+   {
+    "code": 43,
+    "char": "+",
+    "box": [
+     226,
+     16,
+     8,
+     8
+    ],
+    "source": 42137
+   },
+   {
+    "code": 44,
+    "char": ",",
+    "box": [
+     246,
+     16,
+     8,
+     8
+    ],
+    "source": 42145
+   },
+   {
+    "code": 45,
+    "char": "-",
+    "box": [
+     266,
+     16,
+     8,
+     8
+    ],
+    "source": 42153
+   },
+   {
+    "code": 46,
+    "char": ".",
+    "box": [
+     286,
+     16,
+     8,
+     8
+    ],
+    "source": 42161
+   },
+   {
+    "code": 47,
+    "char": "/",
+    "box": [
+     306,
+     16,
+     8,
+     8
+    ],
+    "source": 42169
+   },
+   {
+    "code": 48,
+    "char": "0",
+    "box": [
+     6,
+     38,
+     8,
+     8
+    ],
+    "source": 42177
+   },
+   {
+    "code": 49,
+    "char": "1",
+    "box": [
+     26,
+     38,
+     8,
+     8
+    ],
+    "source": 42185
+   },
+   {
+    "code": 50,
+    "char": "2",
+    "box": [
+     46,
+     38,
+     8,
+     8
+    ],
+    "source": 42193
+   },
+   {
+    "code": 51,
+    "char": "3",
+    "box": [
+     66,
+     38,
+     8,
+     8
+    ],
+    "source": 42201
+   },
+   {
+    "code": 52,
+    "char": "4",
+    "box": [
+     86,
+     38,
+     8,
+     8
+    ],
+    "source": 42209
+   },
+   {
+    "code": 53,
+    "char": "5",
+    "box": [
+     106,
+     38,
+     8,
+     8
+    ],
+    "source": 42217
+   },
+   {
+    "code": 54,
+    "char": "6",
+    "box": [
+     126,
+     38,
+     8,
+     8
+    ],
+    "source": 42225
+   },
+   {
+    "code": 55,
+    "char": "7",
+    "box": [
+     146,
+     38,
+     8,
+     8
+    ],
+    "source": 42233
+   },
+   {
+    "code": 56,
+    "char": "8",
+    "box": [
+     166,
+     38,
+     8,
+     8
+    ],
+    "source": 42241
+   },
+   {
+    "code": 57,
+    "char": "9",
+    "box": [
+     186,
+     38,
+     8,
+     8
+    ],
+    "source": 42249
+   },
+   {
+    "code": 58,
+    "char": ":",
+    "box": [
+     206,
+     38,
+     8,
+     8
+    ],
+    "source": 42257
+   },
+   {
+    "code": 59,
+    "char": ";",
+    "box": [
+     226,
+     38,
+     8,
+     8
+    ],
+    "source": 42265
+   },
+   {
+    "code": 60,
+    "char": "<",
+    "box": [
+     246,
+     38,
+     8,
+     8
+    ],
+    "source": 42273
+   },
+   {
+    "code": 61,
+    "char": "=",
+    "box": [
+     266,
+     38,
+     8,
+     8
+    ],
+    "source": 42281
+   },
+   {
+    "code": 62,
+    "char": ">",
+    "box": [
+     286,
+     38,
+     8,
+     8
+    ],
+    "source": 42289
+   },
+   {
+    "code": 63,
+    "char": "?",
+    "box": [
+     306,
+     38,
+     8,
+     8
+    ],
+    "source": 42297
+   },
+   {
+    "code": 64,
+    "char": "@",
+    "box": [
+     6,
+     60,
+     8,
+     8
+    ],
+    "source": 42305
+   },
+   {
+    "code": 65,
+    "char": "A",
+    "box": [
+     26,
+     60,
+     8,
+     8
+    ],
+    "source": 42313
+   },
+   {
+    "code": 66,
+    "char": "B",
+    "box": [
+     46,
+     60,
+     8,
+     8
+    ],
+    "source": 42321
+   },
+   {
+    "code": 67,
+    "char": "C",
+    "box": [
+     66,
+     60,
+     8,
+     8
+    ],
+    "source": 42329
+   },
+   {
+    "code": 68,
+    "char": "D",
+    "box": [
+     86,
+     60,
+     8,
+     8
+    ],
+    "source": 42337
+   },
+   {
+    "code": 69,
+    "char": "E",
+    "box": [
+     106,
+     60,
+     8,
+     8
+    ],
+    "source": 42345
+   },
+   {
+    "code": 70,
+    "char": "F",
+    "box": [
+     126,
+     60,
+     8,
+     8
+    ],
+    "source": 42353
+   },
+   {
+    "code": 71,
+    "char": "G",
+    "box": [
+     146,
+     60,
+     8,
+     8
+    ],
+    "source": 42361
+   },
+   {
+    "code": 72,
+    "char": "H",
+    "box": [
+     166,
+     60,
+     8,
+     8
+    ],
+    "source": 42369
+   },
+   {
+    "code": 73,
+    "char": "I",
+    "box": [
+     186,
+     60,
+     8,
+     8
+    ],
+    "source": 42377
+   },
+   {
+    "code": 74,
+    "char": "J",
+    "box": [
+     206,
+     60,
+     8,
+     8
+    ],
+    "source": 42385
+   },
+   {
+    "code": 75,
+    "char": "K",
+    "box": [
+     226,
+     60,
+     8,
+     8
+    ],
+    "source": 42393
+   },
+   {
+    "code": 76,
+    "char": "L",
+    "box": [
+     246,
+     60,
+     8,
+     8
+    ],
+    "source": 42401
+   },
+   {
+    "code": 77,
+    "char": "M",
+    "box": [
+     266,
+     60,
+     8,
+     8
+    ],
+    "source": 42409
+   },
+   {
+    "code": 78,
+    "char": "N",
+    "box": [
+     286,
+     60,
+     8,
+     8
+    ],
+    "source": 42417
+   },
+   {
+    "code": 79,
+    "char": "O",
+    "box": [
+     306,
+     60,
+     8,
+     8
+    ],
+    "source": 42425
+   },
+   {
+    "code": 80,
+    "char": "P",
+    "box": [
+     6,
+     82,
+     8,
+     8
+    ],
+    "source": 42433
+   },
+   {
+    "code": 81,
+    "char": "Q",
+    "box": [
+     26,
+     82,
+     8,
+     8
+    ],
+    "source": 42441
+   },
+   {
+    "code": 82,
+    "char": "R",
+    "box": [
+     46,
+     82,
+     8,
+     8
+    ],
+    "source": 42449
+   },
+   {
+    "code": 83,
+    "char": "S",
+    "box": [
+     66,
+     82,
+     8,
+     8
+    ],
+    "source": 42457
+   },
+   {
+    "code": 84,
+    "char": "T",
+    "box": [
+     86,
+     82,
+     8,
+     8
+    ],
+    "source": 42465
+   },
+   {
+    "code": 85,
+    "char": "U",
+    "box": [
+     106,
+     82,
+     8,
+     8
+    ],
+    "source": 42473
+   },
+   {
+    "code": 86,
+    "char": "V",
+    "box": [
+     126,
+     82,
+     8,
+     8
+    ],
+    "source": 42481
+   },
+   {
+    "code": 87,
+    "char": "W",
+    "box": [
+     146,
+     82,
+     8,
+     8
+    ],
+    "source": 42489
+   },
+   {
+    "code": 88,
+    "char": "X",
+    "box": [
+     166,
+     82,
+     8,
+     8
+    ],
+    "source": 42497
+   },
+   {
+    "code": 89,
+    "char": "Y",
+    "box": [
+     186,
+     82,
+     8,
+     8
+    ],
+    "source": 42505
+   },
+   {
+    "code": 90,
+    "char": "Z",
+    "box": [
+     206,
+     82,
+     8,
+     8
+    ],
+    "source": 42513
+   },
+   {
+    "code": 91,
+    "char": "[",
+    "box": [
+     226,
+     82,
+     8,
+     8
+    ],
+    "source": 42521
+   },
+   {
+    "code": 92,
+    "char": "\\",
+    "box": [
+     246,
+     82,
+     8,
+     8
+    ],
+    "source": 42529
+   },
+   {
+    "code": 93,
+    "char": "]",
+    "box": [
+     266,
+     82,
+     8,
+     8
+    ],
+    "source": 42537
+   },
+   {
+    "code": 94,
+    "char": "^",
+    "box": [
+     286,
+     82,
+     8,
+     8
+    ],
+    "source": 42545
+   },
+   {
+    "code": 95,
+    "char": "_",
+    "box": [
+     306,
+     82,
+     8,
+     8
+    ],
+    "source": 42553
+   },
+   {
+    "code": 96,
+    "char": "`",
+    "box": [
+     6,
+     104,
+     8,
+     8
+    ],
+    "source": 42561
+   },
+   {
+    "code": 123,
+    "char": "{",
+    "box": [
+     26,
+     104,
+     8,
+     8
+    ],
+    "source": 42777
+   },
+   {
+    "code": 124,
+    "char": "|",
+    "box": [
+     46,
+     104,
+     8,
+     8
+    ],
+    "source": 42785
+   },
+   {
+    "code": 125,
+    "char": "}",
+    "box": [
+     66,
+     104,
+     8,
+     8
+    ],
+    "source": 42793
+   },
+   {
+    "code": 126,
+    "char": "~",
+    "box": [
+     86,
+     104,
+     8,
+     8
+    ],
+    "source": 42801
+   },
+   {
+    "code": 127,
+    "char": "\u007f",
+    "box": [
+     106,
+     104,
+     8,
+     8
+    ],
+    "source": 42809
+   }
+  ]
+ },
+ "live": [
+  {
+   "what": "labels SCORE / LIVES / TOP",
+   "screen_row": 21,
+   "columns": [
+    1,
+    20
+   ],
+   "attr": 68,
+   "note": "printed by the game when a game starts (the loading picture has the strip blank)"
+  },
+  {
+   "what": "score, 6 digits",
+   "screen": 20673,
+   "screen_row": 22,
+   "columns": [
+    1,
+    6
+   ],
+   "attr": 69,
+   "routine": "0xA1D8 -> 0xA1EC -> 0xA373 (text printer, ROM-screen stride)",
+   "note": "reprinted every update (0xA176 in the main loop)"
+  },
+  {
+   "what": "lives, 2 digits",
+   "screen": 20682,
+   "screen_row": 22,
+   "columns": [
+    10,
+    11
+   ],
+   "attr": 69,
+   "routine": "0xA251",
+   "note": "reprinted when a life is lost or gained"
+  },
+  {
+   "what": "top score, 6 digits",
+   "screen": 20687,
+   "screen_row": 22,
+   "columns": [
+    15,
+    20
+   ],
+   "attr": 69,
+   "routine": "0xA1E2",
+   "note": "reprinted at game start and game over"
+  }
+ ],
+ "border": "the Spectrum border is black (OUT 254 at 0x9074); the front view's base phase sets it to the flashing paper colour (0x94CB)"
+}
