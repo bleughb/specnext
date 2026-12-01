@@ -2164,6 +2164,7 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | File | MD5 | What |
 |---|---|---|
 | cisco_heat.z80 | ff69b2836af7163b521d2ee2469c5a8c | the snapshot embedded in ciscoheat1.rzx (nexclash.py rzx extract) |
+| Ciscoheat.tap | 7cf4c47830a587bb0d79fbbc72bb0992 | the player's tape, the NXC target (inputs.tapes, added 2026-12-01): its stage blocks are the tape banks the NXC 1.3 stage loader reads |
 | cisco_heat_loading.scr | dcada32d9b00f736b583beae1cc4760d | the tape's SCREEN$ block (Ciscoheat.tap, block cisco$) |
 | ciscoheat1.rzx | a17c44e0564db5129c1188ece12e3c12 | recording (the RZX archive) |
 | ciscoheat2.rzx | 412f13d2cbcc5b44139c3499b2f61b0f | recording (the RZX archive) |
