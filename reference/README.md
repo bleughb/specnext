@@ -2277,3 +2277,12 @@ in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM
 | rick2-gates.rzx | 146838c9741ad77c287e6da4ce87e1a7 | record input (rick_dangerous_2) |
 | rick_dangerous_2-checked.pok | 2d4bb364849cc900d2ae7654f4905877 | record input (rick_dangerous_2) |
 | rick_dangerous_2_start.z80 | 1ea8e2db5aa8d72a98dcc1c4d3a9c2fb | record input (rick_dangerous_2) |
+
+## elite_std - `elite_std/` (files the toolkit record names, added 2026-12-01)
+
+| File | MD5 | What |
+|---|---|---|
+| elite_std_a.tap | dc48f02c5f7424da52a9819c4b76c15b | record input (elite_std): the standard Firebird "[a]" tape (Lenslok), the owner's file |
+| elite_std_jcv.tap | 7357800e60f9e230a9a700985a015725 | record input (elite_std): the Joystick Club Version tape, the owner's file |
+| elite_std_e128.tap | 213ca5957154bf1d3aa5b72448628ef2 | record input (elite_std): the original Firebird tape (Tape 1 of 2, Side B), the owner's file |
+| elite_std.z80 | 8d08854de249de00f32819cf7afd07c4 | start state of elite_std_a.tap (`python -m nexclash.elite_std start elite_std_a.tap OUT.z80`; reproduced byte for byte) |
