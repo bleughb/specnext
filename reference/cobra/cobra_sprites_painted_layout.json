@@ -1,0 +1,642 @@
+[
+ {
+  "address": "0xb5d0",
+  "file": "cobra_sprite_b5d0_burger_0_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xb630",
+  "file": "cobra_sprite_b630_burger_1_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xb690",
+  "file": "cobra_sprite_b690_burger_2_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xb6f0",
+  "file": "cobra_sprite_b6f0_burger_3_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xb8d0",
+  "file": "cobra_sprite_b8d0_night_slasher_left_0_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xb960",
+  "file": "cobra_sprite_b960_night_slasher_left_1_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xb9f0",
+  "file": "cobra_sprite_b9f0_night_slasher_left_2_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xba80",
+  "file": "cobra_sprite_ba80_night_slasher_left_3_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbb10",
+  "file": "cobra_sprite_bb10_night_slasher_right_0_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbba0",
+  "file": "cobra_sprite_bba0_night_slasher_right_1_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbc30",
+  "file": "cobra_sprite_bc30_night_slasher_right_2_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbcc0",
+  "file": "cobra_sprite_bcc0_night_slasher_right_3_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbd50",
+  "file": "cobra_sprite_bd50_bazooka_lady_left_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbe10",
+  "file": "cobra_sprite_be10_bazooka_lady_left_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbed0",
+  "file": "cobra_sprite_bed0_bazooka_lady_left_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xbf90",
+  "file": "cobra_sprite_bf90_bazooka_lady_left_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc050",
+  "file": "cobra_sprite_c050_bazooka_lady_right_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc110",
+  "file": "cobra_sprite_c110_bazooka_lady_right_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc1d0",
+  "file": "cobra_sprite_c1d0_bazooka_lady_right_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc290",
+  "file": "cobra_sprite_c290_bazooka_lady_right_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc350",
+  "file": "cobra_sprite_c350_cobra_walk_left_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc410",
+  "file": "cobra_sprite_c410_cobra_walk_left_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc4d0",
+  "file": "cobra_sprite_c4d0_cobra_walk_left_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc590",
+  "file": "cobra_sprite_c590_cobra_walk_left_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc650",
+  "file": "cobra_sprite_c650_cobra_walk_right_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc710",
+  "file": "cobra_sprite_c710_cobra_walk_right_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc7d0",
+  "file": "cobra_sprite_c7d0_cobra_walk_right_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc890",
+  "file": "cobra_sprite_c890_cobra_walk_right_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xc950",
+  "file": "cobra_sprite_c950_cobra_headbutt_left_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xca10",
+  "file": "cobra_sprite_ca10_cobra_headbutt_right_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xcad0",
+  "file": "cobra_sprite_cad0_cobra_jump_left_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xcb90",
+  "file": "cobra_sprite_cb90_cobra_jump_right_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xcc50",
+  "file": "cobra_sprite_cc50_cobra_duck_left_0_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xcce0",
+  "file": "cobra_sprite_cce0_cobra_duck_right_0_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xcd70",
+  "file": "cobra_sprite_cd70_girlfriend_left_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": false
+ },
+ {
+  "address": "0xce30",
+  "file": "cobra_sprite_ce30_girlfriend_left_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": false
+ },
+ {
+  "address": "0xcef0",
+  "file": "cobra_sprite_cef0_girlfriend_left_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": false
+ },
+ {
+  "address": "0xcfb0",
+  "file": "cobra_sprite_cfb0_girlfriend_left_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd070",
+  "file": "cobra_sprite_d070_girlfriend_right_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd130",
+  "file": "cobra_sprite_d130_girlfriend_right_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd1f0",
+  "file": "cobra_sprite_d1f0_girlfriend_right_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd2b0",
+  "file": "cobra_sprite_d2b0_girlfriend_right_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd370",
+  "file": "cobra_sprite_d370_knife_right_0_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd3a0",
+  "file": "cobra_sprite_d3a0_knife_right_1_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd3d0",
+  "file": "cobra_sprite_d3d0_knife_right_2_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd400",
+  "file": "cobra_sprite_d400_knife_right_3_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd430",
+  "file": "cobra_sprite_d430_knife_left_0_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd460",
+  "file": "cobra_sprite_d460_knife_left_1_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd490",
+  "file": "cobra_sprite_d490_knife_left_2_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd4c0",
+  "file": "cobra_sprite_d4c0_knife_left_3_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd4f0",
+  "file": "cobra_sprite_d4f0_pistol_left_0_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd520",
+  "file": "cobra_sprite_d520_pistol_right_0_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd550",
+  "file": "cobra_sprite_d550_machine_gun_left_0_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd5b0",
+  "file": "cobra_sprite_d5b0_machine_gun_right_0_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd6d8",
+  "file": "cobra_sprite_d6d8_explosion_0_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd768",
+  "file": "cobra_sprite_d768_explosion_1_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd7f8",
+  "file": "cobra_sprite_d7f8_explosion_2_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd888",
+  "file": "cobra_sprite_d888_explosion_3_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd918",
+  "file": "cobra_sprite_d918_pirate_guy_left_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xd9d8",
+  "file": "cobra_sprite_d9d8_pirate_guy_left_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xda98",
+  "file": "cobra_sprite_da98_pirate_guy_left_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xdb58",
+  "file": "cobra_sprite_db58_pirate_guy_left_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xdc18",
+  "file": "cobra_sprite_dc18_pirate_guy_right_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xdcd8",
+  "file": "cobra_sprite_dcd8_pirate_guy_right_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xdd98",
+  "file": "cobra_sprite_dd98_pirate_guy_right_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xde58",
+  "file": "cobra_sprite_de58_pirate_guy_right_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xdf18",
+  "file": "cobra_sprite_df18_knife_guy_left_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xdfd8",
+  "file": "cobra_sprite_dfd8_knife_guy_left_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe098",
+  "file": "cobra_sprite_e098_knife_guy_left_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe158",
+  "file": "cobra_sprite_e158_knife_guy_left_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe218",
+  "file": "cobra_sprite_e218_knife_guy_right_0_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe2d8",
+  "file": "cobra_sprite_e2d8_knife_guy_right_1_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe398",
+  "file": "cobra_sprite_e398_knife_guy_right_2_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe458",
+  "file": "cobra_sprite_e458_knife_guy_right_3_painted.png",
+  "row_pairs": 16,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe928",
+  "file": "cobra_sprite_e928_pram_left_0_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xe9b8",
+  "file": "cobra_sprite_e9b8_pram_left_1_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xea48",
+  "file": "cobra_sprite_ea48_pram_left_2_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xead8",
+  "file": "cobra_sprite_ead8_pram_left_3_painted.png",
+  "row_pairs": 12,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xeb68",
+  "file": "cobra_sprite_eb68_burger2_0_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xebc8",
+  "file": "cobra_sprite_ebc8_burger2_1_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xec28",
+  "file": "cobra_sprite_ec28_burger2_2_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xec88",
+  "file": "cobra_sprite_ec88_burger2_3_painted.png",
+  "row_pairs": 8,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xece8",
+  "file": "cobra_sprite_ece8_missile_left_0_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xed18",
+  "file": "cobra_sprite_ed18_missile_left_1_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xed48",
+  "file": "cobra_sprite_ed48_missile_left_2_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xed78",
+  "file": "cobra_sprite_ed78_missile_left_3_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xeda8",
+  "file": "cobra_sprite_eda8_missile_right_0_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xedd8",
+  "file": "cobra_sprite_edd8_missile_right_1_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xee08",
+  "file": "cobra_sprite_ee08_missile_right_2_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0xee38",
+  "file": "cobra_sprite_ee38_missile_right_3_painted.png",
+  "row_pairs": 4,
+  "table_block": true,
+  "nxc_profile": true
+ },
+ {
+  "address": "0x8c20",
+  "file": "cobra_sprite_8c20_bullet_painted.png",
+  "bullet": true
+ },
+ {
+  "address": "0x8c22",
+  "file": "cobra_sprite_8c22_bullet_painted.png",
+  "bullet": true
+ }
+]

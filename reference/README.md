@@ -826,7 +826,7 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 |---|---|---|
 | Chuckie_Egg.rzx | 7697943d44c33dbef1c073332e36dfc0 | record input (chuckie_egg) |
 
-## cobra - `cobra/` (files the toolkit record names, added 2026-11-30)
+## cobra - `cobra/` (files the toolkit record names, added 2026-11-30; games/cobra.md; the painted set for Enhanced colours 1.4 added 2026-12-02)
 
 | File | MD5 | What |
 |---|---|---|
@@ -835,6 +835,112 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | cobra_colour_lives.rzx | fc88a7c3a48ca12986a21665c01c67dc | record input (cobra) |
 | cobra_colour_nocheat.rzx | 9fca29663b99a44dd2422312d58a6ae1 | record input (cobra) |
 | cobra_mono_all.rzx | 91a9635ae07cfcda15f69c22e476cd78 | record input (cobra) |
+| cobra_city_painted.png | 3f11f9c0c1b6e6db8c688cdf9d16261a | the painted set, Enhanced colours 1.4: City scenery over its ground, 2048 x 144 (build input) |
+| cobra_city_ground_painted.png | 7024f8704e28cf80b1107b3da5995a57 | the painted set, Enhanced colours 1.4: City scrolling ground, 48 x 16 (build input) |
+| cobra_city_tiles_painted.png | 78c146f5d4f933b6c29fbf1fdbe1b024 | the painted set, Enhanced colours 1.4: City tiles the stage was painted from (reference only) |
+| cobra_city_sky_painted.png | 8499928700f38c3c7a05586b2d73953d | the painted set, Enhanced colours 1.4: City sky (reference only) |
+| cobra_country_painted.png | 7c6f27708eca5466264dc68997444163 | the painted set, Enhanced colours 1.4: Country scenery over its ground, 2048 x 144 (build input) |
+| cobra_country_ground_painted.png | 67497fe47ed60e71f2ed09e42228798c | the painted set, Enhanced colours 1.4: Country scrolling ground, 48 x 16 (build input) |
+| cobra_country_tiles_painted.png | 5bdcb65898c3aec241b36a3e835c33fc | the painted set, Enhanced colours 1.4: Country tiles the stage was painted from (reference only) |
+| cobra_country_sky_painted.png | fa111f88a4b87fc7ffb604a7fc7cfc75 | the painted set, Enhanced colours 1.4: Country sky (reference only) |
+| cobra_factory_painted.png | 9512b02e920ede917fb355f3bf21a1c6 | the painted set, Enhanced colours 1.4: Factory scenery over its ground, 2048 x 144 (build input) |
+| cobra_factory_ground_painted.png | 5e52a1d5559722be6420e59fb77800ad | the painted set, Enhanced colours 1.4: Factory scrolling ground, 48 x 16 (build input) |
+| cobra_factory_tiles_painted.png | 3265cde121e51d4cc494cfb41b5ae889 | the painted set, Enhanced colours 1.4: Factory tiles the stage was painted from (reference only) |
+| cobra_sprites_palette.json | aafb83bb5914a9fe3ae48c184a083d61 | the painted set, Enhanced colours 1.4: the sprite palette, 16 RGB333 colours (build input) |
+| cobra_sprites_painted_layout.json | fedd9eb60f082b2dd3e001ac2c508ed8 | the painted set, Enhanced colours 1.4: which frame paints which image (build input) |
+| cobra_sprites_paint_brief.txt | ac52277e4320804b67e212602b45260d | the painted set, Enhanced colours 1.4: the sprite painting brief (reference only) |
+| cobra_sprite_b5d0_burger_0_painted.png | 6fc6ca5e970919889ef0dba223d4dfb2 | the painted set, Enhanced colours 1.4: painted sprite frame 0xb5d0 (build input) |
+| cobra_sprite_b630_burger_1_painted.png | 8fdd06ab0c5428ca19d27cbacb0df1ef | the painted set, Enhanced colours 1.4: painted sprite frame 0xb630 (build input) |
+| cobra_sprite_b690_burger_2_painted.png | 58edf1dc8c4327e8e0e5a2473b20f1d8 | the painted set, Enhanced colours 1.4: painted sprite frame 0xb690 (build input) |
+| cobra_sprite_b6f0_burger_3_painted.png | cea3a0747521e3a7e0c925c578754a46 | the painted set, Enhanced colours 1.4: painted sprite frame 0xb6f0 (build input) |
+| cobra_sprite_b8d0_night_slasher_left_0_painted.png | 6d78ec0f52034a557aaa817e40254cb8 | the painted set, Enhanced colours 1.4: painted sprite frame 0xb8d0 (build input) |
+| cobra_sprite_b960_night_slasher_left_1_painted.png | efd017e0e50c6b84c5cff24087f5a4b7 | the painted set, Enhanced colours 1.4: painted sprite frame 0xb960 (build input) |
+| cobra_sprite_b9f0_night_slasher_left_2_painted.png | 023d4211b1285a4dc0fa71d689207bcc | the painted set, Enhanced colours 1.4: painted sprite frame 0xb9f0 (build input) |
+| cobra_sprite_ba80_night_slasher_left_3_painted.png | 895a348747528bb6fad97debc95b7452 | the painted set, Enhanced colours 1.4: painted sprite frame 0xba80 (build input) |
+| cobra_sprite_bb10_night_slasher_right_0_painted.png | b8b2ca828ccb26d034d4b14514612cc9 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbb10 (build input) |
+| cobra_sprite_bba0_night_slasher_right_1_painted.png | b6bc011c592ffee8e162099b6fda9830 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbba0 (build input) |
+| cobra_sprite_bc30_night_slasher_right_2_painted.png | d40547958270915c02ded68e70eccd04 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbc30 (build input) |
+| cobra_sprite_bcc0_night_slasher_right_3_painted.png | d23d42f187c0c384167fd2c65a4c2332 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbcc0 (build input) |
+| cobra_sprite_bd50_bazooka_lady_left_0_painted.png | b3da41227eab5b68c179b456129af1e9 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbd50 (build input) |
+| cobra_sprite_be10_bazooka_lady_left_1_painted.png | bf0ace3ad375ff82c5aee60b2729b367 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbe10 (build input) |
+| cobra_sprite_bed0_bazooka_lady_left_2_painted.png | 2f7583ed2c3f9a1446ab452d53d793f2 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbed0 (build input) |
+| cobra_sprite_bf90_bazooka_lady_left_3_painted.png | 94984a5d4cbf7a2fa0cbbab950250cf5 | the painted set, Enhanced colours 1.4: painted sprite frame 0xbf90 (build input) |
+| cobra_sprite_c050_bazooka_lady_right_0_painted.png | ca34c04fbb33de9aa8cbf9c6b4b8b00f | the painted set, Enhanced colours 1.4: painted sprite frame 0xc050 (build input) |
+| cobra_sprite_c110_bazooka_lady_right_1_painted.png | 8c08c363397c29bdd087f609ec045d19 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc110 (build input) |
+| cobra_sprite_c1d0_bazooka_lady_right_2_painted.png | 0f5b9dda83cefb66c019a0c5af5aa7a1 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc1d0 (build input) |
+| cobra_sprite_c290_bazooka_lady_right_3_painted.png | 3cfa4376e8737ae8b7a1db1b5b72ebf9 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc290 (build input) |
+| cobra_sprite_c350_cobra_walk_left_0_painted.png | a7438887e0c978e6938d999fd4f6cf6e | the painted set, Enhanced colours 1.4: painted sprite frame 0xc350 (build input) |
+| cobra_sprite_c410_cobra_walk_left_1_painted.png | 2d79a2c2e37e225e04c43088c8d096ee | the painted set, Enhanced colours 1.4: painted sprite frame 0xc410 (build input) |
+| cobra_sprite_c4d0_cobra_walk_left_2_painted.png | 7394e35aaff0b90d056651c105a6a64b | the painted set, Enhanced colours 1.4: painted sprite frame 0xc4d0 (build input) |
+| cobra_sprite_c590_cobra_walk_left_3_painted.png | 0435570749000cfa437b68a39a0532c9 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc590 (build input) |
+| cobra_sprite_c650_cobra_walk_right_0_painted.png | 93357f106b17ccfcf991404084c299b2 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc650 (build input) |
+| cobra_sprite_c710_cobra_walk_right_1_painted.png | d474527765c9d6baaa6947090964d825 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc710 (build input) |
+| cobra_sprite_c7d0_cobra_walk_right_2_painted.png | f4de1f304323d1da3e9c90ad16c571f0 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc7d0 (build input) |
+| cobra_sprite_c890_cobra_walk_right_3_painted.png | c614c51554ed647d62969faae42f1cdd | the painted set, Enhanced colours 1.4: painted sprite frame 0xc890 (build input) |
+| cobra_sprite_c950_cobra_headbutt_left_0_painted.png | 0075314c38ce4f099ffbf40dfa23bd23 | the painted set, Enhanced colours 1.4: painted sprite frame 0xc950 (build input) |
+| cobra_sprite_ca10_cobra_headbutt_right_0_painted.png | ff99b18f275686d4dedb5432a9a7bf58 | the painted set, Enhanced colours 1.4: painted sprite frame 0xca10 (build input) |
+| cobra_sprite_cad0_cobra_jump_left_0_painted.png | fc3df33695e99679ddb950e5385c7c2d | the painted set, Enhanced colours 1.4: painted sprite frame 0xcad0 (build input) |
+| cobra_sprite_cb90_cobra_jump_right_0_painted.png | 6b38797af9050f6c5629d379f4451f7a | the painted set, Enhanced colours 1.4: painted sprite frame 0xcb90 (build input) |
+| cobra_sprite_cc50_cobra_duck_left_0_painted.png | e33ada762d5cce43c783106840757b01 | the painted set, Enhanced colours 1.4: painted sprite frame 0xcc50 (build input) |
+| cobra_sprite_cce0_cobra_duck_right_0_painted.png | 65a45c64db54b3f938e72f78af119ff7 | the painted set, Enhanced colours 1.4: painted sprite frame 0xcce0 (build input) |
+| cobra_sprite_cd70_girlfriend_left_0_painted.png | 467d77d2ca6930023870f141127db4ca | the painted set, Enhanced colours 1.4: painted sprite frame 0xcd70 (build input) |
+| cobra_sprite_ce30_girlfriend_left_1_painted.png | a375e4bf2646632c3f4d9f64f9d6e36c | the painted set, Enhanced colours 1.4: painted sprite frame 0xce30 (build input) |
+| cobra_sprite_cef0_girlfriend_left_2_painted.png | 7bd162a2ee650e34facca157cbffb719 | the painted set, Enhanced colours 1.4: painted sprite frame 0xcef0 (build input) |
+| cobra_sprite_cfb0_girlfriend_left_3_painted.png | 10125d2587195ea7a7ab5792f83fe235 | the painted set, Enhanced colours 1.4: painted sprite frame 0xcfb0 (build input) |
+| cobra_sprite_d070_girlfriend_right_0_painted.png | 6dc1dc14253f4494372485d5c4926ff7 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd070 (build input) |
+| cobra_sprite_d130_girlfriend_right_1_painted.png | ee296f546ab218f0d206cf1c4f03ceb0 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd130 (build input) |
+| cobra_sprite_d1f0_girlfriend_right_2_painted.png | 52ca4779c88eaf140389bbb4a79bb636 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd1f0 (build input) |
+| cobra_sprite_d2b0_girlfriend_right_3_painted.png | eb7a94f8d1c13ff6a5367a5143426f1b | the painted set, Enhanced colours 1.4: painted sprite frame 0xd2b0 (build input) |
+| cobra_sprite_d370_knife_right_0_painted.png | 5b9dfc02079cbfd16c698c5b6fc64d0b | the painted set, Enhanced colours 1.4: painted sprite frame 0xd370 (build input) |
+| cobra_sprite_d3a0_knife_right_1_painted.png | eafbd661f1b1a000cb64e6e2c061e8fe | the painted set, Enhanced colours 1.4: painted sprite frame 0xd3a0 (build input) |
+| cobra_sprite_d3d0_knife_right_2_painted.png | ca69de55ff1268e40cfaca163be66e9f | the painted set, Enhanced colours 1.4: painted sprite frame 0xd3d0 (build input) |
+| cobra_sprite_d400_knife_right_3_painted.png | bccd60050682609171f1adb6b8383e28 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd400 (build input) |
+| cobra_sprite_d430_knife_left_0_painted.png | 2a657525776e2f3c84824afb476f17fa | the painted set, Enhanced colours 1.4: painted sprite frame 0xd430 (build input) |
+| cobra_sprite_d460_knife_left_1_painted.png | 70944117b82364c403faf9daf12a0bcb | the painted set, Enhanced colours 1.4: painted sprite frame 0xd460 (build input) |
+| cobra_sprite_d490_knife_left_2_painted.png | 198e3853834f90cc2025545532983ace | the painted set, Enhanced colours 1.4: painted sprite frame 0xd490 (build input) |
+| cobra_sprite_d4c0_knife_left_3_painted.png | 14e72b6227214b3e788b4237f6d47f7d | the painted set, Enhanced colours 1.4: painted sprite frame 0xd4c0 (build input) |
+| cobra_sprite_d4f0_pistol_left_0_painted.png | b0e5b721936b3cb60240c07c7c2535da | the painted set, Enhanced colours 1.4: painted sprite frame 0xd4f0 (build input) |
+| cobra_sprite_d520_pistol_right_0_painted.png | bc10ee3755faef188df4eee6d0579e9e | the painted set, Enhanced colours 1.4: painted sprite frame 0xd520 (build input) |
+| cobra_sprite_d550_machine_gun_left_0_painted.png | 32575cc805511669bcef0e1da94ed49e | the painted set, Enhanced colours 1.4: painted sprite frame 0xd550 (build input) |
+| cobra_sprite_d5b0_machine_gun_right_0_painted.png | 626ae03a5146519d2c65ea5db6cccddd | the painted set, Enhanced colours 1.4: painted sprite frame 0xd5b0 (build input) |
+| cobra_sprite_d6d8_explosion_0_painted.png | 8ce16ca6b89ae481db2f753be3757570 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd6d8 (build input) |
+| cobra_sprite_d768_explosion_1_painted.png | 8e253991142922574f865ebc8012762d | the painted set, Enhanced colours 1.4: painted sprite frame 0xd768 (build input) |
+| cobra_sprite_d7f8_explosion_2_painted.png | 2b8352c1b5050e80c953e23522fbf547 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd7f8 (build input) |
+| cobra_sprite_d888_explosion_3_painted.png | e170ac8ac5d810659598497f80a32ec4 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd888 (build input) |
+| cobra_sprite_d918_pirate_guy_left_0_painted.png | 6f9f3b25114f12cf99b1b160b923aeb7 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd918 (build input) |
+| cobra_sprite_d9d8_pirate_guy_left_1_painted.png | 3d16ca1b1731d61f5ad49fa0d54f8a98 | the painted set, Enhanced colours 1.4: painted sprite frame 0xd9d8 (build input) |
+| cobra_sprite_da98_pirate_guy_left_2_painted.png | 23ba8fdea7db7ad9b758b22432881c1f | the painted set, Enhanced colours 1.4: painted sprite frame 0xda98 (build input) |
+| cobra_sprite_db58_pirate_guy_left_3_painted.png | 25885b23066d3e9021ec3d3bf90fd19b | the painted set, Enhanced colours 1.4: painted sprite frame 0xdb58 (build input) |
+| cobra_sprite_dc18_pirate_guy_right_0_painted.png | 87088d92f804deab633267d031dc8c0e | the painted set, Enhanced colours 1.4: painted sprite frame 0xdc18 (build input) |
+| cobra_sprite_dcd8_pirate_guy_right_1_painted.png | a2aef2d3e97d9fa154400ed7ff7d4dd2 | the painted set, Enhanced colours 1.4: painted sprite frame 0xdcd8 (build input) |
+| cobra_sprite_dd98_pirate_guy_right_2_painted.png | 391a720e611bbdebd2e47db5efa1f8c6 | the painted set, Enhanced colours 1.4: painted sprite frame 0xdd98 (build input) |
+| cobra_sprite_de58_pirate_guy_right_3_painted.png | 193a6c88646563008f0c2438d93ecedc | the painted set, Enhanced colours 1.4: painted sprite frame 0xde58 (build input) |
+| cobra_sprite_df18_knife_guy_left_0_painted.png | 621425aef32cb39cac4f19645cc33a64 | the painted set, Enhanced colours 1.4: painted sprite frame 0xdf18 (build input) |
+| cobra_sprite_dfd8_knife_guy_left_1_painted.png | d9d9efe1888137d6e4bb3b03b9aaa132 | the painted set, Enhanced colours 1.4: painted sprite frame 0xdfd8 (build input) |
+| cobra_sprite_e098_knife_guy_left_2_painted.png | 84845cbe1131f611d7033c52ec0ca012 | the painted set, Enhanced colours 1.4: painted sprite frame 0xe098 (build input) |
+| cobra_sprite_e158_knife_guy_left_3_painted.png | d17d067eb8bc1becb3363ada40acc2f8 | the painted set, Enhanced colours 1.4: painted sprite frame 0xe158 (build input) |
+| cobra_sprite_e218_knife_guy_right_0_painted.png | ce0b991287f931536bca217d347b5e84 | the painted set, Enhanced colours 1.4: painted sprite frame 0xe218 (build input) |
+| cobra_sprite_e2d8_knife_guy_right_1_painted.png | f68ebdae367709e6847b5d933fbe10b2 | the painted set, Enhanced colours 1.4: painted sprite frame 0xe2d8 (build input) |
+| cobra_sprite_e398_knife_guy_right_2_painted.png | 84d5b7987aaa305cccf06baf53012dfa | the painted set, Enhanced colours 1.4: painted sprite frame 0xe398 (build input) |
+| cobra_sprite_e458_knife_guy_right_3_painted.png | c52570c6565724487da63385b48f98af | the painted set, Enhanced colours 1.4: painted sprite frame 0xe458 (build input) |
+| cobra_sprite_e928_pram_left_0_painted.png | 6de0d7c1247bbac13ca4139d26a1a773 | the painted set, Enhanced colours 1.4: painted sprite frame 0xe928 (build input) |
+| cobra_sprite_e9b8_pram_left_1_painted.png | c19e4c09a622bf910d7bb8cb7b6af39a | the painted set, Enhanced colours 1.4: painted sprite frame 0xe9b8 (build input) |
+| cobra_sprite_ea48_pram_left_2_painted.png | bf4e3519526cea6f471e6dcbe58e16bb | the painted set, Enhanced colours 1.4: painted sprite frame 0xea48 (build input) |
+| cobra_sprite_ead8_pram_left_3_painted.png | de0e18ac8135351e3b674877f0ea0042 | the painted set, Enhanced colours 1.4: painted sprite frame 0xead8 (build input) |
+| cobra_sprite_eb68_burger2_0_painted.png | 247ddd61edf6f5d0caae93bce234c7bb | the painted set, Enhanced colours 1.4: painted sprite frame 0xeb68 (build input) |
+| cobra_sprite_ebc8_burger2_1_painted.png | 8623f780cb6de4caa0259a3effd3c192 | the painted set, Enhanced colours 1.4: painted sprite frame 0xebc8 (build input) |
+| cobra_sprite_ec28_burger2_2_painted.png | 45cc72073d2e07bb2836a5182aa7719f | the painted set, Enhanced colours 1.4: painted sprite frame 0xec28 (build input) |
+| cobra_sprite_ec88_burger2_3_painted.png | 0df8ed53b6ed3adc608a60b776593939 | the painted set, Enhanced colours 1.4: painted sprite frame 0xec88 (build input) |
+| cobra_sprite_ece8_missile_left_0_painted.png | 9e706ca491e68131d239417b7c189077 | the painted set, Enhanced colours 1.4: painted sprite frame 0xece8 (build input) |
+| cobra_sprite_ed18_missile_left_1_painted.png | 8cd3555d7ed08f06e141ac60f22747a6 | the painted set, Enhanced colours 1.4: painted sprite frame 0xed18 (build input) |
+| cobra_sprite_ed48_missile_left_2_painted.png | e2412334a4e29f13bda59e96790c7f0c | the painted set, Enhanced colours 1.4: painted sprite frame 0xed48 (build input) |
+| cobra_sprite_ed78_missile_left_3_painted.png | c5e1708c4d66c5a4e9114ceb7834bded | the painted set, Enhanced colours 1.4: painted sprite frame 0xed78 (build input) |
+| cobra_sprite_eda8_missile_right_0_painted.png | 1659c5dd2691cd892146c2c68b9f75f1 | the painted set, Enhanced colours 1.4: painted sprite frame 0xeda8 (build input) |
+| cobra_sprite_edd8_missile_right_1_painted.png | 7f6e6d3692399dac4e78b322db3d4b34 | the painted set, Enhanced colours 1.4: painted sprite frame 0xedd8 (build input) |
+| cobra_sprite_ee08_missile_right_2_painted.png | 2285fbd994c738023756805c2f46a8b5 | the painted set, Enhanced colours 1.4: painted sprite frame 0xee08 (build input) |
+| cobra_sprite_ee38_missile_right_3_painted.png | 3ef7925ae408c04f8d734e127cdbcef3 | the painted set, Enhanced colours 1.4: painted sprite frame 0xee38 (build input) |
+| cobra_sprite_8c20_bullet_painted.png | f965e9077971f2aec8fdaf7e5a5c923f | the painted set, Enhanced colours 1.4: painted sprite frame 0x8c20 (build input) |
+| cobra_sprite_8c22_bullet_painted.png | 928d217027710e8da86213c95b363fd7 | the painted set, Enhanced colours 1.4: painted sprite frame 0x8c22 (build input) |
 
 ## comando_quatro - `comando_quatro/` (files the toolkit record names, added 2026-11-30)
 
