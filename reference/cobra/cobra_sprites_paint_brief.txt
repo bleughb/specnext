@@ -1,0 +1,7 @@
+Cobra sprite colour brief
+
+Paint each pose one material at a time. Trace the face, bare arms, shirt, trousers and shoes against the original pixel drawing. Start with one flat colour per shape. An arm keeps its skin colour from the shoulder around the elbow to the wrist, even when it passes the belt.
+
+Add a shadow only where you can name its cause, such as the chin casting onto the neck or a bent forearm turning away from the light. Place it as a small connected group of pixels inside that shape. Never assign a colour by screen row, divide the figure into head/torso/leg bands, or shade by distance from the silhouette. A straight colour break needs a visible reason such as a belt or cuff.
+
+Preserve the native dimensions, transparency mask, pose and identifying ink details. Keep the colours attached to the same features as they move through the cycle. Show the original and the repaint together at native size and at integer zoom, plus the animation over the actual level art. Check one representative pose before applying its treatment to the cast.
