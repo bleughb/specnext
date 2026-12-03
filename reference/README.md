@@ -304,6 +304,11 @@ Images an agent made for review (they show game graphics) go in docs/review/<gam
 | match_day_PREVIEW_solid.png | - | same, players solid: enclosed gaps in the pitch green (Dean 2026-10-20) |
 | (enNextZX.rom: now in _common/); match_day_v2.nex, match_day_v2_sprites.nex; match_day_v2_JNEXT_trophy.png | 8c34d957; 02fd1835, ec0706e9 | Jon Attree's opt-in rework (games/match_day.md "Rework (opt-in)": whole alt ROM image + start-up tail 0xBE00; `auto --altrom-fill whole`): NextZXOS's ROM for its verifier, the builds, and the JNext capture of the trophy screen (Dean's plain / sprites corrupted, the rework's clean) |
 | match_day_PREVIEW_dive.png | - | keeper dive at frames 3746-3790: top original (torn), bottom planned (halves locked) |
+| match_day_PAINTING_SPRITES_layout.json | b980c2698a44e2b1bee16ab8b654fd30 | the painting sheet's layout unpacked (same bytes as the .json.gz): record input, rework v23 (2.3) reads it with the painted sheet |
+| match_day_PAINTING_SPRITES_painted.png | 2fd1f9d1eaac94f6aeb6868c95acfeec | the owner's painted players: record input, rework v23 (2.3 "Enhanced colours") |
+| match_day_PITCH_painted.png | 03d6a0c0d31a87a3bf7c3dd971da8cd3 | the owner's painted pitch: record input, rework v23 (2.3 "Painted scenery") |
+| match_day_CROWD_TILES_painted.png | 07cd14f54da069b33b4ba804ac55f139 | the owner's painted crowd tiles: record input, rework v23 (2.3 "Painted scenery") |
+| match_day_loading.scr | b8a76141de4d8bebc46f1ec173de6b0f | the loading picture of 2.3's loading builds: record input, rework v23 |
 
 ## Cyclone - `cyclone/` (games/cyclone.md; sprite build verified in software; hardware: 25c1b1e0 loads, runs and plays for a few minutes, user 2026-10-21)
 
@@ -1755,6 +1760,8 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | p_s8.rzx | 11089d51c6573016b1778817cda3e049 | record input (pyjamarama) |
 | p_s9.rzx | 4094988c248bc6364692721111ecf05f | record input (pyjamarama) |
 | pyjamarama.z80 | 1ff279754d0730e503816199ac6976f3 | record input (pyjamarama) |
+| p_vg_won.rzx | 71d6cc4e47140bc02d3f5de95941906b | record input (pyjamarama), added 2026-12-03 for 1.3 (jattree/nxc#37): machine-played in the video games room behind room 21's door with Immunity and Infinite energy, all seven waves, out to room 21 (31,489 frames) |
+| p_vg_lost.rzx | 9554db663fa28c13a9c696d3e8ce3574 | record input (pyjamarama), added 2026-12-03 for 1.3: the same room with no cheat, every life lost, game over, the paces screen and the title (3,232 frames) |
 
 ## rainbow, rainbow_z80n - `rainbow_islands/` (files the toolkit records name, added 2026-11-30)
 
@@ -2392,3 +2399,16 @@ in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM
 | elite_std_jcv.tap | 7357800e60f9e230a9a700985a015725 | record input (elite_std): the Joystick Club Version tape, the owner's file |
 | elite_std_e128.tap | 213ca5957154bf1d3aa5b72448628ef2 | record input (elite_std): the original Firebird tape (Tape 1 of 2, Side B), the owner's file |
 | elite_std.z80 | 8d08854de249de00f32819cf7afd07c4 | start state of elite_std_a.tap (`python -m nexclash.elite_std start elite_std_a.tap OUT.z80`; reproduced byte for byte) |
+
+## dan_dare - `dan_dare/` (files the toolkit record names, added 2026-12-03; games/dan_dare.md; Dan Dare 1.0 is published on jattree/nxc)
+
+| File | MD5 | What |
+|---|---|---|
+| dan_dare.z80 | f531730a5fe9f6584dc395daa092b9f3 | record input: the TOSEC .z80 below with PC at the game's entry 39000 and interrupts off (the BASIC loader's two key waits skipped; memory unchanged, so the .nxc's TOSEC .z80 and .tzx targets rebuild it) |
+| dandare.rzx | d10d3bc1003d759fb10c005cb8064cfd | record input: intake recording from the title after the game's own start-up, 70,873 frames, sectors 1, 2, 4 and 5, the getaway and the high-score entry |
+| dandare_mekon.rzx | 64b70bf4ac37eb329a1f74b3ecca9e9a | record input: machine-played in OverSpec from dandare.rzx's state at frame 50,800 (room 62, sector 5): room 63, the Mekon's hologram, the Treens' capture, a fade, sector 4 (1,010 frames) |
+| dan_dare.pok | fba818fc27792464ae701ad03243a306 | record input, not a recording: the four cheats in the .nxc, original bytes as guards, each tested in replay |
+| Dan Dare - Pilot of the Future (1986)(Virgin Games).z80 | b9326752759da57c7336b7ef0e218612 | the TOSEC snapshot (a target of the published .nxc) |
+| Dan Dare - Pilot of the Future (1986)(Virgin Games).tzx | 28e10ee813efcede5c3694cce483482d | the TOSEC tape (a target of the published .nxc) |
+| Dan Dare - Pilot of the Future (1986)(Virgin Games).tap | 9a7caf190348d2a4e8ce45e3efb45fa5 | the tape as a .tap |
+| Dan Dare - Pilot of the Future (1986)(Virgin Games).pok | 73bb6ac48bb71677a6f0a309c704eb13 | the archive's cheat file |
