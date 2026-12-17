@@ -1542,6 +1542,23 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | New Zealand Story, The (1989)(Ocean)(48K-128K).tap | d5f47d90cbfbed45a4da7bf86637dfd3 | record input (new_zealand_story) |
 | New Zealand Story, The (1989)(Ocean)(48K-128K).tzx | b0711e0daa7e1906e641ecfe513a0c7e | record input (new_zealand_story) |
 | new_zealand_story.z80 | 737d576c8cd067fbeded45de1dbc208f | record input (new_zealand_story) |
+| nzs_boss_lv11.sna | 048051f561f7997b4ca07cc3bc91be50 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, the boss level 11 |
+| nzs_boss_lv15.sna | 3a88f62367044ed767fdb92da70d8dca | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, the boss level 15 |
+| nzs_boss_lv16.sna | 96d6a6cc2fca74ed0c11f4073caf2ed5 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, the boss level 16 |
+| nzs_boss_lv20.sna | 96137abaa382d24cd4db124b41eb491c | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, the boss level 20 |
+| nzs_boss_lv3.sna | 6827dd057cb46f05a712be7468e4e3fe | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, the boss level 3 |
+| nzs_boss_lv7.sna | b49ca8247e2ccb2680915c5cbef4fe80 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, the boss level 7 |
+| nzs_n1_s03000.sna | 0cb314fa6bc57f77f6ae33d13d73a879 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 1 in play |
+| nzs_n1_s04200.sna | 739c0390272c2834066c29bb50d20515 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 1 in play |
+| nzs_n1_s06000.sna | 6356b34c39dcb75445b451b1fe9cb17e | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 1 in play |
+| nzs_n2_s02700.sna | 1cce0827b3ab519e9935154bb8ba32e7 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 2 in play |
+| nzs_n2_s05400.sna | d0516a17b734a3c1309932d22b1107d4 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 2 in play |
+| nzs_n3_s03300.sna | 6d514402fcd62125b805c261e532b162 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 3 in play |
+| nzs_n3_s06300.sna | df75e01f0adabdb1e4e6485d34b992a2 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 3 in play |
+| nzs_n4_s02700.sna | 46e13cdf8db64fd97c8bd287be2aad5a | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 4 in play |
+| nzs_n4_s06000.sna | 4e066eee49372f7fd4d76c5125f1b11a | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 4 in play |
+| nzs_n5_s02700.sna | 6f8fcf0318d82e75bd898a328f643fdc | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 5 in play |
+| nzs_n5_s06000.sna | 6c22648b992bc2139dce57cfc61ee613 | verify input (new_zealand_story), added 2026-12-16 for 1.7: a start state of the replay proof, world 5 in play |
 
 ## nightshade - `nightshade/` (files the toolkit record names, added 2026-11-30)
 
