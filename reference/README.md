@@ -2459,3 +2459,139 @@ in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM
 | navy_seals.z80 | e2dc6d0ab472ea80442991a6d7165db4 | record input: 128K loader snapshot with the game resident (7FFD 0x10) |
 
 The record's recording (navy_seals.rzx, 90c16d54475b8bd4054c092545907c1e) is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## Record inputs filled in 2026-12-19
+
+Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
+byte-identical (MD5) to the record. Recordings the records cite are not added: they stay private.
+
+| Folder | File | MD5 | Record(s) |
+|---|---|---|---|
+| alien_8 | Alien 8 (1985)(Ultimate Play The Game)[a2].z80 | 2aae69e0ba3666c94431bb82324be190 | alien_8_ed2aae69 |
+| alien_8 | Alien 8 (1985)(Ultimate Play The Game)[a3].z80 | ec9e7517a4ad7c34183a51cf7881f49a | alien_8_edec9e75 |
+| alien_8 | Alien 8 (1985)(Ultimate Play The Game)[a4].z80 | 73048ab155c23713d2f8b806ea17e3e6 | alien_8_ed73048a |
+| alien_8 | Alien 8 (1985)(Ultimate Play The Game)[a5].z80 | 1668bd331c78713ba1808ac1e3742e01 | alien_8_ed1668bd |
+| alien_8 | Alien 8 (1985)(Ultimate Play The Game)[a].z80 | 4c9ce48773feff7c26ed5ae00a2285cb | alien_8_ed4c9ce4 |
+| alien_8 | Alien 8 (1985)(Ultimate Play The Game)[t +2][b].z80 | 105c167f95c7e0cc2d66c86092844814 | alien_8_ed105c16 |
+| antiquity_jones | antiquity_jones.z80 | 1876f55c485e38990c6091d3c1a4a347 | antiquity_jones |
+| arkanoid | Arkanoid (1987)(Imagine)[a3].z80 | c47b79a715596ea65047811938c55fff | arkanoid_edc47b79 |
+| arkanoid | Arkanoid (1987)(Imagine)[a4].z80 | 86f0e32d616efdff5bcac3901e99afac | arkanoid_ed86f0e3 |
+| arkanoid | Arkanoid (1987)(Imagine)[h].z80 | 093fe824549635ef5326860fb6240d08 | arkanoid_ed093fe8 |
+| army_moves | Army Moves (1987)(Imagine)(128K)[a][re-release].z80 | cf15487ab78f6a54006a4b45d2cfc872 | army_moves_edcf1548 |
+| auf_wiedersehen_monty | Auf Wiedersehen Monty (1987)(Gremlin Graphics)(128K).z80 | fe2564a9bf18456d0857806c6219125f | auf_wiedersehen_monty_edfe2564 |
+| automania | automania.z80 | c35d3720f4cfde2d02ece37d6a0f539b | automania |
+| barbarian_the_ultimate_warrior | barbarian_the_ultimate_warrior.z80 | 7958abbaea66f9e9622803929099d7f6 | barbarian_the_ultimate_warrior |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[a2].z80 | 85c3f2c0f77cbf52054cb15c5ef51c0c | bomb_jack_ed85c3f2 |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[a4].z80 | aefb79ba2049584a92e18fad64e07501 | bomb_jack_edaefb79 |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[a5].z80 | 2f4b3573a7a99817af7340aaaaa6e16b | bomb_jack_ed2f4b35 |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[a6].z80 | 237abca783178f3a3d20439bc2ff934c | bomb_jack_ed237abc |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[a7].z80 | a6520882fa5326759adb45decc82ca4f | bomb_jack_eda65208 |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[a8].z80 | 16f1f5ed7545623131cb8ac9a6a83872 | bomb_jack_ed16f1f5 |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[a].z80 | f694995c16cde9991e87d1c460f556f1 | bomb_jack_edf69499 |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[t +2].z80 | 02f8a6ccfb87ce4f604027062311d0c6 | bomb_jack_ed02f8a6 |
+| bomb_jack | Bomb Jack (1986)(Elite Systems)[t].z80 | dfeabe1b0b2d2ac98089e8e03c745b8c | bomb_jack_eddfeabe |
+| booty | Booty (1984)(Firebird)[a2].z80 | 5f2b225440160da5bfb9878d901a8406 | booty_ed5f2b22 |
+| booty | Booty (1984)(Firebird)[a3].z80 | 89b5a7ff9477f9a90ab712414b0827e5 | booty_ed89b5a7 |
+| booty | Booty (1984)(Firebird)[a4].z80 | 7d3eba51dd6ea0dbd7266fca58fa3f55 | booty_ed7d3eba |
+| booty | Booty (1984)(Firebird)[a].z80 | 15bcfe4381c986e8be36c0bc232bc810 | booty_ed15bcfe |
+| booty | Booty - Hidden Game (1984)(Firebird).z80 | 4843c17cf5d551238c6a80942897cae5 | booty_ed4843c1 |
+| bubble_bobble | Bubble Bobble (1987)(Firebird)(128K).z80 | 44c393d6bdc2be3e5769de10bf43308f | bubble_bobble_ed44c393 |
+| bubble_bobble | Bubble Bobble (1987)(Firebird)(128K)[a2].z80 | f7fe679f36ad78e871a10d5e142100ac | bubble_bobble_edf7fe67 |
+| bubble_bobble | Bubble Bobble (1987)(Firebird)(128K)[a].z80 | a5b862f47634b577c7d1973cc6fefbc2 | bubble_bobble_eda5b862 |
+| chase_hq | Chase H.Q. (1989)(Ocean)(128K)[a2].z80 | 37e44358efe627bebb65b42595b930a0 | chase_hq_ed37e443 |
+| chase_hq | chasehqnew.z80 | f5e98b09d700b2b438bb318df4d5e6e6 | chase_hq_edf5e98b |
+| cobra | Cobra (1986)(Ocean)[a2].z80 | 800e5a617931016803ef1b512dd20d24 | cobra_ed800e5a |
+| cobra | Cobra (1986)(Ocean)[a3].z80 | 35b0a0208220702cad998c4d0e45ba16 | cobra_ed35b0a0 |
+| cobra | Cobra (1986)(Ocean)[a].z80 | b02fd23b79b61116b975452e09563230 | cobra_edb02fd2 |
+| comando_quatro | Comando Quatro (1989)(Zigurat)(ES)[a2].z80 | 92a8f725b5c7e595340c572b3cd0c578 | comando_quatro_ed92a8f7 |
+| comando_quatro | Comando Quatro (1989)(Zigurat)(ES)[a].z80 | 5708b46344cded5ec5d41a04a2a722e1 | comando_quatro_ed5708b4 |
+| cookie | Chef, Lo (1985)(Xor Soft)(16K)(HR)(it)[aka Cookie].z80 | 427bc019f998899b3e0be89094b2faf6 | cookie_ed427bc0 |
+| cookie | Cookie (1983)(Ultimate Play The Game)(16K).z80 | aacb4de0c1345fffa573868d82b80262 | cookie_edaacb4d |
+| cookie | Cookie (1983)(Ultimate Play The Game)(16K)[a3].z80 | e08b3dbc49d17d44492ae877c72adda8 | cookie_ede08b3d |
+| cookie | Cookie (1983)(Ultimate Play The Game)(16K)[a4].z80 | 5cb948a734a1740b726fa54f03730f12 | cookie_ed5cb948 |
+| cybernoid | Cybernoid - The Fighting Machine (1988)(Hewson Consultants)(128K)[a2].z80 | 816369c2a167ea77575f8af0617423fa | cybernoid_ed816369 |
+| cybernoid | Cybernoid - The Fighting Machine (1988)(Hewson Consultants)(128K)[a3].z80 | b19e9f13adee1cd3eb6cdc76239bea51 | cybernoid_edb19e9f |
+| cybernoid | Cybernoid - The Fighting Machine (1988)(Hewson Consultants)(128K)[a].z80 | 3381e00ad08dbb3f1227b88044f0bd9e | cybernoid_ed3381e0 |
+| cybernoid_ii_the_revenge | cybernoid_ii_the_revenge.z80 | 19fc9e4d3f2282677047a61024447e1b | cybernoid_ii_the_revenge |
+| dingo | dingo.z80 | daea2cb7fbb43a54f4f495628023e04d | dingo |
+| dizzy_ultimate_cartoon_adventure | Dizzy - The Ultimate Cartoon Adventure (1987)(Code Masters).tzx | 8e405b0255997bcc3714cb26e7359160 | dizzy1 |
+| dragontorc | dragontorc.z80 | f0f66518b12716265212f51a899ff8ba | dragontorc |
+| druid | druid.z80 | 9670a5a8420b6df7aa660207b1167afd | druid |
+| dynamite_dan_2 | Dynamite Dan II - Dr Blitzen and the Islands of Arcanum (1986)(Mirrorsoft).z80 | ecfbbe342bb79abefbdeb0e2c3ddfdbc | dynamite_dan_2_edecfbbe |
+| dynamite_dan_2 | Dynamite Dan II - Dr Blitzen and the Islands of Arcanum (1986)(Mirrorsoft)[a2].z80 | d61800ff11e28bb1298ee0370f0846c1 | dynamite_dan_2_edd61800 |
+| dynamite_dan_2 | Dynamite Dan II - Dr Blitzen and the Islands of Arcanum (1986)(Mirrorsoft)[a].z80 | 01519723cdc8e71c0dbae5dbecc0bc04 | dynamite_dan_2_ed015197 |
+| el_misterio_del_nilo | el_misterio_del_nilo.z80 | bcb84cd5e5dccd65f394ae41c62d904e | el_misterio_del_nilo |
+| elite_std | elite_std_e128.z80 | 250b06c542aad15403ac98e83b2ba45f | elite_std |
+| elite_std | elite_std_jcv.z80 | 6234b05d08dac50fccf60c9e6b668c4e | elite_std |
+| eugene_lord_of_the_bathroom | eugene_lord_of_the_bathroom.z80 | be8f38faaafcb0717d7ea21fe5b43ccc | eugene_lord_of_the_bathroom |
+| finders_keepers | Finders Keepers (1985)(Mastertronic)[a2][Magic Knight 1].z80 | 312117792bb0b7e7e279af4a00df7bd2 | finders_keepers_ed312117 |
+| finders_keepers | Finders Keepers (1985)(Mastertronic)[a][Magic Knight 1].z80 | 461b09410c4830be9ab8cee4c7a3e560 | finders_keepers_ed461b09 |
+| fred | Fred (1983)(Indescomp)(es).tap | c5da29e9c6c77eacaeb2a691e54c6ea5 | fred |
+| fred | fred.z80 | 19d41a3b558a17891b8dc62ecc6df973 | fred |
+| freddy_hardest | freddy_hardest.z80 | 865bbea7dd54c334f5ae41c24a0f2096 | freddy_hardest |
+| galaxians | galaxians.z80 | e52f2171c0559eb1afc4dc71250a9003 | galaxians |
+| game_over | Game Over (1987)(Imagine)(128K)[a][re-release].z80 | 0b9f530ce1b60de78c712d6e05182138 | game_over_ed0b9f53 |
+| green_beret | Green Beret (1986)(Imagine)[a2].z80 | 131169d79a26dcd1163ca1421b2df398 | green_beret_ed131169 |
+| gunrunner | Gunrunner (1987)(Hewson Consultants)[a2].z80 | d47a6ad977bde5729ab7f38d2e4844df | gunrunner_edd47a6a |
+| gunrunner | Gunrunner (1987)(Hewson Consultants)[a].z80 | fce9a80a6820abf1b974e3513d0c25ba | gunrunner_edfce9a8 |
+| h_e_r_o | h_e_r_o.z80 | 2a562432b458a7fd413a1341c2d4f5ef | h_e_r_o |
+| hard_drivin | Hard Drivin' (1989)(Domark)(128K)[a2].z80 | b67660575665b3924dc390939e9f2e6e | hard_drivin_edb67660 |
+| hard_drivin | Hard Drivin' (1989)(Domark)(128K)[a].z80 | 7e98f70e4913980007a2556ff66f3d8f | hard_drivin_ed7e98f7 |
+| heartbroken | Heartbroken (1989)(Atlantis).z80 | 4e9c61f02248b3abe77c96c44991022a | heartbroken_ed4e9c61 |
+| heartbroken | Heartbroken (1989)(Atlantis)[a2].z80 | f40c537329169fb9f01bc32087580e2a | heartbroken_edf40c53 |
+| heartbroken | Heartbroken (1989)(Atlantis)[a].z80 | f343f7a018610894bc51ade467631c36 | heartbroken_edf343f7 |
+| heartbroken | Heartbroken - Adventure 3 (1989)(Atlantis).z80 | dffdc966d377332fa98e79156da9443a | heartbroken_eddffdc9 |
+| heartland | Heartland (1986)(Odin Computer Graphics)[a][aka Kimera].z80 | 7758a2921419fc893184ae47ed6d5d8c | heartland_ed7758a2 |
+| international_karate | international_karate.z80 | 0cb0df334d620ece5a5315a26cf75d77 | international_karate |
+| into_the_eagles_nest | Into the Eagle's Nest (1987)(Pandora)(128K).z80 | 4e98fbc006edd2f1f867fcb18dbb2e7b | into_the_eagles_nest_ed4e98fb |
+| jack_the_nipper_2 | Jack the Nipper II - In Coconut Capers (1987)(Gremlin Graphics)[a].z80 | 812f365c792c8af30edafcf227843a96 | jack_the_nipper_2_ed812f36 |
+| jet_set_willy_2 | jet_set_willy_2.z80 | f7acb5c357c1d1dbb0be3a241c3571f5 | jet_set_willy_2 |
+| karnov | karnov.z80 | 4417d345e7135a0ec71abebb3d7f6f11 | karnov |
+| kinetik | kinetik.z80 | 2d4973a614506a1770a4f54f561d75a2 | kinetik |
+| krakout | krakout.z80 | 34bbbf0df47b6d92aba68443bfaeab4b | krakout |
+| la_espada_sagrada | game.z80 | 58d729d27af5f8600bec88525e901930 | la_espada_sagrada |
+| lightforce | lightforce.z80 | 9319573580e2aa892ac17e9878ecc63d | lightforce |
+| majikazo | majikazo.z80 | 9352359fc4bdc49cc4cb4bd582627cba | majikazo |
+| martianoids | Martianoids (1987)(Ultimate Play The Game)[a2].z80 | 77c81639384039e8a3b3703abab60400 | martianoids_ed77c816 |
+| martianoids | Martianoids (1987)(Ultimate Play The Game)[a].z80 | 670bd0705338ccc122498495a2b56ece | martianoids_ed670bd0 |
+| match_day_2 | Match Day II (1987)(Ocean).z80 | 5d92f9a6e16d5eba3aebd1422e80f234 | match_day_2_ed5d92f9 |
+| match_point | match_point.z80 | fb1384ea5153e2f521197e8df1589915 | match_point |
+| monty_is_innocent | Monty is Innocent (1985)(Gremlin Graphics)[a2].z80 | adfc6ead27ffcc0128c055359e0171e1 | monty_is_innocent_edadfc6e |
+| monty_on_the_run | Monty on the Run (1985)(Gremlin Graphics)[a2].z80 | 4261a8868b349e374bcf0a8e3c5250e9 | monty_on_the_run_ed4261a8 |
+| monty_on_the_run | Monty on the Run (1985)(Gremlin Graphics)[a3].z80 | dd8b019ed6bcee0067ac3c853a165bf7 | monty_on_the_run_eddd8b01 |
+| nightshade | Nightshade (1985)(Ultimate Play The Game)[a].z80 | b5a94b59f4739112c4a33095ff53d436 | nightshade_edb5a94b |
+| north_star | North Star (1988)(Gremlin Graphics)[a].z80 | 1f8f8920e9d67e2d42d35f32fd0780ba | north_star_ed1f8f89 |
+| olli_and_lissa_2 | Olli & Lissa II - Halloween (1990)(Silverbird).z80 | eee72f5edf87023463f681fa5f27fadd | olli_and_lissa_2_edeee72f |
+| olli_and_lissa_3 | Olli & Lissa 3 (1989)(Cartoon Time)(48K-128K)[a].z80 | ae51d9b474bb9360273a43d2c4e31166 | olli_and_lissa_3_edae51d9 |
+| pentagram | Pentagram (1986)(Ultimate Play The Game)[a2].z80 | 0d15604f65e8e767b8e82a69d2b6f75c | pentagram_ed0d1560 |
+| pentagram | Pentagram (1986)(Ultimate Play The Game)[a].z80 | 3932d537273f3e69affd0a244f7fbfd1 | pentagram_ed3932d5 |
+| phantis | Game Over 2 (1988)(Dinamic)(ES)(en)(Part 1 of 2)[a][aka Phantis][re-release].z80 | 159e88dde74bee48f761b48e96882e27 | phantis_ed159e88 |
+| platoon | Platoon (1988)(Ocean)(128K)[a2].z80 | 12b2b90720c396c1aa5dbe768a880ed5 | platoon_ed12b2b9 |
+| platoon | Platoon (1988)(Ocean)(128K)[a].z80 | 16b769560640277c75cd1111aa4720cc | platoon_ed16b769 |
+| pssst | Pssst (1983)(Ultimate Play The Game)(16K)[a2].z80 | 9fe5c9d81e6a35a0e4149965be1a6d03 | pssst_ed9fe5c9 |
+| quazatron | Quazatron (1986)(Hewson Consultants)[a][aka Ziggurat].z80 | 268b4702aa2254d61e8af027c66a3ed2 | quazatron_ed268b47 |
+| robocop | RoboCop (1988)(Ocean)(128K)[a].z80 | ca7328a9629792941b496d38d246209c | robocop_edca7328 |
+| sabre_wulf | Sabre Wulf (1984)(Ultimate Play The Game)[a].z80 | fcacee5adc4ead0cdb3d6beb0a7ea295 | sabre_wulf_edfcacee |
+| sir_lancelot | sir_lancelot.z80 | 1432a6fb752b43ef1f22df8c3d0f17c3 | sir_lancelot |
+| snare | snare.z80 | 96320f0872f7e700adb5b2a8f7311ac6 | snare |
+| solomons_key | Solomon's Key (1987)(U.S. Gold)[a2].z80 | 30c09e174a89ab98e46ca7ba4d3f576c | solomons_key_ed30c09e |
+| solomons_key | Solomon's Key (1987)(U.S. Gold)[a3].z80 | e0faa3bc422e37ed5e2f6b877bb40ef1 | solomons_key_ede0faa3 |
+| solomons_key | Solomon's Key (1987)(U.S. Gold)[a].z80 | e48110aba3375918dd2f04be867e4573 | solomons_key_ede48110 |
+| stormbringer | Stormbringer (1987)(Mastertronic Added Dimension)(128K)[a][Magic Knight 4].z80 | 8b8b533bb9dce4597c8a9932487e19f5 | stormbringer_ed8b8b53 |
+| switchblade | switchblade.z80 | 5d4d9ae7e5d6e3dde81c01ff84dcf02d | switchblade |
+| the_sacred_armour_of_antiriad | the_sacred_armour_of_antiriad.z80 | d56dd787554fb27e4dc8d20bd8cced91 | the_sacred_armour_of_antiriad |
+| three_weeks_in_paradise | three_weeks_in_paradise.z80 | de1c4f383ec6a0b50dc2ffbda12eea66 | three_weeks_in_paradise |
+| thunderbirds | thunderbirds.z80 | 0252b9ae70c3612075065c446722fcc5 | thunderbirds |
+| tranz_am | Tranz Am (1983)(Ultimate Play The Game)(16K)[a].z80 | 762ef97612a1eb4b774dceee86810270 | tranz_am_ed762ef9 |
+| treasure_island_dizzy | Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(128K)[a2].z80 | be18ee7415e74507bd635fd3884f2fda | treasure_island_title_edbe18ee |
+| treasure_island_dizzy | Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(128K)[a].z80 | 54ded478832d8aa21f967481180835ce | treasure_island_title_ed54ded4 |
+| treasure_island_dizzy | Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(128K)[tr ru].z80 | 270e7fa251666b7ca33bf1697a5bf4d0 | treasure_island_title_ed270e7f |
+| treasure_island_dizzy | Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(48K-128K)[a2].z80 | 217c3a498a67818cd1fa05d3ada18ba8 | treasure_island_title_ed217c3a |
+| treasure_island_dizzy | Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(48K-128K)[a3].z80 | 8a6944812194ccb62a4d39238ce87140 | treasure_island_title_ed8a6944 |
+| treasure_island_dizzy | Dizzy 2 - Treasure Island Dizzy (1989)(Code Masters)(48K-128K)[a].z80 | 314d0e905cdb3579530786cd26071805 | treasure_island_title_ed314d0e |
+| uridium_plus | uridium_plus.z80 | c170ba9008d1e64d5d267201c199f787 | uridium_plus |
+| wanted_monty_mole | Wanted - Monty Mole (1984)(Gremlin Graphics)[a2].z80 | 6ab6aa248f87daf168e91afcfc00bade | wanted_monty_mole_ed6ab6aa |
+| wanted_monty_mole | Wanted - Monty Mole (1984)(Gremlin Graphics)[a].z80 | c5a70bab3456054e82c8482767829ae6 | wanted_monty_mole_edc5a70b |
+| where_time_stood_still | where_time_stood_still.z80 | 4afb5d737841e1f9c3eaf396b6af8c87 | where_time_stood_still |
+| who_dares_wins_ii | who_dares_wins_ii.z80 | 267d194b9d36f01b1e19ce05da21e4fe | who_dares_wins_ii |
+| yie_ar_kung_fu | Yie Ar Kung-Fu (1985)(Imagine)(128K)[a].z80 | 241926b4526de5b6bfdab747a001b71e | yie_ar_kung_fu_ed241926 |
