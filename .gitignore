@@ -1,0 +1,3 @@
+# Recordings stay local (NEXCLASH_RECORDINGS), never pushed (owner 2026-12-19); tracked ones are unaffected.
+*.rzx
+*.RZX

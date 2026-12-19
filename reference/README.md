@@ -1,13 +1,17 @@
 # Reference games
 
-One folder per game: the original snapshot and Dean's recordings (the references the toolkit is
-verified against), and the built games: `<game>.nex` (plain) and `<game>_sprites.nex` (the
+One folder per game: the original snapshot (the reference the toolkit is verified against) and the built games: `<game>.nex` (plain) and `<game>_sprites.nex` (the
 modified game), exactly as `python selftest.py` (in nexclash) rebuilds them. Game notes:
 nexclash/games/<folder name>.md (one per game, same name as the folder). Never copy game assets into nexclash or contribution archives.
 
 selftest.py copies each game's inputs from the `path` its record (nexclash docs/records/<game>.json)
 names under reference/ and checks their MD5s: keep file names and folders as listed here. It expects
 ../specnext next to the nexclash clone (or NEXCLASH_REFERENCE=path/to/reference).
+
+**Recordings (.rzx) are not added here any more** (owner, 2026-12-19: GitHub storage is limited). They stay on the
+owner's machine in a local recordings folder with the same `<folder>/<file>` layout, which selftest reads through
+`NEXCLASH_RECORDINGS`; nexclash's `tools/import_reference.py` puts them there. The recordings already tracked here
+stay as they are. `.gitignore` ignores new `*.rzx` files, so a `git add` skips them.
 
 ## Inferno - `inferno/` (games/inferno.md; stage-2 capture kernel, sprites absent, hardware untested)
 
