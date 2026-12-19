@@ -2460,6 +2460,14 @@ in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM
 
 The record's recording (navy_seals.rzx, 90c16d54475b8bd4054c092545907c1e) is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## kokotoni_wilf_1984_elite_systems - `kokotoni_wilf_1984_elite_systems/` (files the toolkit record names, added 2026-12-19; games/kokotoni_wilf_1984_elite_systems.md; bleughb/nexclash #633)
+
+| File | MD5 | What |
+|---|---|---|
+| kokotoni_wilf_1984_elite_systems.z80 | 87961dc4ef3ddad3df3851796ef34fa2 | record input: the game file (Kokotoni Wilf (1984)(Elite Systems).z80), used as the snapshot |
+
+The record's recording (kokotoni_wilf_1984_elite_systems.rzx, 0ca676d5a3dc55470055ede8fdbaa92e) is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
