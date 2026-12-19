@@ -2451,3 +2451,11 @@ in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM
 |---|---|---|
 | way_of_the_tiger_1986_kixx.z80 | a933d0af2c9fc8ff18bf087a4db9ad54 | record input: the 48K game (Kixx), the user's snapshot |
 | way_of_the_tiger_1986_kixx.rzx | 3241f3dbd7d5d307d6f2956c6cf3f16a | record input: machine-played recording, 6001 frames, a fight from about frame 253 (remove once the game is finished) |
+
+## navy_seals - `navy_seals/` (files the toolkit record names, added 2026-12-19; games/navy_seals.md; bleughb/nexclash #510, draft)
+
+| File | MD5 | What |
+|---|---|---|
+| navy_seals.z80 | e2dc6d0ab472ea80442991a6d7165db4 | record input: 128K loader snapshot with the game resident (7FFD 0x10) |
+
+The record's recording (navy_seals.rzx, 90c16d54475b8bd4054c092545907c1e) is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
