@@ -2444,3 +2444,10 @@ in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM
 | assets/music/ (6 files) | each in the record | record input: the music the patch adds (credits: games/abadia_del_crimen.md) |
 | assets/paint/ (301 files) | each in the record | record input: the painted figure fixes (credits: games/abadia_del_crimen.md) |
 | assets/rooms/ (92 files) | each in the record | record input: the painted rooms the .nxb carries (credits: games/abadia_del_crimen.md) |
+
+## way_of_the_tiger_1986_kixx - `way_of_the_tiger_1986_kixx/` (files the toolkit record names, added 2026-12-19; games/way_of_the_tiger_1986_kixx.md; first round, machine-played recording only)
+
+| File | MD5 | What |
+|---|---|---|
+| way_of_the_tiger_1986_kixx.z80 | a933d0af2c9fc8ff18bf087a4db9ad54 | record input: the 48K game (Kixx), the user's snapshot |
+| way_of_the_tiger_1986_kixx.rzx | 3241f3dbd7d5d307d6f2956c6cf3f16a | record input: machine-played recording, 6001 frames, a fight from about frame 253 (remove once the game is finished) |
