@@ -2412,3 +2412,18 @@ in CSpect (2026-11-30; CSpect needs 01 B7 poked at B600 in its memory, as its IM
 | Dan Dare - Pilot of the Future (1986)(Virgin Games).tzx | 28e10ee813efcede5c3694cce483482d | the TOSEC tape (a target of the published .nxc) |
 | Dan Dare - Pilot of the Future (1986)(Virgin Games).tap | 9a7caf190348d2a4e8ce45e3efb45fa5 | the tape as a .tap |
 | Dan Dare - Pilot of the Future (1986)(Virgin Games).pok | 73bb6ac48bb71677a6f0a309c704eb13 | the archive's cheat file |
+
+## abadia_del_crimen - `abadia_del_crimen/` (files the toolkit record names, added 2026-12-16; games/abadia_del_crimen.md; La Abadia del Crimen 1.1 with its painted rooms in a .nxb, bleughb/nexclash #610)
+
+| File | MD5 | What |
+|---|---|---|
+| Abadia del Crimen, La (1988)(Opera Soft)(128K)(ES)[a2].tzx | 0e97c3d574a4cecdeed09b895153df91 | record input: tape set 2, the [a2] release |
+| Abadia del Crimen, La (1988)(Opera Soft)(128K)(ES)[a].tzx | 4d69a9142e83880c594fef478ca7fc33 | record input: tape set 1, the [a] release |
+| abadia_del_crimen.pok | 058499ada719b3159bb429c34bd9f61d | record input: the cheats |
+| abadia_del_crimen.rzx | f0e234bf9eec1a76e1dcf525d933d78e | record input: the recording the verify replays (277,028 frames) |
+| abadia_del_crimen.z80 | c91bdbab66124f000879f1146f9c57ac | record input: the start snapshot |
+| assets/art/ (9 files) | each in the record | record input: the painted figures and fonts (credits: games/abadia_del_crimen.md) |
+| assets/hud/ (2 files) | each in the record | record input: the painted panel (credits: games/abadia_del_crimen.md) |
+| assets/music/ (6 files) | each in the record | record input: the music the patch adds (credits: games/abadia_del_crimen.md) |
+| assets/paint/ (301 files) | each in the record | record input: the painted figure fixes (credits: games/abadia_del_crimen.md) |
+| assets/rooms/ (92 files) | each in the record | record input: the painted rooms the .nxb carries (credits: games/abadia_del_crimen.md) |
