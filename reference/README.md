@@ -2497,6 +2497,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## ranarama - `ranarama/` (files the toolkit record names, added 2026-12-20; games/ranarama.md)
+
+| File | MD5 | What |
+|---|---|---|
+| ranarama.z80 | 45c83c357784e36c1ea8ced9b114364c | record input: the recording's own starting snapshot |
+| ranarama_finish_proof.tar.xz | f9dfd9f4deb6db008706ebd812b54191 | finish-proof state pack (five snapshots) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
