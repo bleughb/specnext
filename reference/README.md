@@ -2506,6 +2506,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## deathchase_1983_micromega_16k - `deathchase_1983_micromega_16k/` (files the toolkit record names, added 2026-12-20; games/deathchase_1983_micromega_16k.md; first round, machine-played recording only; bleughb/nexclash #657)
+
+| File | MD5 | What |
+|---|---|---|
+| deathchase_1983_micromega_16k.z80 | 6c9c1deb4c4d6bf80105c0cd905a1250 | record input: the user's snapshot, as given to the runner |
+| deathchase_1983_micromega_16k_finish_proof.tar.xz | 0f430dda4c3097358610da3a9b8bc420 | finish-proof state pack (four snapshots) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
