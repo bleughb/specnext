@@ -2515,6 +2515,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## soldier_of_fortune_1988_firebird - `soldier_of_fortune_1988_firebird/` (files the toolkit record names, added 2026-12-20; games/soldier_of_fortune_1988_firebird.md; first round, machine-played recording only; bleughb/nexclash #662)
+
+| File | MD5 | What |
+|---|---|---|
+| soldier_of_fortune_1988_firebird.z80 | f9290117141d491255eda522d313a6ef | record input: the user's snapshot, as given to the runner (a cracked copy, approved by the owner on 2026-12-20) |
+| soldier_of_fortune_1988_firebird_finish_proof.tar.xz | f54f785db94561bfbeab6502df884b21 | finish-proof state pack (one snapshot) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
