@@ -2479,6 +2479,14 @@ The record's recording (kokotoni_wilf_1984_elite_systems.rzx, 0ca676d5a3dc554700
 | spellbound_48k.z80 | fb01c612b5024474fc433c9f4c31652a | record input: the game file, used as the snapshot |
 
 The record's recording (spellbound_48k.rzx, 5710793ecd99cb6ddda9a7adf4e4bbed) is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+## rex - `rex/` (files the toolkit record names, added 2026-12-20; games/rex.md)
+
+| File | MD5 | What |
+|---|---|---|
+| rex.z80 | 5645f738cec607b34cecba2ae114e038 | record input: the recording's own starting snapshot |
+| rex_finish_proof.tar.xz | 4a6403d04c305ef1f54e54d53e593125 | finish-proof state pack (five snapshots) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
 ## Record inputs filled in 2026-12-19
 
