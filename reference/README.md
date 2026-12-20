@@ -2533,6 +2533,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## marsport - `marsport/` (files the toolkit record names, added 2026-12-21; games/marsport.md; a person's recording; bleughb/nexclash #678)
+
+| File | MD5 | What |
+|---|---|---|
+| marsport.z80 | deb0b6d9c8ef21965976821fbbdf2467 | record input: the user's snapshot, as given to the runner |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
