@@ -2488,6 +2488,15 @@ The record's recording (spellbound_48k.rzx, 5710793ecd99cb6ddda9a7adf4e4bbed) is
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## zynaps - `zynaps/` (files the toolkit record names, added 2026-12-20; games/zynaps.md)
+
+| File | MD5 | What |
+|---|---|---|
+| zynaps.z80 | de929eb17798c9bbcd5987e24b39dc3b | record input: the recording's own starting snapshot |
+| zynaps_finish_proof.tar.xz | 409485e27e21f093d372d655f45b19da | finish-proof state pack (five snapshots) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
