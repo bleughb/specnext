@@ -2549,6 +2549,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## dun_darach - `dun_darach/` (files the toolkit record names, added 2026-12-21; games/dun_darach.md; a person's recording; bleughb/nexclash #682)
+
+| File | MD5 | What |
+|---|---|---|
+| dun_darach.z80 | 970d6a545bc8acf1cb564b67fc6ae399 | record input: the user's snapshot, as given to the runner |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
