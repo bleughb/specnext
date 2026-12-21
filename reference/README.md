@@ -2554,6 +2554,7 @@ The record's recording is not added here: recordings stay out of this public rep
 | File | MD5 | What |
 |---|---|---|
 | nether_earth.z80 | c4856e4542e124db2b251e2ed7c35f1c | record input: the recording's own starting snapshot |
+| nether_earth_finish_proof.tar.xz | 8915e2809cb560bcf4ea35d283d45a2e | finish-proof state pack (five snapshots) |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
