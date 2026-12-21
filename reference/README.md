@@ -2565,6 +2565,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## mercenary - `mercenary/` (files the toolkit record names, added 2026-12-21; games/mercenary.md; a person's recording; bleughb/nexclash #707)
+
+| File | MD5 | What |
+|---|---|---|
+| mercenary.z80 | f9edeeac6bbe7f3f3120aafe1c4287ed | record input: the recording's own starting snapshot, as given to the runner |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
