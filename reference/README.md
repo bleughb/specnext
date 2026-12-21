@@ -2573,6 +2573,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## sir_fred - `sir_fred/` (files the toolkit record names, added 2026-12-21; games/sir_fred.md; a person's recording; bleughb/nexclash #716)
+
+| File | MD5 | What |
+|---|---|---|
+| sir_fred.z80 | 91ae51b66ca148a1312b72d75bbabdf0 | record input: the recording's own starting snapshot |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
