@@ -2565,6 +2565,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## mikie - `mikie/` (files the toolkit record names, added 2026-12-21; games/mikie.md; a person's recording; bleughb/nexclash #709)
+
+| File | MD5 | What |
+|---|---|---|
+| mikie.z80 | feeee76dc3e5570480942c86a36c7202 | record input: the user's snapshot, as given to the runner |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
