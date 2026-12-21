@@ -2541,6 +2541,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## nebulus - `nebulus/` (files the toolkit record names, added 2026-12-21; games/nebulus.md; a person's recording; bleughb/nexclash #681)
+
+| File | MD5 | What |
+|---|---|---|
+| nebulus.z80 | a9fdee5df2a9b6c334bcd71035e0216a | record input: the recording's own starting snapshot |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
