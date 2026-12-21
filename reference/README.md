@@ -2573,6 +2573,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## preliminary_monty - `preliminary_monty/` (files the toolkit record names, added 2026-12-22; games/preliminary_monty.md; a person's recording; bleughb/nexclash #733)
+
+| File | MD5 | What |
+|---|---|---|
+| preliminary_monty.z80 | ecf020548a34856a5a627885a73e8cbd | record input: the recording's own starting snapshot, as given to the runner |
+| preliminary_monty_top500.tap | 92814051271e5635acca284c5c814d4a | the file to process: the 128K tape listed for Preliminary Monty in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
