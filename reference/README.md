@@ -2573,6 +2573,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## the_sentinel - `the_sentinel/` (files the toolkit record names, added 2026-12-22; games/the_sentinel.md; a person's recording; bleughb/nexclash #738)
+
+| File | MD5 | What |
+|---|---|---|
+| the_sentinel.z80 | 8a87ff9640a4af9a666d53ab354f6747 | record input: the recording's own starting snapshot written as a .z80 (RAM and registers equal) |
+| the_sentinel_top500.z80 | 13decb4e0b7ad31651b5960b2b098ddf | the file to process: the 48K snapshot listed for The Sentinel in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
