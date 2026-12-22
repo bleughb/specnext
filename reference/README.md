@@ -2591,6 +2591,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## brian_bloodaxe - `brian_bloodaxe/` (files the toolkit record names, added 2026-12-23; games/brian_bloodaxe.md; a person's recording; bleughb/nexclash #793)
+
+| File | MD5 | What |
+|---|---|---|
+| brian_bloodaxe.z80 | eac8dcac7212fae0e453afd53c9579b6 | record input: the recording's own starting snapshot, as given to the runner |
+| brian_bloodaxe_top500.z80 | c222374bdbcba93c681f78acd49a63e5 | the file to process: the snapshot listed for Brian Bloodaxe in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## rebelstar - `rebelstar/` (files the toolkit record names, added 2026-12-22; games/rebelstar.md; a machine recording; bleughb/nexclash #723)
 
 | File | MD5 | What |
