@@ -2579,6 +2579,59 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | hudson_hawk.z80 | 89aa30f2824f9f5c54e75ac87c2d8d0d | record input: the recording's own starting snapshot, as given to the runner |
 | hudson_hawk_top500.z80 | 9e8cfbae767c30164536a4bb82548ab1 | the file to process: the 128K snapshot listed for Hudson Hawk in docs/TOP500.md |
+## preliminary_monty - `preliminary_monty/` (files the toolkit record names, added 2026-12-22; games/preliminary_monty.md; a person's recording; bleughb/nexclash #733)
+
+| File | MD5 | What |
+|---|---|---|
+| preliminary_monty.z80 | ecf020548a34856a5a627885a73e8cbd | record input: the recording's own starting snapshot, as given to the runner |
+| preliminary_monty_top500.tap | 92814051271e5635acca284c5c814d4a | the file to process: the 128K tape listed for Preliminary Monty in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## ms_pac_man - `ms_pac_man/` (files the toolkit record names, added 2026-12-22; games/ms_pac_man.md; a person's recording; bleughb/nexclash #736)
+
+| File | MD5 | What |
+|---|---|---|
+| ms_pac_man.z80 | cd7f7badb838c259162f2fed21b91208 | record input: the recording's own starting snapshot, as given to the runner |
+| ms_pac_man_top500.z80 | 2b35f942df31fa1c79f171041254b3ad | the file to process: the snapshot listed for Ms. Pac-Man in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## brian_bloodaxe - `brian_bloodaxe/` (files the toolkit record names, added 2026-12-23; games/brian_bloodaxe.md; a person's recording; bleughb/nexclash #793)
+
+| File | MD5 | What |
+|---|---|---|
+| brian_bloodaxe.z80 | eac8dcac7212fae0e453afd53c9579b6 | record input: the recording's own starting snapshot, as given to the runner |
+| brian_bloodaxe_top500.z80 | c222374bdbcba93c681f78acd49a63e5 | the file to process: the snapshot listed for Brian Bloodaxe in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## rebelstar - `rebelstar/` (files the toolkit record names, added 2026-12-22; games/rebelstar.md; a machine recording; bleughb/nexclash #723)
+
+| File | MD5 | What |
+|---|---|---|
+| rebelstar.z80 | e50757c74ed3ee5d2aa5e10c28d0822b | record input: Rebelstar, 1 player, the file to process |
+
+The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
+
+## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
+
+| File | MD5 | What |
+|---|---|---|
+| turmoil.z80 | fbe33905aaea8b836f463dd456dac8dd | record input: the recording's own start snapshot, at the title |
+| turmoil_top500.z80 | 923e09bd085183f04e88bc3f288d902b | the file to process: the snapshot listed for Turmoil in docs/TOP500.md |
+## alter_ego - `alter_ego/` (files the toolkit record names, added 2026-12-23; games/alter_ego.md; a person's recording; bleughb/nexclash #789)
+
+| File | MD5 | What |
+|---|---|---|
+| alter_ego.z80 | 5de3d4570e80a2b9c551cddae93d84fa | record input: the recording's own starting snapshot, as given to the runner |
+| alter_ego_top500.tzx | 7e2986acd5d0c31879e69b25e0d9c62b | the file to process: the tape listed for Alter Ego in docs/TOP500.md |
+## nether_earth - `nether_earth/` (files the toolkit record names, added 2026-12-21; games/nether_earth.md; a person's recording; bleughb/nexclash #687)
+
+| File | MD5 | What |
+|---|---|---|
+| nether_earth.z80 | c4856e4542e124db2b251e2ed7c35f1c | record input: the recording's own starting snapshot |
+| nether_earth_finish_proof.tar.xz | 8915e2809cb560bcf4ea35d283d45a2e | finish-proof state pack (five snapshots) |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
@@ -2717,3 +2770,11 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | where_time_stood_still | where_time_stood_still.z80 | 4afb5d737841e1f9c3eaf396b6af8c87 | where_time_stood_still |
 | who_dares_wins_ii | who_dares_wins_ii.z80 | 267d194b9d36f01b1e19ce05da21e4fe | who_dares_wins_ii |
 | yie_ar_kung_fu | Yie Ar Kung-Fu (1985)(Imagine)(128K)[a].z80 | 241926b4526de5b6bfdab747a001b71e | yie_ar_kung_fu_ed241926 |
+
+## quadrax - `quadrax/` (files the toolkit record names, added 2026-12-23; games/quadrax.md; a person's recording; bleughb/nexclash #795)
+
+| File | MD5 | What |
+|---|---|---|
+| quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
