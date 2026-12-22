@@ -2599,6 +2599,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
+
+| File | MD5 | What |
+|---|---|---|
+| turmoil.z80 | fbe33905aaea8b836f463dd456dac8dd | record input: the recording's own start snapshot, at the title |
+| turmoil_top500.z80 | 923e09bd085183f04e88bc3f288d902b | the file to process: the snapshot listed for Turmoil in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
