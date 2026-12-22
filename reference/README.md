@@ -2582,6 +2582,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## marauder - `marauder/` (files the toolkit record names, added 2026-12-23; games/marauder.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| marauder.z80 | 758b6aee4ac65d214fa44939c506e8b1 | record input and the file to process: Battlecar Marauder (1988)(Hewson Consultants)(128K), the loader at its PAUSE |
+| marauder_start.z80 | 3fd984a29028960547df250a8f32bd0d | the start snapshot the build is made from: the file above run on to 0xFC0F by the engine's start_state() |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## ms_pac_man - `ms_pac_man/` (files the toolkit record names, added 2026-12-22; games/ms_pac_man.md; a person's recording; bleughb/nexclash #736)
 
 | File | MD5 | What |
