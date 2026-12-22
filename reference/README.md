@@ -2591,7 +2591,7 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
-## brian_bloodaxe - `brian_bloodaxe/` (files the toolkit record names, added 2026-12-23; games/brian_bloodaxe.md; a person's recording; bleughb/nexclash #PRNUM)
+## brian_bloodaxe - `brian_bloodaxe/` (files the toolkit record names, added 2026-12-23; games/brian_bloodaxe.md; a person's recording; bleughb/nexclash #793)
 
 | File | MD5 | What |
 |---|---|---|
