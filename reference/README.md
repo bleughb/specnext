@@ -2599,6 +2599,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
+
+| File | MD5 | What |
+|---|---|---|
+| turmoil.z80 | fbe33905aaea8b836f463dd456dac8dd | record input: the recording's own start snapshot, at the title |
+| turmoil_top500.z80 | 923e09bd085183f04e88bc3f288d902b | the file to process: the snapshot listed for Turmoil in docs/TOP500.md |
 ## alter_ego - `alter_ego/` (files the toolkit record names, added 2026-12-23; games/alter_ego.md; a person's recording; bleughb/nexclash #789)
 
 | File | MD5 | What |
