@@ -2582,6 +2582,32 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## preliminary_monty - `preliminary_monty/` (files the toolkit record names, added 2026-12-22; games/preliminary_monty.md; a person's recording; bleughb/nexclash #733)
+
+| File | MD5 | What |
+|---|---|---|
+| preliminary_monty.z80 | ecf020548a34856a5a627885a73e8cbd | record input: the recording's own starting snapshot, as given to the runner |
+| preliminary_monty_top500.tap | 92814051271e5635acca284c5c814d4a | the file to process: the 128K tape listed for Preliminary Monty in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## ms_pac_man - `ms_pac_man/` (files the toolkit record names, added 2026-12-22; games/ms_pac_man.md; a person's recording; bleughb/nexclash #736)
+
+| File | MD5 | What |
+|---|---|---|
+| ms_pac_man.z80 | cd7f7badb838c259162f2fed21b91208 | record input: the recording's own starting snapshot, as given to the runner |
+| ms_pac_man_top500.z80 | 2b35f942df31fa1c79f171041254b3ad | the file to process: the snapshot listed for Ms. Pac-Man in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## rebelstar - `rebelstar/` (files the toolkit record names, added 2026-12-22; games/rebelstar.md; a machine recording; bleughb/nexclash #723)
+
+| File | MD5 | What |
+|---|---|---|
+| rebelstar.z80 | e50757c74ed3ee5d2aa5e10c28d0822b | record input: Rebelstar, 1 player, the file to process |
+
+The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
