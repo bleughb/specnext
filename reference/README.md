@@ -2591,6 +2591,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## rebelstar - `rebelstar/` (files the toolkit record names, added 2026-12-22; games/rebelstar.md; a machine recording; bleughb/nexclash #723)
+
+| File | MD5 | What |
+|---|---|---|
+| rebelstar.z80 | e50757c74ed3ee5d2aa5e10c28d0822b | record input: Rebelstar, 1 player, the file to process |
+
+The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
