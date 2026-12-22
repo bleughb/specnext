@@ -2599,6 +2599,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## alter_ego - `alter_ego/` (files the toolkit record names, added 2026-12-23; games/alter_ego.md; a person's recording; bleughb/nexclash #789)
+
+| File | MD5 | What |
+|---|---|---|
+| alter_ego.z80 | 5de3d4570e80a2b9c551cddae93d84fa | record input: the recording's own starting snapshot, as given to the runner |
+| alter_ego_top500.tzx | 7e2986acd5d0c31879e69b25e0d9c62b | the file to process: the tape listed for Alter Ego in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
