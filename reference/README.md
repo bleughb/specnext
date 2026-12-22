@@ -2599,6 +2599,15 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## dustin - `dustin/` (files the toolkit record names, added 2026-12-23; games/dustin.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| dustin.z80 | 99d8cf044b5daa91704de16917d0773b | record input: the recording's own starting snapshot, as given to the runner |
+| dustin_1987_dinamic.z80 | 26b652ac017f8c25e481ae10edc3d70b | the file to process: Dustin (1987)(Dinamic)(ES)(en) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
