@@ -2608,6 +2608,27 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
+
+| File | MD5 | What |
+|---|---|---|
+| turmoil.z80 | fbe33905aaea8b836f463dd456dac8dd | record input: the recording's own start snapshot, at the title |
+| turmoil_top500.z80 | 923e09bd085183f04e88bc3f288d902b | the file to process: the snapshot listed for Turmoil in docs/TOP500.md |
+## alter_ego - `alter_ego/` (files the toolkit record names, added 2026-12-23; games/alter_ego.md; a person's recording; bleughb/nexclash #789)
+
+| File | MD5 | What |
+|---|---|---|
+| alter_ego.z80 | 5de3d4570e80a2b9c551cddae93d84fa | record input: the recording's own starting snapshot, as given to the runner |
+| alter_ego_top500.tzx | 7e2986acd5d0c31879e69b25e0d9c62b | the file to process: the tape listed for Alter Ego in docs/TOP500.md |
+## nether_earth - `nether_earth/` (files the toolkit record names, added 2026-12-21; games/nether_earth.md; a person's recording; bleughb/nexclash #687)
+
+| File | MD5 | What |
+|---|---|---|
+| nether_earth.z80 | c4856e4542e124db2b251e2ed7c35f1c | record input: the recording's own starting snapshot |
+| nether_earth_finish_proof.tar.xz | 8915e2809cb560bcf4ea35d283d45a2e | finish-proof state pack (five snapshots) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## Record inputs filled in 2026-12-19
 
 Snapshots and tapes that nexclash records (docs/records/*.json) cite but that were not here. Each file is
@@ -2743,3 +2764,11 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | where_time_stood_still | where_time_stood_still.z80 | 4afb5d737841e1f9c3eaf396b6af8c87 | where_time_stood_still |
 | who_dares_wins_ii | who_dares_wins_ii.z80 | 267d194b9d36f01b1e19ce05da21e4fe | who_dares_wins_ii |
 | yie_ar_kung_fu | Yie Ar Kung-Fu (1985)(Imagine)(128K)[a].z80 | 241926b4526de5b6bfdab747a001b71e | yie_ar_kung_fu_ed241926 |
+
+## quadrax - `quadrax/` (files the toolkit record names, added 2026-12-23; games/quadrax.md; a person's recording; bleughb/nexclash #795)
+
+| File | MD5 | What |
+|---|---|---|
+| quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
