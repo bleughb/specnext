@@ -2581,6 +2581,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## hudson_hawk - `hudson_hawk/` (files the toolkit record names, added 2026-12-22; games/hudson_hawk.md; a person's recording; bleughb/nexclash #726)
+
+| File | MD5 | What |
+|---|---|---|
+| hudson_hawk.z80 | 89aa30f2824f9f5c54e75ac87c2d8d0d | record input: the recording's own starting snapshot, as given to the runner |
+| hudson_hawk_top500.z80 | 9e8cfbae767c30164536a4bb82548ab1 | the file to process: the 128K snapshot listed for Hudson Hawk in docs/TOP500.md |
 ## terramex - `terramex/` (files the toolkit record names, added 2026-12-22; games/terramex.md; a person's recording; bleughb/nexclash #724)
 
 | File | MD5 | What |
