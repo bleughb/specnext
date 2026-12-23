@@ -2923,3 +2923,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## video_pool - `video_pool/` (files the toolkit record names, added 2026-12-23; games/video_pool.md; a person's recording; bleughb/nexclash #822)
+
+| File | MD5 | What |
+|---|---|---|
+| video_pool.z80 | 177d1df167c04d613866176c5f6ed51d | record input and the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
