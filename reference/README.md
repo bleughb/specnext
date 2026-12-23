@@ -2872,3 +2872,13 @@ The recording (fantastic_voyage.rzx, 5046a14d03471c6d255f8061355fc90a, 108,048 f
 | Batman - The Caped Crusader - A Fete Worse than Death (1988)(Ocean).tap | 8be51d8ece04f9c5d9c2afcc006ddaec | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## pippo - `pippo/` (files the toolkit record names, added 2026-12-23; games/pippo.md; a person's recording; bleughb/nexclash #809)
+
+| File | MD5 | What |
+|---|---|---|
+| pippo.z80 | ee60fc5434ac6c07efa815152f69ae0a | record input: the recording's own state at frame 300, when the game has decoded itself (title picture, waiting for a key) |
+| pippo_1986_mastertronic.tzx | 9bc82fc9fdfc38869331997639b9158d | the file to process: Pippo (1986)(Mastertronic); `python nexclash.py load` makes a start state from it that the build accepts |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
