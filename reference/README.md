@@ -2581,6 +2581,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## terramex - `terramex/` (files the toolkit record names, added 2026-12-22; games/terramex.md; a person's recording; bleughb/nexclash #724)
+
+| File | MD5 | What |
+|---|---|---|
+| terramex.z80 | 24df469c9de54d9e0d8c9a7f0a4be062 | record input: the recording's own start snapshot, as given to the runner |
 ## terra_cresta - `terra_cresta/` (files the toolkit record names, added 2026-12-22; games/terra_cresta.md; a person's recording; bleughb/nexclash #734)
 
 | File | MD5 | What |
@@ -2817,6 +2822,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## zombie_calavera_prologue - `zombie_calavera_prologue/` (files the toolkit record names, added 2026-12-23; games/zombie_calavera_prologue.md; a person's recording; bleughb/nexclash #799)
+
+| File | MD5 | What |
+|---|---|---|
+| zombie_calavera_prologue.z80 | 57e45ce79cfe07152c98c9a62a91cb72 | record input: the start state the record builds from |
+| Zombie Calavera Prologue (2010)(Ubhres Productions)(ES)(en).tzx | c89c7eee30ef5a0ba78300e502dac231 | the file to process |
 ## bounder - `bounder/` (files the toolkit record names, added 2026-12-23; games/bounder.md; a person's recording; bleughb/nexclash #797)
 
 | File | MD5 | What |
@@ -2827,6 +2838,17 @@ The record's recording is not added here: recordings stay out of this public rep
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
 
+## laser_squad - `laser_squad/` (files the toolkit record names, added 2026-12-23; games/laser_squad.md; a person's recording; bleughb/nexclash #806)
+
+| File | MD5 | What |
+|---|---|---|
+| laser_squad.z80 | 02c7dc2326bc66ff3400516b5fa35971 | record input and the file to process: the publisher's tape (Laser Squad (1988)(Target Games).tap, MD5 b7816966412edb08b1dc3a5f086cb7cb) loaded on a 128K with scenario 2 chosen, at the controls menu |
+## la_corona_encantada - `la_corona_encantada/` (files the toolkit record names, added 2026-12-23; games/la_corona_encantada.md; a person's recording; bleughb/nexclash #804)
+
+| File | MD5 | What |
+|---|---|---|
+| la_corona_encantada.z80 | 85e97d9f6f675c0304311098866cede4 | record input: the file to process loaded in the simulator, at the state the tape leaves |
+| la_corona_encantada.tzx | d699fd62aa960e518f97611d0b5cf851 | the file to process: the tape listed for La Corona Encantada (48K-128K, Spanish and English) |
 ## thrust - `thrust/` (files the toolkit record names, added 2026-12-23; games/thrust.md; a person's recording; bleughb/nexclash #803)
 
 | File | MD5 | What |
