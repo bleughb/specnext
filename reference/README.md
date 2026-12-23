@@ -2581,6 +2581,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## terra_cresta - `terra_cresta/` (files the toolkit record names, added 2026-12-22; games/terra_cresta.md; a person's recording; bleughb/nexclash #734)
+
+| File | MD5 | What |
+|---|---|---|
+| terra_cresta.z80 | 4f8a2f026db9aed1c192bc5eff1a9531 | record input: the recording's own starting snapshot, as given to the runner |
+| terra_cresta_top500.z80 | 994ff69fd1c8d2b41d756d9249669ced | the file to process: the 128K snapshot listed for Terra Cresta in docs/TOP500.md |
 ## preliminary_monty - `preliminary_monty/` (files the toolkit record names, added 2026-12-22; games/preliminary_monty.md; a person's recording; bleughb/nexclash #733)
 
 | File | MD5 | What |
@@ -2811,6 +2817,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## zombie_calavera_prologue - `zombie_calavera_prologue/` (files the toolkit record names, added 2026-12-23; games/zombie_calavera_prologue.md; a person's recording; bleughb/nexclash #799)
+
+| File | MD5 | What |
+|---|---|---|
+| zombie_calavera_prologue.z80 | 57e45ce79cfe07152c98c9a62a91cb72 | record input: the start state the record builds from |
+| Zombie Calavera Prologue (2010)(Ubhres Productions)(ES)(en).tzx | c89c7eee30ef5a0ba78300e502dac231 | the file to process |
 ## bounder - `bounder/` (files the toolkit record names, added 2026-12-23; games/bounder.md; a person's recording; bleughb/nexclash #797)
 
 | File | MD5 | What |
@@ -2826,5 +2838,32 @@ The record's recording is not added here: recordings stay out of this public rep
 | File | MD5 | What |
 |---|---|---|
 | laser_squad.z80 | 02c7dc2326bc66ff3400516b5fa35971 | record input and the file to process: the publisher's tape (Laser Squad (1988)(Target Games).tap, MD5 b7816966412edb08b1dc3a5f086cb7cb) loaded on a 128K with scenario 2 chosen, at the controls menu |
+## la_corona_encantada - `la_corona_encantada/` (files the toolkit record names, added 2026-12-23; games/la_corona_encantada.md; a person's recording; bleughb/nexclash #804)
+
+| File | MD5 | What |
+|---|---|---|
+| la_corona_encantada.z80 | 85e97d9f6f675c0304311098866cede4 | record input: the file to process loaded in the simulator, at the state the tape leaves |
+| la_corona_encantada.tzx | d699fd62aa960e518f97611d0b5cf851 | the file to process: the tape listed for La Corona Encantada (48K-128K, Spanish and English) |
+## thrust - `thrust/` (files the toolkit record names, added 2026-12-23; games/thrust.md; a person's recording; bleughb/nexclash #803)
+
+| File | MD5 | What |
+|---|---|---|
+| thrust.z80 | 54335a1e131a4b2d4e7b391b8b9420a3 | record input: the recording's own start snapshot |
+| thrust_top500.z80 | 1c6cef741d9ba59bca6d1bb9c850b42f | the file to process: the snapshot listed for Thrust in docs/TOP500.md |
+
+## Fantastic Voyage (128K snapshot) - `fantastic_voyage/` (games/fantastic_voyage.md; beta)
+
+| File | MD5 | What |
+|---|---|---|
+| fantastic_voyage.z80 | f8cb45c3c3eb74f38ab322272007e304 | start state of the recording, at the menu; the record builds from it |
+| Fantastic Voyage (1984)(Quicksilva).z80 | 7281f900314c1bc45eed6ee7586e5ce3 | the file to process: a 48K snapshot of the same code at another moment |
+
+The recording (fantastic_voyage.rzx, 5046a14d03471c6d255f8061355fc90a, 108,048 frames) stays local.
+## batman_the_caped_crusader - `batman_the_caped_crusader/` (files the toolkit record names, added 2026-12-23; games/batman_the_caped_crusader.md; a person's recording; bleughb/nexclash #800)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_caped_crusader.z80 | 8cc5339d70a3f1ff6daec4810a46ac98 | record input: the 128K start state, on a card before the menu |
+| Batman - The Caped Crusader - A Fete Worse than Death (1988)(Ocean).tap | 8be51d8ece04f9c5d9c2afcc006ddaec | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
