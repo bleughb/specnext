@@ -2908,3 +2908,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | tir_na_nog.z80 | a8252a8fda222fbde023ec3ea07b2396 | record input and the file to process: Tir Na Nog (1984)(Gargoyle Games)[aka Arabesque].z80, at the options menu |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## city_connection - `city_connection/` (files the toolkit record names, added 2026-12-23; games/city_connection.md; a person's recording; bleughb/nexclash #817)
+
+| File | MD5 | What |
+|---|---|---|
+| city_connection.z80 | 0d1740a833bfc87c7b992c9ca4142f5c | record input: the recording's own start snapshot (the title) |
+| City Connection (1988)(Lemos, Manuel)(PT)(en).z80 | 417572f4ecf7dabccbfcca4d67362c59 | the file to process: the snapshot listed for City Connection in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
