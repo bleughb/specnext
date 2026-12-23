@@ -2949,3 +2949,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## avenger - `avenger/` (files the toolkit record names, added 2026-12-24; games/avenger.md; a person's recording; bleughb/nexclash #834)
+
+| File | MD5 | What |
+|---|---|---|
+| avenger.z80 | f145436ad407285e41ee9708ef4ac510 | record input and the file to process: Avenger (1986)(Gremlin Graphics)[aka Way of the Tiger 2], at the menu (48K snapshot) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
