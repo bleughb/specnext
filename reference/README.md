@@ -2915,5 +2915,26 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | city_connection.z80 | 0d1740a833bfc87c7b992c9ca4142f5c | record input: the recording's own start snapshot (the title) |
 | City Connection (1988)(Lemos, Manuel)(PT)(en).z80 | 417572f4ecf7dabccbfcca4d67362c59 | the file to process: the snapshot listed for City Connection in docs/TOP500.md |
+## pang - `pang/` (files the toolkit record names, added 2026-12-24; games/pang.md; a person's recording; bleughb/nexclash #815)
+
+| File | MD5 | What |
+|---|---|---|
+| pang.z80 | 8f54703ce4a8adaad197f8f20f2548e2 | record input: the recording's own start snapshot |
+| pang_top500.tap | ebb255dee98b921b32d0c9d4858e79e9 | the file to process: the 128K [a] tape listed for Pang in docs/TOP500.md |
+## batman_the_movie - `batman_the_movie/` (files the toolkit record names, added 2026-12-23; games/batman_the_movie.md; a person's recording; bleughb/nexclash #814)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_movie.z80 | 0226a0dddaa5193ec670dea18ef6d1a1 | record input: the recording's start state, at the menu |
+| Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## gyroscope - `gyroscope/` (files the toolkit record names, added 2026-12-24; games/gyroscope.md; a person's recording; bleughb/nexclash #824)
+
+| File | MD5 | What |
+|---|---|---|
+| gyroscope.z80 | 24eb18f42181174dc36d4d04b51df5d4 | record input: the recording's own start snapshot (128K, at the menu) |
+| Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
