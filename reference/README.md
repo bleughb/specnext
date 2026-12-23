@@ -2938,3 +2938,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## contact_sam_cruise - `contact_sam_cruise/` (file the toolkit record names, added 2026-12-23; games/contact_sam_cruise.md; a person's recording; bleughb/nexclash #828)
+
+| File | MD5 | What |
+|---|---|---|
+| contact_sam_cruise.z80 | 1acff194a20e83c8fae4432dacf57743 | record input and the file to process: the snapshot listed for Contact Sam Cruise in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
