@@ -2908,3 +2908,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | tir_na_nog.z80 | a8252a8fda222fbde023ec3ea07b2396 | record input and the file to process: Tir Na Nog (1984)(Gargoyle Games)[aka Arabesque].z80, at the options menu |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## pang - `pang/` (files the toolkit record names, added 2026-12-24; games/pang.md; a person's recording; bleughb/nexclash #815)
+
+| File | MD5 | What |
+|---|---|---|
+| pang.z80 | 8f54703ce4a8adaad197f8f20f2548e2 | record input: the recording's own start snapshot |
+| pang_top500.tap | ebb255dee98b921b32d0c9d4858e79e9 | the file to process: the 128K [a] tape listed for Pang in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
