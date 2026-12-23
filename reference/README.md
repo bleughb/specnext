@@ -2617,6 +2617,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## trashman - `trashman/` (files the toolkit record names, added 2026-12-23; games/trashman.md; a person's recording; bleughb/nexclash #790)
+
+| File | MD5 | What |
+|---|---|---|
+| trashman.z80 | 26132646c91db7ac60a3c9d7003498da | record input: the recording's own start snapshot, as given to the runner |
+| trashman_top500.z80 | 88aa5d217d0a099bcdcff6d0c05fb8f1 | the file to process: the snapshot listed for Trashman in docs/TOP500.md |
 ## dustin - `dustin/` (files the toolkit record names, added 2026-12-23; games/dustin.md; a person's recording)
 
 | File | MD5 | What |
