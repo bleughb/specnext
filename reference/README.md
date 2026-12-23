@@ -2949,3 +2949,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## spindizzy - `spindizzy/` (files the toolkit record names, added 2026-12-24; games/spindizzy.md; a person's recording; bleughb/nexclash #835)
+
+| File | MD5 | What |
+|---|---|---|
+| spindizzy.z80 | b6365bb39ca28b8cc8de5e05102fef1d | record input and the file to process: Spindizzy (1986)(Electric Dreams), 48K snapshot, waiting for a key at the loading picture |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
