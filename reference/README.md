@@ -2935,6 +2935,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## fist_ii_the_legend_continues - `fist_ii_the_legend_continues/` (files the toolkit record names, added 2026-12-24; games/fist_ii_the_legend_continues.md; a person's recording; bleughb/nexclash #826)
+
+| File | MD5 | What |
+|---|---|---|
+| fist_ii_the_legend_continues.z80 | 598b8f949575615ab46a2ec7fbd78f2d | record input: the recording's own start snapshot |
+| fist_ii_the_legend_continues_top500.z80 | 7cd0cb83746a40d3ab0d4a0111fb4c42 | the file to process: the snapshot listed for Fist II in docs/TOP500.md |
 ## gyroscope - `gyroscope/` (files the toolkit record names, added 2026-12-24; games/gyroscope.md; a person's recording; bleughb/nexclash #824)
 
 | File | MD5 | What |
