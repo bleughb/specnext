@@ -2581,6 +2581,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## terramex - `terramex/` (files the toolkit record names, added 2026-12-22; games/terramex.md; a person's recording; bleughb/nexclash #724)
+
+| File | MD5 | What |
+|---|---|---|
+| terramex.z80 | 24df469c9de54d9e0d8c9a7f0a4be062 | record input: the recording's own start snapshot, as given to the runner |
 ## terra_cresta - `terra_cresta/` (files the toolkit record names, added 2026-12-22; games/terra_cresta.md; a person's recording; bleughb/nexclash #734)
 
 | File | MD5 | What |
