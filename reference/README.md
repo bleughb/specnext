@@ -2949,3 +2949,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## elevator_action - `elevator_action/` (files the toolkit record names, added 2026-12-24; games/elevator_action.md; a person's recording; bleughb/nexclash #838)
+
+| File | MD5 | What |
+|---|---|---|
+| elevator_action.z80 | 25429f2ac0271853a6d2407439c5b7c2 | record input: the recording's own start snapshot |
+| elevator_action_top500.tap | 5298a71d27258ae812dba892c42d1fb0 | the file to process: the 48K-128K [a] tape (the 128K snapshot listed in docs/TOP500.md is another edition; the recording runs this one) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
