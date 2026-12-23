@@ -2780,6 +2780,15 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | who_dares_wins_ii | who_dares_wins_ii.z80 | 267d194b9d36f01b1e19ce05da21e4fe | who_dares_wins_ii |
 | yie_ar_kung_fu | Yie Ar Kung-Fu (1985)(Imagine)(128K)[a].z80 | 241926b4526de5b6bfdab747a001b71e | yie_ar_kung_fu_ed241926 |
 
+## mad_mix_game - `mad_mix_game/` (files the toolkit record names, added 2026-12-23; games/mad_mix_game.md; a person's recording; bleughb/nexclash #796)
+
+| File | MD5 | What |
+|---|---|---|
+| mad_mix_game.z80 | d67e371de0b2d25aeb775fcc6ab54ed1 | record input: the recording's own start state, at the title menu |
+| Mad Mix Game (1988)(Topo Soft)(ES).tzx | 842193c6b4706b9d2505742e54150390 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## quadrax - `quadrax/` (files the toolkit record names, added 2026-12-23; games/quadrax.md; a person's recording; bleughb/nexclash #795)
 
 | File | MD5 | What |
