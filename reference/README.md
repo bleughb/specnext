@@ -2581,6 +2581,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## sir_fred - `sir_fred/` (files the toolkit record names, added 2026-12-21; games/sir_fred.md; a person's recording; bleughb/nexclash #716)
+
+| File | MD5 | What |
+|---|---|---|
+| sir_fred.z80 | 91ae51b66ca148a1312b72d75bbabdf0 | record input: the recording's own starting snapshot |
 ## pogo - `pogo/` (files the toolkit record names, added 2026-12-22; games/pogo.md; a person's recording; bleughb/nexclash #728)
 
 | File | MD5 | What |
@@ -2909,6 +2914,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## city_connection - `city_connection/` (files the toolkit record names, added 2026-12-23; games/city_connection.md; a person's recording; bleughb/nexclash #817)
+
+| File | MD5 | What |
+|---|---|---|
+| city_connection.z80 | 0d1740a833bfc87c7b992c9ca4142f5c | record input: the recording's own start snapshot (the title) |
+| City Connection (1988)(Lemos, Manuel)(PT)(en).z80 | 417572f4ecf7dabccbfcca4d67362c59 | the file to process: the snapshot listed for City Connection in docs/TOP500.md |
 ## pang - `pang/` (files the toolkit record names, added 2026-12-24; games/pang.md; a person's recording; bleughb/nexclash #815)
 
 | File | MD5 | What |
@@ -2930,5 +2941,35 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | pinball.z80 | 3e761ca21baea679bd36287d88139713 | record input: Pinball Wizard (1983)(CP Software), 16K, during the title tune (the recording's own start snapshot) |
 | Pinball Wizard (1983)(CP)(16K)[re-release].tzx | c3336725e4358e0d8559582178a29fa5 | the file to process (50 of its 54 chunks are in the recording's start memory) |
+## hobgoblin - `hobgoblin/` (files the toolkit record names, added 2026-12-24; games/hobgoblin.md; a person's recording; bleughb/nexclash #819)
+
+| File | MD5 | What |
+|---|---|---|
+| hobgoblin.z80 | 6c25ff513c42049e9c492131562d6a3e | record input and the file to process: Hobgoblin (1991)(Atlantis), at the title page (128K snapshot) |
+## fist_ii_the_legend_continues - `fist_ii_the_legend_continues/` (files the toolkit record names, added 2026-12-24; games/fist_ii_the_legend_continues.md; a person's recording; bleughb/nexclash #826)
+
+| File | MD5 | What |
+|---|---|---|
+| fist_ii_the_legend_continues.z80 | 598b8f949575615ab46a2ec7fbd78f2d | record input: the recording's own start snapshot |
+| fist_ii_the_legend_continues_top500.z80 | 7cd0cb83746a40d3ab0d4a0111fb4c42 | the file to process: the snapshot listed for Fist II in docs/TOP500.md |
+## gyroscope - `gyroscope/` (files the toolkit record names, added 2026-12-24; games/gyroscope.md; a person's recording; bleughb/nexclash #824)
+
+| File | MD5 | What |
+|---|---|---|
+| gyroscope.z80 | 24eb18f42181174dc36d4d04b51df5d4 | record input: the recording's own start snapshot (128K, at the menu) |
+| Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## venturama - `venturama/` (files the toolkit record names, added 2026-12-23; games/venturama.md; a person's recording; bleughb/nexclash #830)
+
+| File | MD5 | What |
+|---|---|---|
+| venturama.z80 | 61996c3065a6242b8ce43525fbd361f9 | record input: the recording's own start snapshot (the title) |
+## impossaball - `impossaball/` (files the toolkit record names, added 2026-12-24; games/impossaball.md; a person's recording; bleughb/nexclash #837)
+
+| File | MD5 | What |
+|---|---|---|
+| impossaball.z80 | c4136ea5e3a5c49f2854469fed6eec9d | record input: the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
