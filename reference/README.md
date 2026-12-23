@@ -2582,12 +2582,30 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## marauder - `marauder/` (files the toolkit record names, added 2026-12-23; games/marauder.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| marauder.z80 | 758b6aee4ac65d214fa44939c506e8b1 | record input and the file to process: Battlecar Marauder (1988)(Hewson Consultants)(128K), the loader at its PAUSE |
+| marauder_start.z80 | 3fd984a29028960547df250a8f32bd0d | the start snapshot the build is made from: the file above run on to 0xFC0F by the engine's start_state() |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## ms_pac_man - `ms_pac_man/` (files the toolkit record names, added 2026-12-22; games/ms_pac_man.md; a person's recording; bleughb/nexclash #736)
 
 | File | MD5 | What |
 |---|---|---|
 | ms_pac_man.z80 | cd7f7badb838c259162f2fed21b91208 | record input: the recording's own starting snapshot, as given to the runner |
 | ms_pac_man_top500.z80 | 2b35f942df31fa1c79f171041254b3ad | the file to process: the snapshot listed for Ms. Pac-Man in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## brian_bloodaxe - `brian_bloodaxe/` (files the toolkit record names, added 2026-12-23; games/brian_bloodaxe.md; a person's recording; bleughb/nexclash #793)
+
+| File | MD5 | What |
+|---|---|---|
+| brian_bloodaxe.z80 | eac8dcac7212fae0e453afd53c9579b6 | record input: the recording's own starting snapshot, as given to the runner |
+| brian_bloodaxe_top500.z80 | c222374bdbcba93c681f78acd49a63e5 | the file to process: the snapshot listed for Brian Bloodaxe in docs/TOP500.md |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
@@ -2599,6 +2617,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## dustin - `dustin/` (files the toolkit record names, added 2026-12-23; games/dustin.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| dustin.z80 | 99d8cf044b5daa91704de16917d0773b | record input: the recording's own starting snapshot, as given to the runner |
+| dustin_1987_dinamic.z80 | 26b652ac017f8c25e481ae10edc3d70b | the file to process: Dustin (1987)(Dinamic)(ES)(en) |
 ## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
 
 | File | MD5 | What |
@@ -2765,3 +2789,10 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## quadrax - `quadrax/` (files the toolkit record names, added 2026-12-23; games/quadrax.md; a person's recording; bleughb/nexclash #795)
+
+| File | MD5 | What |
+|---|---|---|
+| quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
