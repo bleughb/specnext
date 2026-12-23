@@ -2787,3 +2787,13 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## bounder - `bounder/` (files the toolkit record names, added 2026-12-23; games/bounder.md; a person's recording; bleughb/nexclash #797)
+
+| File | MD5 | What |
+|---|---|---|
+| bounder.z80 | baa6d4355f29343d4943a2612e35b877 | record input: the tape below, loaded, at the title |
+| Bounder (1986)(Gremlin Graphics)[a].tzx | 8dd842aa780c97f66a94d158fda567b6 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
