@@ -2923,3 +2923,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## gyroscope - `gyroscope/` (files the toolkit record names, added 2026-12-24; games/gyroscope.md; a person's recording; bleughb/nexclash #824)
+
+| File | MD5 | What |
+|---|---|---|
+| gyroscope.z80 | 24eb18f42181174dc36d4d04b51df5d4 | record input: the recording's own start snapshot (128K, at the menu) |
+| Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
