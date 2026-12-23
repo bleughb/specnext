@@ -2908,3 +2908,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | tir_na_nog.z80 | a8252a8fda222fbde023ec3ea07b2396 | record input and the file to process: Tir Na Nog (1984)(Gargoyle Games)[aka Arabesque].z80, at the options menu |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## batman_the_movie - `batman_the_movie/` (files the toolkit record names, added 2026-12-23; games/batman_the_movie.md; a person's recording; bleughb/nexclash #814)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_movie.z80 | 0226a0dddaa5193ec670dea18ef6d1a1 | record input: the recording's start state, at the menu |
+| Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
