@@ -2955,6 +2955,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## venturama - `venturama/` (files the toolkit record names, added 2026-12-23; games/venturama.md; a person's recording; bleughb/nexclash #830)
+
+| File | MD5 | What |
+|---|---|---|
+| venturama.z80 | 61996c3065a6242b8ce43525fbd361f9 | record input: the recording's own start snapshot (the title) |
 ## impossaball - `impossaball/` (files the toolkit record names, added 2026-12-24; games/impossaball.md; a person's recording; bleughb/nexclash #837)
 
 | File | MD5 | What |
