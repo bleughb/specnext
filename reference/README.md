@@ -2796,3 +2796,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## zombie_calavera_prologue - `zombie_calavera_prologue/` (files the toolkit record names, added 2026-12-23; games/zombie_calavera_prologue.md; a person's recording; bleughb/nexclash #799)
+
+| File | MD5 | What |
+|---|---|---|
+| zombie_calavera_prologue.z80 | 57e45ce79cfe07152c98c9a62a91cb72 | record input: the start state the record builds from |
+| Zombie Calavera Prologue (2010)(Ubhres Productions)(ES)(en).tzx | c89c7eee30ef5a0ba78300e502dac231 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
