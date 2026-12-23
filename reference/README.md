@@ -2581,6 +2581,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## terra_cresta - `terra_cresta/` (files the toolkit record names, added 2026-12-22; games/terra_cresta.md; a person's recording; bleughb/nexclash #734)
+
+| File | MD5 | What |
+|---|---|---|
+| terra_cresta.z80 | 4f8a2f026db9aed1c192bc5eff1a9531 | record input: the recording's own starting snapshot, as given to the runner |
+| terra_cresta_top500.z80 | 994ff69fd1c8d2b41d756d9249669ced | the file to process: the 128K snapshot listed for Terra Cresta in docs/TOP500.md |
 ## preliminary_monty - `preliminary_monty/` (files the toolkit record names, added 2026-12-22; games/preliminary_monty.md; a person's recording; bleughb/nexclash #733)
 
 | File | MD5 | What |
