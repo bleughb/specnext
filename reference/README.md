@@ -2917,3 +2917,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## hobgoblin - `hobgoblin/` (files the toolkit record names, added 2026-12-24; games/hobgoblin.md; a person's recording; bleughb/nexclash #819)
+
+| File | MD5 | What |
+|---|---|---|
+| hobgoblin.z80 | 6c25ff513c42049e9c492131562d6a3e | record input and the file to process: Hobgoblin (1991)(Atlantis), at the title page (128K snapshot) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
