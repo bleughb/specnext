@@ -2581,6 +2581,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## terra_cresta - `terra_cresta/` (files the toolkit record names, added 2026-12-22; games/terra_cresta.md; a person's recording; bleughb/nexclash #734)
+
+| File | MD5 | What |
+|---|---|---|
+| terra_cresta.z80 | 4f8a2f026db9aed1c192bc5eff1a9531 | record input: the recording's own starting snapshot, as given to the runner |
+| terra_cresta_top500.z80 | 994ff69fd1c8d2b41d756d9249669ced | the file to process: the 128K snapshot listed for Terra Cresta in docs/TOP500.md |
 ## preliminary_monty - `preliminary_monty/` (files the toolkit record names, added 2026-12-22; games/preliminary_monty.md; a person's recording; bleughb/nexclash #733)
 
 | File | MD5 | What |
@@ -2827,5 +2833,20 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | thrust.z80 | 54335a1e131a4b2d4e7b391b8b9420a3 | record input: the recording's own start snapshot |
 | thrust_top500.z80 | 1c6cef741d9ba59bca6d1bb9c850b42f | the file to process: the snapshot listed for Thrust in docs/TOP500.md |
+
+## Fantastic Voyage (128K snapshot) - `fantastic_voyage/` (games/fantastic_voyage.md; beta)
+
+| File | MD5 | What |
+|---|---|---|
+| fantastic_voyage.z80 | f8cb45c3c3eb74f38ab322272007e304 | start state of the recording, at the menu; the record builds from it |
+| Fantastic Voyage (1984)(Quicksilva).z80 | 7281f900314c1bc45eed6ee7586e5ce3 | the file to process: a 48K snapshot of the same code at another moment |
+
+The recording (fantastic_voyage.rzx, 5046a14d03471c6d255f8061355fc90a, 108,048 frames) stays local.
+## batman_the_caped_crusader - `batman_the_caped_crusader/` (files the toolkit record names, added 2026-12-23; games/batman_the_caped_crusader.md; a person's recording; bleughb/nexclash #800)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_caped_crusader.z80 | 8cc5339d70a3f1ff6daec4810a46ac98 | record input: the 128K start state, on a card before the menu |
+| Batman - The Caped Crusader - A Fete Worse than Death (1988)(Ocean).tap | 8be51d8ece04f9c5d9c2afcc006ddaec | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
