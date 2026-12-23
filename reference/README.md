@@ -2888,3 +2888,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+
+## tir_na_nog - `tir_na_nog/` (files the toolkit record names, added 2026-12-23; games/tir_na_nog.md; a person's recording; bleughb/nexclash #810)
+
+| File | MD5 | What |
+|---|---|---|
+| tir_na_nog.z80 | a8252a8fda222fbde023ec3ea07b2396 | record input and the file to process: Tir Na Nog (1984)(Gargoyle Games)[aka Arabesque].z80, at the options menu |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
