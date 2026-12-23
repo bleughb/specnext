@@ -2923,3 +2923,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## pinball - `pinball/` (files the toolkit record names, added 2026-12-24; games/pinball.md; a person's recording; bleughb/nexclash #821)
+
+| File | MD5 | What |
+|---|---|---|
+| pinball.z80 | 3e761ca21baea679bd36287d88139713 | record input: Pinball Wizard (1983)(CP Software), 16K, during the title tune (the recording's own start snapshot) |
+| Pinball Wizard (1983)(CP)(16K)[re-release].tzx | c3336725e4358e0d8559582178a29fa5 | the file to process (50 of its 54 chunks are in the recording's start memory) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
