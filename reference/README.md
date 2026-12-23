@@ -2917,3 +2917,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## hop_n_chop - `hop_n_chop/` (files the toolkit record names, added 2026-12-24; games/hop_n_chop.md; a recording played by a program; bleughb/nexclash #818)
+
+| File | MD5 | What |
+|---|---|---|
+| hop_n_chop.z80 | fadf1b11d2d042cef3e6516db0311efa | record input: the start snapshot (48K, at the instructions menu) |
+| Hop 'n' Chop v1 (1995)(Redwood Designs)(48K-128K).tzx | 199e33825597d06cf986c1be4cc08dcf | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
