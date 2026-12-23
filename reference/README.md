@@ -2962,3 +2962,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | impossaball.z80 | c4136ea5e3a5c49f2854469fed6eec9d | record input: the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## phantomas - `phantomas/` (files the toolkit record names, added 2026-12-24; games/phantomas.md; a person's recording; bleughb/nexclash #841)
+
+| File | MD5 | What |
+|---|---|---|
+| phantomas.z80 | 0d8fdbddccbaaee55f6301bb98e2ed6e | record input: the file to process (English edition); the recording is of the Spanish edition and starts from its own snapshot |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
