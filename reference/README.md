@@ -2949,3 +2949,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## zorro - `zorro/` (files the toolkit record names, added 2026-12-24; games/zorro.md; a person's recording; bleughb/nexclash #833)
+
+| File | MD5 | What |
+|---|---|---|
+| zorro.z80 | 55dee0215529af326a5b2958e472c702 | record input: the recording's own start snapshot |
+| zorro_top500.z80 | 6b5eb221aec4db358b3c053052e59303 | the file to process: the file listed for Zorro in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
