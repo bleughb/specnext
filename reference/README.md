@@ -2565,6 +2565,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## mercenary - `mercenary/` (files the toolkit record names, added 2026-12-21; games/mercenary.md; a person's recording; bleughb/nexclash #707)
+
+| File | MD5 | What |
+|---|---|---|
+| mercenary.z80 | f9edeeac6bbe7f3f3120aafe1c4287ed | record input: the recording's own starting snapshot, as given to the runner |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## mikie - `mikie/` (files the toolkit record names, added 2026-12-21; games/mikie.md; a person's recording; bleughb/nexclash #709)
 
 | File | MD5 | What |
@@ -2585,6 +2593,15 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | preliminary_monty.z80 | ecf020548a34856a5a627885a73e8cbd | record input: the recording's own starting snapshot, as given to the runner |
 | preliminary_monty_top500.tap | 92814051271e5635acca284c5c814d4a | the file to process: the 128K tape listed for Preliminary Monty in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## marauder - `marauder/` (files the toolkit record names, added 2026-12-23; games/marauder.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| marauder.z80 | 758b6aee4ac65d214fa44939c506e8b1 | record input and the file to process: Battlecar Marauder (1988)(Hewson Consultants)(128K), the loader at its PAUSE |
+| marauder_start.z80 | 3fd984a29028960547df250a8f32bd0d | the start snapshot the build is made from: the file above run on to 0xFC0F by the engine's start_state() |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
@@ -2614,6 +2631,18 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## trashman - `trashman/` (files the toolkit record names, added 2026-12-23; games/trashman.md; a person's recording; bleughb/nexclash #790)
+
+| File | MD5 | What |
+|---|---|---|
+| trashman.z80 | 26132646c91db7ac60a3c9d7003498da | record input: the recording's own start snapshot, as given to the runner |
+| trashman_top500.z80 | 88aa5d217d0a099bcdcff6d0c05fb8f1 | the file to process: the snapshot listed for Trashman in docs/TOP500.md |
+## dustin - `dustin/` (files the toolkit record names, added 2026-12-23; games/dustin.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| dustin.z80 | 99d8cf044b5daa91704de16917d0773b | record input: the recording's own starting snapshot, as given to the runner |
+| dustin_1987_dinamic.z80 | 26b652ac017f8c25e481ae10edc3d70b | the file to process: Dustin (1987)(Dinamic)(ES)(en) |
 ## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
 
 | File | MD5 | What |
@@ -2771,10 +2800,47 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | who_dares_wins_ii | who_dares_wins_ii.z80 | 267d194b9d36f01b1e19ce05da21e4fe | who_dares_wins_ii |
 | yie_ar_kung_fu | Yie Ar Kung-Fu (1985)(Imagine)(128K)[a].z80 | 241926b4526de5b6bfdab747a001b71e | yie_ar_kung_fu_ed241926 |
 
+## mad_mix_game - `mad_mix_game/` (files the toolkit record names, added 2026-12-23; games/mad_mix_game.md; a person's recording; bleughb/nexclash #796)
+
+| File | MD5 | What |
+|---|---|---|
+| mad_mix_game.z80 | d67e371de0b2d25aeb775fcc6ab54ed1 | record input: the recording's own start state, at the title menu |
+| Mad Mix Game (1988)(Topo Soft)(ES).tzx | 842193c6b4706b9d2505742e54150390 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## quadrax - `quadrax/` (files the toolkit record names, added 2026-12-23; games/quadrax.md; a person's recording; bleughb/nexclash #795)
 
 | File | MD5 | What |
 |---|---|---|
 | quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## bounder - `bounder/` (files the toolkit record names, added 2026-12-23; games/bounder.md; a person's recording; bleughb/nexclash #797)
+
+| File | MD5 | What |
+|---|---|---|
+| bounder.z80 | baa6d4355f29343d4943a2612e35b877 | record input: the tape below, loaded, at the title |
+| Bounder (1986)(Gremlin Graphics)[a].tzx | 8dd842aa780c97f66a94d158fda567b6 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+
+
+## Fantastic Voyage (128K snapshot) - `fantastic_voyage/` (games/fantastic_voyage.md; beta)
+
+| File | MD5 | What |
+|---|---|---|
+| fantastic_voyage.z80 | f8cb45c3c3eb74f38ab322272007e304 | start state of the recording, at the menu; the record builds from it |
+| Fantastic Voyage (1984)(Quicksilva).z80 | 7281f900314c1bc45eed6ee7586e5ce3 | the file to process: a 48K snapshot of the same code at another moment |
+
+The recording (fantastic_voyage.rzx, 5046a14d03471c6d255f8061355fc90a, 108,048 frames) stays local.
+## batman_the_caped_crusader - `batman_the_caped_crusader/` (files the toolkit record names, added 2026-12-23; games/batman_the_caped_crusader.md; a person's recording; bleughb/nexclash #800)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_caped_crusader.z80 | 8cc5339d70a3f1ff6daec4810a46ac98 | record input: the 128K start state, on a card before the menu |
+| Batman - The Caped Crusader - A Fete Worse than Death (1988)(Ocean).tap | 8be51d8ece04f9c5d9c2afcc006ddaec | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
