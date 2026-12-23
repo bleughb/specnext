@@ -2582,12 +2582,30 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## marauder - `marauder/` (files the toolkit record names, added 2026-12-23; games/marauder.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| marauder.z80 | 758b6aee4ac65d214fa44939c506e8b1 | record input and the file to process: Battlecar Marauder (1988)(Hewson Consultants)(128K), the loader at its PAUSE |
+| marauder_start.z80 | 3fd984a29028960547df250a8f32bd0d | the start snapshot the build is made from: the file above run on to 0xFC0F by the engine's start_state() |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## ms_pac_man - `ms_pac_man/` (files the toolkit record names, added 2026-12-22; games/ms_pac_man.md; a person's recording; bleughb/nexclash #736)
 
 | File | MD5 | What |
 |---|---|---|
 | ms_pac_man.z80 | cd7f7badb838c259162f2fed21b91208 | record input: the recording's own starting snapshot, as given to the runner |
 | ms_pac_man_top500.z80 | 2b35f942df31fa1c79f171041254b3ad | the file to process: the snapshot listed for Ms. Pac-Man in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## brian_bloodaxe - `brian_bloodaxe/` (files the toolkit record names, added 2026-12-23; games/brian_bloodaxe.md; a person's recording; bleughb/nexclash #793)
+
+| File | MD5 | What |
+|---|---|---|
+| brian_bloodaxe.z80 | eac8dcac7212fae0e453afd53c9579b6 | record input: the recording's own starting snapshot, as given to the runner |
+| brian_bloodaxe_top500.z80 | c222374bdbcba93c681f78acd49a63e5 | the file to process: the snapshot listed for Brian Bloodaxe in docs/TOP500.md |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
@@ -2605,6 +2623,30 @@ The record's recording (played by the machine) is not added here. It is kept loc
 |---|---|---|
 | trashman.z80 | 26132646c91db7ac60a3c9d7003498da | record input: the recording's own start snapshot, as given to the runner |
 | trashman_top500.z80 | 88aa5d217d0a099bcdcff6d0c05fb8f1 | the file to process: the snapshot listed for Trashman in docs/TOP500.md |
+## dustin - `dustin/` (files the toolkit record names, added 2026-12-23; games/dustin.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| dustin.z80 | 99d8cf044b5daa91704de16917d0773b | record input: the recording's own starting snapshot, as given to the runner |
+| dustin_1987_dinamic.z80 | 26b652ac017f8c25e481ae10edc3d70b | the file to process: Dustin (1987)(Dinamic)(ES)(en) |
+## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
+
+| File | MD5 | What |
+|---|---|---|
+| turmoil.z80 | fbe33905aaea8b836f463dd456dac8dd | record input: the recording's own start snapshot, at the title |
+| turmoil_top500.z80 | 923e09bd085183f04e88bc3f288d902b | the file to process: the snapshot listed for Turmoil in docs/TOP500.md |
+## alter_ego - `alter_ego/` (files the toolkit record names, added 2026-12-23; games/alter_ego.md; a person's recording; bleughb/nexclash #789)
+
+| File | MD5 | What |
+|---|---|---|
+| alter_ego.z80 | 5de3d4570e80a2b9c551cddae93d84fa | record input: the recording's own starting snapshot, as given to the runner |
+| alter_ego_top500.tzx | 7e2986acd5d0c31879e69b25e0d9c62b | the file to process: the tape listed for Alter Ego in docs/TOP500.md |
+## nether_earth - `nether_earth/` (files the toolkit record names, added 2026-12-21; games/nether_earth.md; a person's recording; bleughb/nexclash #687)
+
+| File | MD5 | What |
+|---|---|---|
+| nether_earth.z80 | c4856e4542e124db2b251e2ed7c35f1c | record input: the recording's own starting snapshot |
+| nether_earth_finish_proof.tar.xz | 8915e2809cb560bcf4ea35d283d45a2e | finish-proof state pack (five snapshots) |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
@@ -2743,3 +2785,30 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | where_time_stood_still | where_time_stood_still.z80 | 4afb5d737841e1f9c3eaf396b6af8c87 | where_time_stood_still |
 | who_dares_wins_ii | who_dares_wins_ii.z80 | 267d194b9d36f01b1e19ce05da21e4fe | who_dares_wins_ii |
 | yie_ar_kung_fu | Yie Ar Kung-Fu (1985)(Imagine)(128K)[a].z80 | 241926b4526de5b6bfdab747a001b71e | yie_ar_kung_fu_ed241926 |
+
+## mad_mix_game - `mad_mix_game/` (files the toolkit record names, added 2026-12-23; games/mad_mix_game.md; a person's recording; bleughb/nexclash #796)
+
+| File | MD5 | What |
+|---|---|---|
+| mad_mix_game.z80 | d67e371de0b2d25aeb775fcc6ab54ed1 | record input: the recording's own start state, at the title menu |
+| Mad Mix Game (1988)(Topo Soft)(ES).tzx | 842193c6b4706b9d2505742e54150390 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## quadrax - `quadrax/` (files the toolkit record names, added 2026-12-23; games/quadrax.md; a person's recording; bleughb/nexclash #795)
+
+| File | MD5 | What |
+|---|---|---|
+| quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## bounder - `bounder/` (files the toolkit record names, added 2026-12-23; games/bounder.md; a person's recording; bleughb/nexclash #797)
+
+| File | MD5 | What |
+|---|---|---|
+| bounder.z80 | baa6d4355f29343d4943a2612e35b877 | record input: the tape below, loaded, at the title |
+| Bounder (1986)(Gremlin Graphics)[a].tzx | 8dd842aa780c97f66a94d158fda567b6 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
