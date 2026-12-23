@@ -2581,6 +2581,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## sir_fred - `sir_fred/` (files the toolkit record names, added 2026-12-21; games/sir_fred.md; a person's recording; bleughb/nexclash #716)
+
+| File | MD5 | What |
+|---|---|---|
+| sir_fred.z80 | 91ae51b66ca148a1312b72d75bbabdf0 | record input: the recording's own starting snapshot |
 ## pogo - `pogo/` (files the toolkit record names, added 2026-12-22; games/pogo.md; a person's recording; bleughb/nexclash #728)
 
 | File | MD5 | What |
