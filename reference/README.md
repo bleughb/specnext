@@ -2820,3 +2820,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+
+## la_corona_encantada - `la_corona_encantada/` (files the toolkit record names, added 2026-12-23; games/la_corona_encantada.md; a person's recording; bleughb/nexclash #804)
+
+| File | MD5 | What |
+|---|---|---|
+| la_corona_encantada.z80 | 85e97d9f6f675c0304311098866cede4 | record input: the file to process loaded in the simulator, at the state the tape leaves |
+| la_corona_encantada.tzx | d699fd62aa960e518f97611d0b5cf851 | the file to process: the tape listed for La Corona Encantada (48K-128K, Spanish and English) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
