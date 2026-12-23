@@ -2915,5 +2915,11 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | pang.z80 | 8f54703ce4a8adaad197f8f20f2548e2 | record input: the recording's own start snapshot |
 | pang_top500.tap | ebb255dee98b921b32d0c9d4858e79e9 | the file to process: the 128K [a] tape listed for Pang in docs/TOP500.md |
+## batman_the_movie - `batman_the_movie/` (files the toolkit record names, added 2026-12-23; games/batman_the_movie.md; a person's recording; bleughb/nexclash #814)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_movie.z80 | 0226a0dddaa5193ec670dea18ef6d1a1 | record input: the recording's start state, at the menu |
+| Batman - The Movie (1989)(Ocean)(128K).z80 | 74d842ce22966e2ed66084c99c65ab51 | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
