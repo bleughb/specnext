@@ -2827,6 +2827,12 @@ The record's recording is not added here: recordings stay out of this public rep
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
 
+## thrust - `thrust/` (files the toolkit record names, added 2026-12-23; games/thrust.md; a person's recording; bleughb/nexclash #803)
+
+| File | MD5 | What |
+|---|---|---|
+| thrust.z80 | 54335a1e131a4b2d4e7b391b8b9420a3 | record input: the recording's own start snapshot |
+| thrust_top500.z80 | 1c6cef741d9ba59bca6d1bb9c850b42f | the file to process: the snapshot listed for Thrust in docs/TOP500.md |
 
 ## Fantastic Voyage (128K snapshot) - `fantastic_voyage/` (games/fantastic_voyage.md; beta)
 
