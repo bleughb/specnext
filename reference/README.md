@@ -2938,3 +2938,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## carlos_sainz - `carlos_sainz/` (files the toolkit record names, added 2026-12-23; games/carlos_sainz.md; a person's recording; bleughb/nexclash #827)
+
+| File | MD5 | What |
+|---|---|---|
+| carlos_sainz.z80 | 2f4da0f8dc794e188a9e08352b263c73 | record input: the 48K start state, on the main menu |
+| Carlos Sainz - Campeonato del Mundo de Rallies (1990)(Zigurat)(48K-128K)(ES).tzx | 186c1f4f10f8e9eebde22892e759198c | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
