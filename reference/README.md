@@ -2581,6 +2581,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## sir_fred - `sir_fred/` (files the toolkit record names, added 2026-12-21; games/sir_fred.md; a person's recording; bleughb/nexclash #716)
+
+| File | MD5 | What |
+|---|---|---|
+| sir_fred.z80 | 91ae51b66ca148a1312b72d75bbabdf0 | record input: the recording's own starting snapshot |
 ## pogo - `pogo/` (files the toolkit record names, added 2026-12-22; games/pogo.md; a person's recording; bleughb/nexclash #728)
 
 | File | MD5 | What |
@@ -2909,6 +2914,18 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## city_connection - `city_connection/` (files the toolkit record names, added 2026-12-23; games/city_connection.md; a person's recording; bleughb/nexclash #817)
+
+| File | MD5 | What |
+|---|---|---|
+| city_connection.z80 | 0d1740a833bfc87c7b992c9ca4142f5c | record input: the recording's own start snapshot (the title) |
+| City Connection (1988)(Lemos, Manuel)(PT)(en).z80 | 417572f4ecf7dabccbfcca4d67362c59 | the file to process: the snapshot listed for City Connection in docs/TOP500.md |
+## pang - `pang/` (files the toolkit record names, added 2026-12-24; games/pang.md; a person's recording; bleughb/nexclash #815)
+
+| File | MD5 | What |
+|---|---|---|
+| pang.z80 | 8f54703ce4a8adaad197f8f20f2548e2 | record input: the recording's own start snapshot |
+| pang_top500.tap | ebb255dee98b921b32d0c9d4858e79e9 | the file to process: the 128K [a] tape listed for Pang in docs/TOP500.md |
 ## batman_the_movie - `batman_the_movie/` (files the toolkit record names, added 2026-12-23; games/batman_the_movie.md; a person's recording; bleughb/nexclash #814)
 
 | File | MD5 | What |
@@ -2923,5 +2940,17 @@ The record's recording is not added here: recordings stay out of this public rep
 | File | MD5 | What |
 |---|---|---|
 | hobgoblin.z80 | 6c25ff513c42049e9c492131562d6a3e | record input and the file to process: Hobgoblin (1991)(Atlantis), at the title page (128K snapshot) |
+## fist_ii_the_legend_continues - `fist_ii_the_legend_continues/` (files the toolkit record names, added 2026-12-24; games/fist_ii_the_legend_continues.md; a person's recording; bleughb/nexclash #826)
+
+| File | MD5 | What |
+|---|---|---|
+| fist_ii_the_legend_continues.z80 | 598b8f949575615ab46a2ec7fbd78f2d | record input: the recording's own start snapshot |
+| fist_ii_the_legend_continues_top500.z80 | 7cd0cb83746a40d3ab0d4a0111fb4c42 | the file to process: the snapshot listed for Fist II in docs/TOP500.md |
+## gyroscope - `gyroscope/` (files the toolkit record names, added 2026-12-24; games/gyroscope.md; a person's recording; bleughb/nexclash #824)
+
+| File | MD5 | What |
+|---|---|---|
+| gyroscope.z80 | 24eb18f42181174dc36d4d04b51df5d4 | record input: the recording's own start snapshot (128K, at the menu) |
+| Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
