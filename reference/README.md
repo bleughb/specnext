@@ -2949,3 +2949,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gyroscope (1985)(Melbourne House).z80 | 28b09c6801f1bc1970d1e5d3c31d158a | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## venturama - `venturama/` (files the toolkit record names, added 2026-12-23; games/venturama.md; a person's recording; bleughb/nexclash #830)
+
+| File | MD5 | What |
+|---|---|---|
+| venturama.z80 | 61996c3065a6242b8ce43525fbd361f9 | record input: the recording's own start snapshot (the title) |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
