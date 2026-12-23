@@ -2581,6 +2581,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## pogo - `pogo/` (files the toolkit record names, added 2026-12-22; games/pogo.md; a person's recording; bleughb/nexclash #728)
+
+| File | MD5 | What |
+|---|---|---|
+| pogo.z80 | 4591ddcb067f5e7c23693dc1c502ecfb | record input: the recording's own starting snapshot, as given to the runner |
+| pogo_top500.z80 | bdecc30205aa783e0b1c15230db9aa85 | the file to process: the 48K snapshot listed for Pogo in docs/TOP500.md |
 ## hudson_hawk - `hudson_hawk/` (files the toolkit record names, added 2026-12-22; games/hudson_hawk.md; a person's recording; bleughb/nexclash #726)
 
 | File | MD5 | What |
