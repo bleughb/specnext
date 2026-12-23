@@ -2565,6 +2565,14 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## mercenary - `mercenary/` (files the toolkit record names, added 2026-12-21; games/mercenary.md; a person's recording; bleughb/nexclash #707)
+
+| File | MD5 | What |
+|---|---|---|
+| mercenary.z80 | f9edeeac6bbe7f3f3120aafe1c4287ed | record input: the recording's own starting snapshot, as given to the runner |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## mikie - `mikie/` (files the toolkit record names, added 2026-12-21; games/mikie.md; a person's recording; bleughb/nexclash #709)
 
 | File | MD5 | What |
@@ -2579,12 +2587,32 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | hudson_hawk.z80 | 89aa30f2824f9f5c54e75ac87c2d8d0d | record input: the recording's own starting snapshot, as given to the runner |
 | hudson_hawk_top500.z80 | 9e8cfbae767c30164536a4bb82548ab1 | the file to process: the 128K snapshot listed for Hudson Hawk in docs/TOP500.md |
+## terramex - `terramex/` (files the toolkit record names, added 2026-12-22; games/terramex.md; a person's recording; bleughb/nexclash #724)
+
+| File | MD5 | What |
+|---|---|---|
+| terramex.z80 | 24df469c9de54d9e0d8c9a7f0a4be062 | record input: the recording's own start snapshot, as given to the runner |
+## terra_cresta - `terra_cresta/` (files the toolkit record names, added 2026-12-22; games/terra_cresta.md; a person's recording; bleughb/nexclash #734)
+
+| File | MD5 | What |
+|---|---|---|
+| terra_cresta.z80 | 4f8a2f026db9aed1c192bc5eff1a9531 | record input: the recording's own starting snapshot, as given to the runner |
+| terra_cresta_top500.z80 | 994ff69fd1c8d2b41d756d9249669ced | the file to process: the 128K snapshot listed for Terra Cresta in docs/TOP500.md |
 ## preliminary_monty - `preliminary_monty/` (files the toolkit record names, added 2026-12-22; games/preliminary_monty.md; a person's recording; bleughb/nexclash #733)
 
 | File | MD5 | What |
 |---|---|---|
 | preliminary_monty.z80 | ecf020548a34856a5a627885a73e8cbd | record input: the recording's own starting snapshot, as given to the runner |
 | preliminary_monty_top500.tap | 92814051271e5635acca284c5c814d4a | the file to process: the 128K tape listed for Preliminary Monty in docs/TOP500.md |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## marauder - `marauder/` (files the toolkit record names, added 2026-12-23; games/marauder.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| marauder.z80 | 758b6aee4ac65d214fa44939c506e8b1 | record input and the file to process: Battlecar Marauder (1988)(Hewson Consultants)(128K), the loader at its PAUSE |
+| marauder_start.z80 | 3fd984a29028960547df250a8f32bd0d | the start snapshot the build is made from: the file above run on to 0xFC0F by the engine's start_state() |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
@@ -2614,6 +2642,18 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording (played by the machine) is not added here. It is kept locally by the maintainer.
 
+## trashman - `trashman/` (files the toolkit record names, added 2026-12-23; games/trashman.md; a person's recording; bleughb/nexclash #790)
+
+| File | MD5 | What |
+|---|---|---|
+| trashman.z80 | 26132646c91db7ac60a3c9d7003498da | record input: the recording's own start snapshot, as given to the runner |
+| trashman_top500.z80 | 88aa5d217d0a099bcdcff6d0c05fb8f1 | the file to process: the snapshot listed for Trashman in docs/TOP500.md |
+## dustin - `dustin/` (files the toolkit record names, added 2026-12-23; games/dustin.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| dustin.z80 | 99d8cf044b5daa91704de16917d0773b | record input: the recording's own starting snapshot, as given to the runner |
+| dustin_1987_dinamic.z80 | 26b652ac017f8c25e481ae10edc3d70b | the file to process: Dustin (1987)(Dinamic)(ES)(en) |
 ## turmoil - `turmoil/` (files the toolkit record names, added 2026-12-23; games/turmoil.md; a person's recording; bleughb/nexclash #791)
 
 | File | MD5 | What |
@@ -2771,6 +2811,15 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | who_dares_wins_ii | who_dares_wins_ii.z80 | 267d194b9d36f01b1e19ce05da21e4fe | who_dares_wins_ii |
 | yie_ar_kung_fu | Yie Ar Kung-Fu (1985)(Imagine)(128K)[a].z80 | 241926b4526de5b6bfdab747a001b71e | yie_ar_kung_fu_ed241926 |
 
+## mad_mix_game - `mad_mix_game/` (files the toolkit record names, added 2026-12-23; games/mad_mix_game.md; a person's recording; bleughb/nexclash #796)
+
+| File | MD5 | What |
+|---|---|---|
+| mad_mix_game.z80 | d67e371de0b2d25aeb775fcc6ab54ed1 | record input: the recording's own start state, at the title menu |
+| Mad Mix Game (1988)(Topo Soft)(ES).tzx | 842193c6b4706b9d2505742e54150390 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
 ## quadrax - `quadrax/` (files the toolkit record names, added 2026-12-23; games/quadrax.md; a person's recording; bleughb/nexclash #795)
 
 | File | MD5 | What |
@@ -2778,3 +2827,64 @@ byte-identical (MD5) to the record. Recordings the records cite are not added: t
 | quadrax.z80 | 8cbc78f0b8c92f7916f0c6287f295e52 | record input and the file to process: the 48K snapshot listed for Quadrax in docs/TOP500.md, at the title menu |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## zombie_calavera_prologue - `zombie_calavera_prologue/` (files the toolkit record names, added 2026-12-23; games/zombie_calavera_prologue.md; a person's recording; bleughb/nexclash #799)
+
+| File | MD5 | What |
+|---|---|---|
+| zombie_calavera_prologue.z80 | 57e45ce79cfe07152c98c9a62a91cb72 | record input: the start state the record builds from |
+| Zombie Calavera Prologue (2010)(Ubhres Productions)(ES)(en).tzx | c89c7eee30ef5a0ba78300e502dac231 | the file to process |
+## bounder - `bounder/` (files the toolkit record names, added 2026-12-23; games/bounder.md; a person's recording; bleughb/nexclash #797)
+
+| File | MD5 | What |
+|---|---|---|
+| bounder.z80 | baa6d4355f29343d4943a2612e35b877 | record input: the tape below, loaded, at the title |
+| Bounder (1986)(Gremlin Graphics)[a].tzx | 8dd842aa780c97f66a94d158fda567b6 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+
+## laser_squad - `laser_squad/` (files the toolkit record names, added 2026-12-23; games/laser_squad.md; a person's recording; bleughb/nexclash #806)
+
+| File | MD5 | What |
+|---|---|---|
+| laser_squad.z80 | 02c7dc2326bc66ff3400516b5fa35971 | record input and the file to process: the publisher's tape (Laser Squad (1988)(Target Games).tap, MD5 b7816966412edb08b1dc3a5f086cb7cb) loaded on a 128K with scenario 2 chosen, at the controls menu |
+## la_corona_encantada - `la_corona_encantada/` (files the toolkit record names, added 2026-12-23; games/la_corona_encantada.md; a person's recording; bleughb/nexclash #804)
+
+| File | MD5 | What |
+|---|---|---|
+| la_corona_encantada.z80 | 85e97d9f6f675c0304311098866cede4 | record input: the file to process loaded in the simulator, at the state the tape leaves |
+| la_corona_encantada.tzx | d699fd62aa960e518f97611d0b5cf851 | the file to process: the tape listed for La Corona Encantada (48K-128K, Spanish and English) |
+## thrust - `thrust/` (files the toolkit record names, added 2026-12-23; games/thrust.md; a person's recording; bleughb/nexclash #803)
+
+| File | MD5 | What |
+|---|---|---|
+| thrust.z80 | 54335a1e131a4b2d4e7b391b8b9420a3 | record input: the recording's own start snapshot |
+| thrust_top500.z80 | 1c6cef741d9ba59bca6d1bb9c850b42f | the file to process: the snapshot listed for Thrust in docs/TOP500.md |
+
+## Fantastic Voyage (128K snapshot) - `fantastic_voyage/` (games/fantastic_voyage.md; beta)
+
+| File | MD5 | What |
+|---|---|---|
+| fantastic_voyage.z80 | f8cb45c3c3eb74f38ab322272007e304 | start state of the recording, at the menu; the record builds from it |
+| Fantastic Voyage (1984)(Quicksilva).z80 | 7281f900314c1bc45eed6ee7586e5ce3 | the file to process: a 48K snapshot of the same code at another moment |
+
+The recording (fantastic_voyage.rzx, 5046a14d03471c6d255f8061355fc90a, 108,048 frames) stays local.
+## batman_the_caped_crusader - `batman_the_caped_crusader/` (files the toolkit record names, added 2026-12-23; games/batman_the_caped_crusader.md; a person's recording; bleughb/nexclash #800)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_caped_crusader.z80 | 8cc5339d70a3f1ff6daec4810a46ac98 | record input: the 128K start state, on a card before the menu |
+| Batman - The Caped Crusader - A Fete Worse than Death (1988)(Ocean).tap | 8be51d8ece04f9c5d9c2afcc006ddaec | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## pippo - `pippo/` (files the toolkit record names, added 2026-12-23; games/pippo.md; a person's recording; bleughb/nexclash #809)
+
+| File | MD5 | What |
+|---|---|---|
+| pippo.z80 | ee60fc5434ac6c07efa815152f69ae0a | record input: the recording's own state at frame 300, when the game has decoded itself (title picture, waiting for a key) |
+| pippo_1986_mastertronic.tzx | 9bc82fc9fdfc38869331997639b9158d | the file to process: Pippo (1986)(Mastertronic); `python nexclash.py load` makes a start state from it that the build accepts |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
