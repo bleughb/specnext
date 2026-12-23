@@ -2830,3 +2830,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | Fantastic Voyage (1984)(Quicksilva).z80 | 7281f900314c1bc45eed6ee7586e5ce3 | the file to process: a 48K snapshot of the same code at another moment |
 
 The recording (fantastic_voyage.rzx, 5046a14d03471c6d255f8061355fc90a, 108,048 frames) stays local.
+## batman_the_caped_crusader - `batman_the_caped_crusader/` (files the toolkit record names, added 2026-12-23; games/batman_the_caped_crusader.md; a person's recording; bleughb/nexclash #800)
+
+| File | MD5 | What |
+|---|---|---|
+| batman_the_caped_crusader.z80 | 8cc5339d70a3f1ff6daec4810a46ac98 | record input: the 128K start state, on a card before the menu |
+| Batman - The Caped Crusader - A Fete Worse than Death (1988)(Ocean).tap | 8be51d8ece04f9c5d9c2afcc006ddaec | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
