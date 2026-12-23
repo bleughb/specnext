@@ -2820,3 +2820,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+
+## laser_squad - `laser_squad/` (files the toolkit record names, added 2026-12-23; games/laser_squad.md; a person's recording; bleughb/nexclash #806)
+
+| File | MD5 | What |
+|---|---|---|
+| laser_squad.z80 | 02c7dc2326bc66ff3400516b5fa35971 | record input and the file to process: the publisher's tape (Laser Squad (1988)(Target Games).tap, MD5 b7816966412edb08b1dc3a5f086cb7cb) loaded on a 128K with scenario 2 chosen, at the controls menu |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
