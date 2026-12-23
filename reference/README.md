@@ -2889,6 +2889,12 @@ The record's recording is not added here: recordings stay out of this public rep
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
 
+## strike_force_cobra - `strike_force_cobra/` (files the toolkit record names, added 2026-12-23; games/strike_force_cobra.md; a person's recording; bleughb/nexclash #811)
+
+| File | MD5 | What |
+|---|---|---|
+| strike_force_cobra.z80 | ae2cf2759996facce78239347b044951 | record input: the recording's own start snapshot (the team-select screen) |
+| strike_force_cobra_top500.z80 | cbc417dc4bbda16df2d37deecd678daa | the file to process: the snapshot listed for Strike Force Cobra in docs/TOP500.md |
 ## tir_na_nog - `tir_na_nog/` (files the toolkit record names, added 2026-12-23; games/tir_na_nog.md; a person's recording; bleughb/nexclash #810)
 
 | File | MD5 | What |
