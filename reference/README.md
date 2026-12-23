@@ -2935,6 +2935,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## hobgoblin - `hobgoblin/` (files the toolkit record names, added 2026-12-24; games/hobgoblin.md; a person's recording; bleughb/nexclash #819)
+
+| File | MD5 | What |
+|---|---|---|
+| hobgoblin.z80 | 6c25ff513c42049e9c492131562d6a3e | record input and the file to process: Hobgoblin (1991)(Atlantis), at the title page (128K snapshot) |
 ## fist_ii_the_legend_continues - `fist_ii_the_legend_continues/` (files the toolkit record names, added 2026-12-24; games/fist_ii_the_legend_continues.md; a person's recording; bleughb/nexclash #826)
 
 | File | MD5 | What |
