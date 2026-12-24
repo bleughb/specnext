@@ -3037,3 +3037,12 @@ Side B (part 2 of the game) is another load and not covered. The record's record
 | impossaball.z80 | c4136ea5e3a5c49f2854469fed6eec9d | record input: the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+
+## through_the_trap_door - `through_the_trap_door/` (files the toolkit record names, added 2026-12-24; games/through_the_trap_door.md; a person's recording; bleughb/nexclash #842)
+
+| File | MD5 | What |
+|---|---|---|
+| through_the_trap_door.z80 | 631e6546eb65366b2f2e514d1982732e | record input: the recording's own start snapshot (the menu) |
+| through_the_trap_door_top500.z80 | da98f4e6f9b1c48aff52187f1a10d966 | the file to process: the snapshot listed for this game in docs/TOP500.md, the same moment saved inside the ROM's interrupt routine |
+
+The record's recording (MD5 33240064eb8bdfb332b9f3554dfd347c) is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
