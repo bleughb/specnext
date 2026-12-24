@@ -2961,6 +2961,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## samurai_warrior - `samurai_warrior/` (files the toolkit record names, added 2026-12-24; games/samurai_warrior.md; a person's recording; bleughb/nexclash #832)
+
+| File | MD5 | What |
+|---|---|---|
+| samurai_warrior.z80 | 7361da94347c84bb24d30038efa16661 | record input: 48K, at the control menu (the recording's start) |
+| Samurai Warrior - The Battles of... Usagi Yojimbo (1988)(Firebird)[aka Battle of... Usagi Yojimbo, The].z80 | 2584e219d07c6d3846008ecfe101a84e | the file to process |
 ## carlos_sainz - `carlos_sainz/` (files the toolkit record names, added 2026-12-23; games/carlos_sainz.md; a person's recording; bleughb/nexclash #827)
 
 | File | MD5 | What |
