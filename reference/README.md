@@ -2961,6 +2961,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## spindizzy - `spindizzy/` (files the toolkit record names, added 2026-12-24; games/spindizzy.md; a person's recording; bleughb/nexclash #835)
+
+| File | MD5 | What |
+|---|---|---|
+| spindizzy.z80 | b6365bb39ca28b8cc8de5e05102fef1d | record input and the file to process: Spindizzy (1986)(Electric Dreams), 48K snapshot, waiting for a key at the loading picture |
 ## samurai_warrior - `samurai_warrior/` (files the toolkit record names, added 2026-12-24; games/samurai_warrior.md; a person's recording; bleughb/nexclash #832)
 
 | File | MD5 | What |
