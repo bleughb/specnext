@@ -2935,6 +2935,24 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## hop_n_chop - `hop_n_chop/` (files the toolkit record names, added 2026-12-24; games/hop_n_chop.md; a recording played by a program; bleughb/nexclash #818)
+
+| File | MD5 | What |
+|---|---|---|
+| hop_n_chop.z80 | fadf1b11d2d042cef3e6516db0311efa | record input: the start snapshot (48K, at the instructions menu) |
+| Hop 'n' Chop v1 (1995)(Redwood Designs)(48K-128K).tzx | 199e33825597d06cf986c1be4cc08dcf | the file to process |
+## video_pool - `video_pool/` (files the toolkit record names, added 2026-12-23; games/video_pool.md; a person's recording; bleughb/nexclash #822)
+
+| File | MD5 | What |
+|---|---|---|
+| video_pool.z80 | 177d1df167c04d613866176c5f6ed51d | record input and the file to process |
+## underground - `underground/` (files the toolkit record names, added 2026-12-24; games/underground.md; recordings played by a program; bleughb/nexclash #823)
+
+| File | MD5 | What |
+|---|---|---|
+| underground.z80 | abba3a3e9ecbd3768b52ea534ae42c16 | record input: the start snapshot, also the file to process |
+
+The record's recordings are not added here: recordings stay out of this public repository (owner, 2026-12-19). They are kept locally by the maintainer.
 ## pinball - `pinball/` (files the toolkit record names, added 2026-12-24; games/pinball.md; a person's recording; bleughb/nexclash #821)
 
 | File | MD5 | What |
@@ -2961,6 +2979,23 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## zorro - `zorro/` (files the toolkit record names, added 2026-12-24; games/zorro.md; a person's recording; bleughb/nexclash #833)
+
+| File | MD5 | What |
+|---|---|---|
+| zorro.z80 | 55dee0215529af326a5b2958e472c702 | record input: the recording's own start snapshot |
+| zorro_top500.z80 | 6b5eb221aec4db358b3c053052e59303 | the file to process: the file listed for Zorro in docs/TOP500.md |
+## elevator_action - `elevator_action/` (files the toolkit record names, added 2026-12-24; games/elevator_action.md; a person's recording; bleughb/nexclash #838)
+
+| File | MD5 | What |
+|---|---|---|
+| elevator_action.z80 | 25429f2ac0271853a6d2407439c5b7c2 | record input: the recording's own start snapshot |
+| elevator_action_top500.tap | 5298a71d27258ae812dba892c42d1fb0 | the file to process: the 48K-128K [a] tape (the 128K snapshot listed in docs/TOP500.md is another edition; the recording runs this one) |
+## spindizzy - `spindizzy/` (files the toolkit record names, added 2026-12-24; games/spindizzy.md; a person's recording; bleughb/nexclash #835)
+
+| File | MD5 | What |
+|---|---|---|
+| spindizzy.z80 | b6365bb39ca28b8cc8de5e05102fef1d | record input and the file to process: Spindizzy (1986)(Electric Dreams), 48K snapshot, waiting for a key at the loading picture |
 ## samurai_warrior - `samurai_warrior/` (files the toolkit record names, added 2026-12-24; games/samurai_warrior.md; a person's recording; bleughb/nexclash #832)
 
 | File | MD5 | What |
