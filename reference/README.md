@@ -2581,6 +2581,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## sir_fred - `sir_fred/` (files the toolkit record names, added 2026-12-21; games/sir_fred.md; a person's recording; bleughb/nexclash #716)
+
+| File | MD5 | What |
+|---|---|---|
+| sir_fred.z80 | 91ae51b66ca148a1312b72d75bbabdf0 | record input: the recording's own starting snapshot |
 ## pogo - `pogo/` (files the toolkit record names, added 2026-12-22; games/pogo.md; a person's recording; bleughb/nexclash #728)
 
 | File | MD5 | What |
@@ -2930,6 +2935,23 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## pinball - `pinball/` (files the toolkit record names, added 2026-12-24; games/pinball.md; a person's recording; bleughb/nexclash #821)
+
+| File | MD5 | What |
+|---|---|---|
+| pinball.z80 | 3e761ca21baea679bd36287d88139713 | record input: Pinball Wizard (1983)(CP Software), 16K, during the title tune (the recording's own start snapshot) |
+| Pinball Wizard (1983)(CP)(16K)[re-release].tzx | c3336725e4358e0d8559582178a29fa5 | the file to process (50 of its 54 chunks are in the recording's start memory) |
+## hobgoblin - `hobgoblin/` (files the toolkit record names, added 2026-12-24; games/hobgoblin.md; a person's recording; bleughb/nexclash #819)
+
+| File | MD5 | What |
+|---|---|---|
+| hobgoblin.z80 | 6c25ff513c42049e9c492131562d6a3e | record input and the file to process: Hobgoblin (1991)(Atlantis), at the title page (128K snapshot) |
+## fist_ii_the_legend_continues - `fist_ii_the_legend_continues/` (files the toolkit record names, added 2026-12-24; games/fist_ii_the_legend_continues.md; a person's recording; bleughb/nexclash #826)
+
+| File | MD5 | What |
+|---|---|---|
+| fist_ii_the_legend_continues.z80 | 598b8f949575615ab46a2ec7fbd78f2d | record input: the recording's own start snapshot |
+| fist_ii_the_legend_continues_top500.z80 | 7cd0cb83746a40d3ab0d4a0111fb4c42 | the file to process: the snapshot listed for Fist II in docs/TOP500.md |
 ## gyroscope - `gyroscope/` (files the toolkit record names, added 2026-12-24; games/gyroscope.md; a person's recording; bleughb/nexclash #824)
 
 | File | MD5 | What |
@@ -2945,5 +2967,32 @@ The record's recording is not added here: recordings stay out of this public rep
 |---|---|---|
 | carlos_sainz.z80 | 2f4da0f8dc794e188a9e08352b263c73 | record input: the 48K start state, on the main menu |
 | Carlos Sainz - Campeonato del Mundo de Rallies (1990)(Zigurat)(48K-128K)(ES).tzx | 186c1f4f10f8e9eebde22892e759198c | the file to process |
+## navy_moves - `navy_moves/` (files the toolkit record names, added 2026-12-24; games/navy_moves.md; a person's recording; bleughb/nexclash #839)
+
+| File | MD5 | What |
+|---|---|---|
+| navy_moves.z80 | d41ea35f410b311e941c02f45739a440 | record input and the file to process: side A of the listed tape (tape MD5 c7eb0139911186f0242ccb926cda6b66), loaded, waiting at the menu |
+
+Side B (part 2 of the game) is another load and not covered. The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## avenger - `avenger/` (files the toolkit record names, added 2026-12-24; games/avenger.md; a person's recording; bleughb/nexclash #834)
+
+| File | MD5 | What |
+|---|---|---|
+| avenger.z80 | f145436ad407285e41ee9708ef4ac510 | record input and the file to process: Avenger (1986)(Gremlin Graphics)[aka Way of the Tiger 2], at the menu (48K snapshot) |
+## contact_sam_cruise - `contact_sam_cruise/` (file the toolkit record names, added 2026-12-23; games/contact_sam_cruise.md; a person's recording; bleughb/nexclash #828)
+
+| File | MD5 | What |
+|---|---|---|
+| contact_sam_cruise.z80 | 1acff194a20e83c8fae4432dacf57743 | record input and the file to process: the snapshot listed for Contact Sam Cruise in docs/TOP500.md |
+## venturama - `venturama/` (files the toolkit record names, added 2026-12-23; games/venturama.md; a person's recording; bleughb/nexclash #830)
+
+| File | MD5 | What |
+|---|---|---|
+| venturama.z80 | 61996c3065a6242b8ce43525fbd361f9 | record input: the recording's own start snapshot (the title) |
+## impossaball - `impossaball/` (files the toolkit record names, added 2026-12-24; games/impossaball.md; a person's recording; bleughb/nexclash #837)
+
+| File | MD5 | What |
+|---|---|---|
+| impossaball.z80 | c4136ea5e3a5c49f2854469fed6eec9d | record input: the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
