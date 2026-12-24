@@ -3038,6 +3038,13 @@ Side B (part 2 of the game) is another load and not covered. The record's record
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## phantomas - `phantomas/` (files the toolkit record names, added 2026-12-24; games/phantomas.md; a person's recording; bleughb/nexclash #841)
+
+| File | MD5 | What |
+|---|---|---|
+| phantomas.z80 | 0d8fdbddccbaaee55f6301bb98e2ed6e | record input: the file to process (English edition); the recording is of the Spanish edition and starts from its own snapshot |
+
+The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 ## through_the_trap_door - `through_the_trap_door/` (files the toolkit record names, added 2026-12-24; games/through_the_trap_door.md; a person's recording; bleughb/nexclash #842)
 
 | File | MD5 | What |
