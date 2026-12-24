@@ -2935,6 +2935,12 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## hop_n_chop - `hop_n_chop/` (files the toolkit record names, added 2026-12-24; games/hop_n_chop.md; a recording played by a program; bleughb/nexclash #818)
+
+| File | MD5 | What |
+|---|---|---|
+| hop_n_chop.z80 | fadf1b11d2d042cef3e6516db0311efa | record input: the start snapshot (48K, at the instructions menu) |
+| Hop 'n' Chop v1 (1995)(Redwood Designs)(48K-128K).tzx | 199e33825597d06cf986c1be4cc08dcf | the file to process |
 ## video_pool - `video_pool/` (files the toolkit record names, added 2026-12-23; games/video_pool.md; a person's recording; bleughb/nexclash #822)
 
 | File | MD5 | What |
@@ -3039,3 +3045,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | phantomas.z80 | 0d8fdbddccbaaee55f6301bb98e2ed6e | record input: the file to process (English edition); the recording is of the Spanish edition and starts from its own snapshot |
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
+## through_the_trap_door - `through_the_trap_door/` (files the toolkit record names, added 2026-12-24; games/through_the_trap_door.md; a person's recording; bleughb/nexclash #842)
+
+| File | MD5 | What |
+|---|---|---|
+| through_the_trap_door.z80 | 631e6546eb65366b2f2e514d1982732e | record input: the recording's own start snapshot (the menu) |
+| through_the_trap_door_top500.z80 | da98f4e6f9b1c48aff52187f1a10d966 | the file to process: the snapshot listed for this game in docs/TOP500.md, the same moment saved inside the ROM's interrupt routine |
+
+The record's recording (MD5 33240064eb8bdfb332b9f3554dfd347c) is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
