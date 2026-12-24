@@ -2935,6 +2935,11 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository (owner, 2026-12-19). It is kept locally by the maintainer.
 
+## video_pool - `video_pool/` (files the toolkit record names, added 2026-12-23; games/video_pool.md; a person's recording; bleughb/nexclash #822)
+
+| File | MD5 | What |
+|---|---|---|
+| video_pool.z80 | 177d1df167c04d613866176c5f6ed51d | record input and the file to process |
 ## underground - `underground/` (files the toolkit record names, added 2026-12-24; games/underground.md; recordings played by a program; bleughb/nexclash #823)
 
 | File | MD5 | What |
