@@ -3089,3 +3089,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | swiv_areas34.tap | dbc69dc97ac8b1437aee89c831ca4530 | the game's own data of areas 3 and 4, which the original loads from tape |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## rod_land - `rod_land/` (files the toolkit record names, added 2026-12-27; games/rod_land.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| rod_land.z80 | 68852c310431cbe73873e1a823c7d5c0 | the recording's own start snapshot (at the menu), 128K |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
