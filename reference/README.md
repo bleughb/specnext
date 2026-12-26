@@ -3075,3 +3075,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | bobby_bearing.z80 | 9795f4987077ac8651f59fb7a6afaa0c | the recording's own start state (128K locked in 48K mode) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## sai_combat - `sai_combat/` (files the toolkit record names, added 2026-12-27; games/sai_combat.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| sai_combat.z80 | bb0f8df09099c11a97ba48600894e1a1 | the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
