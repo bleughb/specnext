@@ -3053,3 +3053,39 @@ The record's recording is not added here: recordings stay out of this public rep
 | through_the_trap_door_top500.z80 | da98f4e6f9b1c48aff52187f1a10d966 | the file to process: the snapshot listed for this game in docs/TOP500.md, the same moment saved inside the ROM's interrupt routine |
 
 The record's recording (MD5 33240064eb8bdfb332b9f3554dfd347c) is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## paperboy - `paperboy/` (files the toolkit record names, added 2026-12-27; games/paperboy.md; a person's recording; bleughb/nexclash #908)
+
+| File | MD5 | What |
+|---|---|---|
+| paperboy.z80 | ca9de7e4e7513c8b3453bfa9066ebfa3 | record input: the start snapshot |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## the_rocky_horror_show - `the_rocky_horror_show/` (files the toolkit record names, added 2026-12-27; games/the_rocky_horror_show.md; a person's recording; bleughb/nexclash #913)
+
+| File | MD5 | What |
+|---|---|---|
+| the_rocky_horror_show.z80 | b933e67666f06347f91f2a70bf70147b | record input: the start snapshot (128K edition) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## turbo_the_tortoise - `turbo_the_tortoise/` (files the toolkit record names, added 2026-12-27; games/turbo_the_tortoise.md; a person's recording; bleughb/nexclash #914)
+
+| File | MD5 | What |
+|---|---|---|
+| turbo_the_tortoise.z80 | c38da87540ccb046e07e40fa9a1a2db7 | record input: the start snapshot (128K) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## frank_n_stein_re_booted - `frank_n_stein_re_booted/` (files the toolkit record names, added 2026-12-27; games/frank_n_stein_re_booted.md; a machine-played recording; bleughb/nexclash #916)
+
+| File | MD5 | What |
+|---|---|---|
+| frank_n_stein_re_booted.z80 | 9feaf81f5a5b5a6544e137072dae17f6 | record input: the start snapshot |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## swiv - `swiv/` (files the toolkit record names, added 2026-12-27; games/swiv.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| swiv.z80 | a7f1f17584ea055f36e2bf030e760fa2 | record input: the start snapshot (128K) |
+| swiv_areas34.tap | dbc69dc97ac8b1437aee89c831ca4530 | the game's own data of areas 3 and 4, which the original loads from tape |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
