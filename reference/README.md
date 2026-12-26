@@ -3082,3 +3082,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | sai_combat.z80 | bb0f8df09099c11a97ba48600894e1a1 | the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## oddi_the_viking - `oddi_the_viking/` (files the toolkit record names, added 2026-12-27; games/oddi_the_viking.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| oddi_the_viking.z80 | d8179d2eeebdfaf5757e953b80c74e61 | 128K snapshot, during the loader; the start file |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
