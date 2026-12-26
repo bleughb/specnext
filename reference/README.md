@@ -3068,3 +3068,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | h_a_t_e_1989_gremlin_graphics.z80 | 037a7d45373d0dac4573af1ba016af14 | the file to process (a snapshot at the menu), 48K |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## bobby_bearing - `bobby_bearing/` (files the toolkit record names, added 2026-12-27; games/bobby_bearing.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| bobby_bearing.z80 | 9795f4987077ac8651f59fb7a6afaa0c | the recording's own start state (128K locked in 48K mode) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
