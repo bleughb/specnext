@@ -113,14 +113,12 @@ NEX, continuous-game proof, full verification or stamp is claimed. Checksums: bu
 | commando.nex | a206f950c12f58a8e7f26b366f5a2480 | plain conversion (starts in the front end) |
 | commando_sprites.nex | d601385ee4aeb7f3d7c0771bdc27df6b | modified game (solid sprites with yellow body, solid objects by the walk-box depth rule, scenery restore, pattern cache) |
 
-## Everyone's a Wally - `everyones_a_wally/` (games/everyones_a_wally.md; FROZEN 2026-10-14, superseded by everyones_a_wally_updated; hardware: boots and runs)
+## Everyone's a Wally - `everyones_a_wally/` (inputs of everyones_a_wally_updated; the first version's builds were removed 2026-12-27)
 
 | File | MD5 | What |
 |---|---|---|
 | Everyone's A Wally.tzx | 538ad0852363e32bc75cfbc7debbf702 | tape image |
-| wally.nex | 2e615b3e7ae995e6d6a6ed9e3f586d4d | plain conversion |
 | wally.z80 | a9eeb555a327e5794b0ba19bc80dccf0 | snapshot |
-| wally_sprites.nex | f7605489c3af55b8e8c6a580c1c26150 | modified game (sprites) |
 | wallyrzx.rzx | 72c7d1f6c99407bc21d892d423e89964 | recording (RZX) |
 
 ## Everyone's a Wally, updated - `everyones_a_wally_updated/` (games/everyones_a_wally_updated.md; hardware: untested)
@@ -137,18 +135,14 @@ input paths point there), not copied.
 | everyones_a_wally_updated_REFERENCE_ALL_SPRITES.png | - | every figure whole, as the build colours it (not read back) |
 | everyones_a_wally_updated_preview.png | - | 8 shots, 2x: the original (left) and the build (clean ULA + the Layer 2 figures the model draws) |
 
-## Rainbow Islands (128K) - `rainbow_islands/` (games/rainbow_islands.md; EXCLUDED from automatic selftest checks; hardware: cf017271 / diag c16751b0 untested (2026-10-19: no rainbow border, collectable insides); c5e1823d "seems better")
+## Rainbow Islands (128K) - `rainbow_islands/` (inputs of rainbow_z80n; the first version's builds were removed 2026-12-27)
 
-DEPRECATED (2026-10-21): superseded by `rainbow_z80n/` (below); these files stay as they are, and the
-inputs here are also rainbow_z80n's inputs.
+Superseded by `rainbow_z80n/` (below), whose record names the inputs here.
 
 | File | MD5 | What |
 |---|---|---|
-| rainbow.nex | 7ac543fb51c7a3c4137778eeb3cdc175 | plain conversion |
 | rainbow.rzx | 55046d1893bba0a4faf314ecd3a9638b | recording (RZX) |
 | rainbow.z80 | 4c98b980b1726af545fccc99665ef29b | snapshot |
-| rainbow_sprites.nex | cf017271dfc01bdd0c7cf2f599b03628 | modified game (sprites; no rainbow border, collectable insides black / white, thrown rainbow without outline) |
-| rainbow_sprites_diag.nex | c16751b0255ee3d83a4e342bf9a8c411 | diagnostic build (border: blue = deferred commit, red = tile built, yellow = overrun, magenta = overrun flag unreliable) |
 | rainbownew.rzx | 47bb2b163a947724c343a2bc1b039458 | recording (RZX) |
 | leebee/rainbowislands_LeeBee.rzx | 92bbaa0a24102b3e5169d5c6432e4928 | whole-game playthrough (195,356 frames, all islands): do NOT replay in full - use the bookmarks |
 | leebee/leebee_rNN_islandI_roundR.rzx, leebee_ending.rzx | (leebee_bookmarks.json) | BOOKMARKS: one RZX per round, starting where the round variable 0x636F changes (rzx.cut) |
@@ -375,7 +369,7 @@ diagnostic bb2058c8, 2026-10-22) is in this repo's history.
 
 | File | MD5 | What |
 |---|---|---|
-| rainbow_z80n.nex | 7ac543fb51c7a3c4137778eeb3cdc175 | plain conversion (identical to rainbow_islands/rainbow.nex) |
+| rainbow_z80n.nex | 7ac543fb51c7a3c4137778eeb3cdc175 | plain conversion |
 | rainbow_z80n_sprites.nex | 69369c89035d39eac8e4211c2686503c | modified game: bda21ab6 (cf017271 + Z80N hooks + raster pair read) + overrun recovery (interrupts a long game frame misses are credited to the frame limiter) |
 | rainbow_z80n_sprites_diag.nex | 24e547de8e2e28982fe155611068f039 | the same + diagnostic border (blue = commit deferred, red = tile built, yellow = overrun) |
 
@@ -401,29 +395,6 @@ docs/TECHNIQUES.md 1.0 (v1) and 1.0b (v2).
 | board_v3_p3.webp | 7fad1e7e571d1efb28d6c79df154a3ee | uploads OUTI / DMA, attributes, hides, registers |
 | board_v3_p4.webp | 05a30e2b70aab960f396c73f189123b6 | paging, cells, flips, scroll, palette, copper load |
 | board_v3_p5.webp | c2cdf6f12a11f05d730b05f51f3d48df | LDIR with the copper running; CP WAIT 120 / 120, CP APART 0, CP SHARE 255 (variation page 6: none, not photographed) |
-
-## Incredible Shrinking Fireman — `incredible_shrinking_fireman-add-GPT6_ASTRA/`
-
-Branch `claude/incredible-shrinking-fireman-add-GPT6_ASTRA`. Inputs are the user's supplied
-snapshot and RZX, renamed with the run suffix. Full source replay:32,492 frames, no desync.
-Contains plain and hardware-sprite NEX builds, original-game preview, whole-figure painting and
-reference PNGs with layouts, and separate collectable sheets. The sheets support per-pixel
-painting including transparent paper bits; unchanged-sheet read-back produces no edits.
-
-- Plain NEX MD5: `f8f213e55e3da01349827f8ae7d93bee`.
-- Sprite NEX MD5: `1ea61f0bcaf2b5f27514807f8753f263`.
-- Memory scan: `memory_scan-add-GPT6_ASTRA.log`.
-- Quick differential/unit evidence: `quick_final-add-GPT6_ASTRA.json`.
-- Final acceptance: full32,492-frame differential, frame-by-frame RAM convergence,2,705 units,
-  setup and five negative controls PASS; verified stamp saved. User reports "game runs ok" (2026-10-26); platform and
-  test coverage unspecified, so remaining hardware checklist stays open.
-- Final report: `verification_report-add-GPT6_ASTRA.txt`; model comparison:
-  `verified_preview-add-GPT6_ASTRA.png` (original left, sprite model right).
-
-Runtime is adapted from the existing Fireman engine; this is not an independent benchmark.
-Sprite build converts moving figures and collectables, retaining original attribute writes for
-logic and background colour behaviour. See the matching nexclash game notes for reproduction,
-recolour commands, validation scope and the CSpect/Next checklist.
 
 ## Nemesis the Warlock - `nemesis_the_warlock/` (games/nemesis_the_warlock.md; full verification PASSED 2026-11-03, hardware untested)
 - nemesis_the_warlock.z80 - the snapshot embedded in the RZX (SPIN 0.6; no separate .z80 from the user)
@@ -1306,12 +1277,6 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 | ik_gameover.rzx | 00ed15d1e411c4d98d4ce1b47afdf594 | record input (ikari_warriors) |
 | ik_play1.rzx | aa9446c86c779acce7069ce72f60ede7 | record input (ikari_warriors) |
 | ik_tank.rzx | f8d67aa1a577e5eb87db89cc51dc737c | record input (ikari_warriors) |
-
-## incredible_shrinking_fireman-add-GPT6_ASTRA - `incredible_shrinking_fireman-add-GPT6_ASTRA/` (files the toolkit record names, added 2026-11-30)
-
-| File | MD5 | What |
-|---|---|---|
-| incrediblefireman-add-GPT6_ASTRA.rzx | 8154d148d90b0f3cc94229bc143bac68 | record input (incredible_shrinking_fireman-add-GPT6_ASTRA) |
 
 ## incredible_shrinking_fireman-add-OPUS - `incredible_shrinking_fireman-add-OPUS/` (files the toolkit record names, added 2026-11-30)
 
