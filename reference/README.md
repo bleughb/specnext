@@ -3096,3 +3096,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | rod_land.z80 | 68852c310431cbe73873e1a823c7d5c0 | the recording's own start snapshot (at the menu), 128K |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## h_a_t_e_1989_gremlin_graphics - `h_a_t_e_1989_gremlin_graphics/` (files the toolkit record names, added 2026-12-27; games/h_a_t_e_1989_gremlin_graphics.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| h_a_t_e_1989_gremlin_graphics.z80 | 037a7d45373d0dac4573af1ba016af14 | the file to process (a snapshot at the menu), 48K |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
