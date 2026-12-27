@@ -3160,3 +3160,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | scuba_dive.z80 | dc4eddc8be7dcf06ad45f5ab9a317c2c | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## bounty_bob_strikes_back - `bounty_bob_strikes_back/` (files the toolkit record names, added 2026-12-28; games/bounty_bob_strikes_back.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| bounty_bob_strikes_back.z80 | 3c080f4c435acb4cf2486eb5de3fc288 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
