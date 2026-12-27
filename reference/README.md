@@ -3110,3 +3110,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | hydrofool.z80 | e2a775c6c56256c665c4ba1c03fb488a | start state (snapshot) of Hydrofool, from which the record's builds are made |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## operation_wolf - `operation_wolf/` (files the toolkit record names, added 2026-12-27; games/operation_wolf.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| operation_wolf.z80 | 1656c0c38cd836021ca35b96806e6097 | start state (snapshot) of Operation Wolf 128K, from which the record's builds are made |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
