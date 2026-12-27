@@ -3103,3 +3103,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | robocop_2.z80 | 8a979e3bf3762ab279af70191479f455 | Start state of RoboCop 2 (128K, Ocean 1990), the snapshot the record's builds are made from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## hydrofool - `hydrofool/` (files the toolkit record names, added 2026-12-27; games/hydrofool.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| hydrofool.z80 | e2a775c6c56256c665c4ba1c03fb488a | start state (snapshot) of Hydrofool, from which the record's builds are made |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
