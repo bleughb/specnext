@@ -3153,3 +3153,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | hyper_sports.z80 | 0e5ba414ed955a226284007a05ae3594 | start file of the record (48K snapshot) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## scuba_dive - `scuba_dive/` (files the toolkit record names, added 2026-12-28; games/scuba_dive.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| scuba_dive.z80 | dc4eddc8be7dcf06ad45f5ab9a317c2c | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
