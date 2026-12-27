@@ -3139,3 +3139,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | the_sentinel_top500.z80 | 13decb4e0b7ad31651b5960b2b098ddf | second 48K snapshot the checks start from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## wizard_s_lair - `wizard_s_lair/` (files the toolkit record names, added 2026-12-28; games/wizard_s_lair.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| wizard_s_lair.z80 | 167bc2f24face6b24b04435158b7e018 | start file of the record (48K snapshot) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
