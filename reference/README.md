@@ -3124,3 +3124,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | barbarian_ii_the_dungeon_of_drax.z80 | dc8b7175fe4eedb2e464e87e4c4d781d | 128K start state of the recording: the file to process |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## jasons_gem - `jasons_gem/` (files the toolkit record names, added 2026-12-28; games/jasons_gem.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| jasons_gem.z80 | ee5dbe762779c1ee0e9923d7bddc8620 | start file of the record (48K snapshot, title) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
