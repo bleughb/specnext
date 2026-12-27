@@ -3117,3 +3117,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | operation_wolf.z80 | 1656c0c38cd836021ca35b96806e6097 | start state (snapshot) of Operation Wolf 128K, from which the record's builds are made |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## barbarian_ii_the_dungeon_of_drax - `barbarian_ii_the_dungeon_of_drax/` (files the toolkit record names, added 2026-12-27; games/barbarian_ii_the_dungeon_of_drax.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| barbarian_ii_the_dungeon_of_drax.z80 | dc8b7175fe4eedb2e464e87e4c4d781d | 128K start state of the recording: the file to process |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
