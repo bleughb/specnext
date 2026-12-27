@@ -3089,3 +3089,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | oddi_the_viking.z80 | d8179d2eeebdfaf5757e953b80c74e61 | 128K snapshot, during the loader; the start file |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## enigma_force - `enigma_force/` (files the toolkit record names, added 2026-12-27; games/enigma_force.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| enigma_force.z80 | cc85a046552dca15dd9b3be4adcba629 | start state of the recording, the program NexClash converts |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
