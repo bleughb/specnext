@@ -3096,3 +3096,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | enigma_force.z80 | cc85a046552dca15dd9b3be4adcba629 | start state of the recording, the program NexClash converts |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## robocop_2 - `robocop_2/` (files the toolkit record names, added 2026-12-27; games/robocop_2.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| robocop_2.z80 | 8a979e3bf3762ab279af70191479f455 | Start state of RoboCop 2 (128K, Ocean 1990), the snapshot the record's builds are made from |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
