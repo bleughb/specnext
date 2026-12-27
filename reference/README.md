@@ -3146,3 +3146,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | wizard_s_lair.z80 | 167bc2f24face6b24b04435158b7e018 | start file of the record (48K snapshot) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## hyper_sports - `hyper_sports/` (files the toolkit record names, added 2026-12-28; games/hyper_sports.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| hyper_sports.z80 | 0e5ba414ed955a226284007a05ae3594 | start file of the record (48K snapshot) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
