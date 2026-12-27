@@ -3131,3 +3131,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | jasons_gem.z80 | ee5dbe762779c1ee0e9923d7bddc8620 | start file of the record (48K snapshot, title) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## the_sentinel - `the_sentinel/` (files the toolkit record names, added 2026-12-28; games/the_sentinel.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| the_sentinel.z80 | 8a87ff9640a4af9a666d53ab354f6747 | start file of the record (48K snapshot, from the_sentinel.szx) |
+| the_sentinel_top500.z80 | 13decb4e0b7ad31651b5960b2b098ddf | second 48K snapshot the checks start from |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
