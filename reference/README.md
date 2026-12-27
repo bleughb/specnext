@@ -3167,3 +3167,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | bounty_bob_strikes_back.z80 | 3c080f4c435acb4cf2486eb5de3fc288 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## international_match_day - `international_match_day/` (files the toolkit record names, added 2026-12-28; games/international_match_day.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| international_match_day.z80 | bed8e68db5a6796bdfcb9feb5864fdb9 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
