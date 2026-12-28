@@ -3378,3 +3378,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | chronos.z80 | d973ab83b9a3b33d2e1de091ecf4cce4 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## throne_of_fire - `throne_of_fire/` (files the toolkit record names, added 2026-12-29; games/throne_of_fire.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| throne_of_fire.z80 | 64726416590ed231fd6d9bd89a58ade9 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
