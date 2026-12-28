@@ -3244,3 +3244,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | saboteur_ii.z80 | 3df891060b330a52be8e79970e31206d | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## technician_ted - `technician_ted/` (files the toolkit record names, added 2026-12-28; games/technician_ted.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| technician_ted.z80 | b46a6d01103a897e2ded009ddca820c0 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
