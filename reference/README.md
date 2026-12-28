@@ -3356,3 +3356,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | ik_plus.z80 | 8f6a4022b8f749321827080443224b0d | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## camelot_warriors - `camelot_warriors/` (files the toolkit record names, added 2026-12-29; games/camelot_warriors.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| camelot_warriors.z80 | 6d6ddfaeef1a7b86a0edf319728a1ad9 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
