@@ -3335,3 +3335,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | denizen.z80 | 4850c04d88e90aab2b4ce9228f26402d | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## impossible_mission - `impossible_mission/` (files the toolkit record names, added 2026-12-29; games/impossible_mission.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| impossible_mission.z80 | 79698d8ebad544f91d16e611d2f73ec0 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
