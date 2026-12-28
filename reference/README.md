@@ -3237,3 +3237,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | way_of_the_exploding_fist.z80 | ecaa49470ca407489d7678197a1de4e7 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## saboteur_ii - `saboteur_ii/` (files the toolkit record names, added 2026-12-28; games/saboteur_ii.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| saboteur_ii.z80 | 3df891060b330a52be8e79970e31206d | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
