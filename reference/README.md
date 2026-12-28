@@ -3307,3 +3307,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | inside_outing.z80 | b2984242ad19a4b4c8665e825ceef603 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## avalon - `avalon/` (files the toolkit record names, added 2026-12-28; games/avalon.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| avalon.z80 | 3996f67625a37b22acd69db1216c8f18 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
