@@ -3314,3 +3314,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | avalon.z80 | 3996f67625a37b22acd69db1216c8f18 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## bugaboo_the_flea - `bugaboo_the_flea/` (files the toolkit record names, added 2026-12-28; games/bugaboo_the_flea.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| bugaboo_the_flea.z80 | 16d5509c51d1a8de0169d51cb56bcacd | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
