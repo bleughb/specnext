@@ -3363,3 +3363,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | camelot_warriors.z80 | 6d6ddfaeef1a7b86a0edf319728a1ad9 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## gauntlet_iii_the_final_quest - `gauntlet_iii_the_final_quest/` (files the toolkit record names, added 2026-12-29; games/gauntlet_iii_the_final_quest.md; a machine-played recording)
+
+| File | MD5 | What |
+|---|---|---|
+| gauntlet_iii_start.z80 | 1d106a1ec2aab9be2aad82157e98d8eb | the game's start state: the title, front end in memory |
+| Gauntlet III - The Final Quest (1991)(U.S. Gold)(128K).tap | 3d75480d421c7d30ae3dc26ce89aae12 | the game's tape: the worlds load from it |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
