@@ -3202,3 +3202,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | thanatos.z80 | eb99db9686147fc12483870789cf762f | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## magnetron - `magnetron/` (files the toolkit record names, added 2026-12-28; games/magnetron.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| magnetron.z80 | fecae09c0990da3421f26771f50e9623 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
