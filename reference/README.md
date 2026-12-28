@@ -3272,3 +3272,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | teenage_mutant_hero_turtles.z80 | aafc44b077d72ce5d124bdfb4b06224f | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## harrier_attack - `harrier_attack/` (files the toolkit record names, added 2026-12-28; games/harrier_attack.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| harrier_attack.z80 | 68d11ea33bd6d9cafbb22c559cb3dbe5 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
