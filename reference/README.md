@@ -3279,3 +3279,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | harrier_attack.z80 | 68d11ea33bd6d9cafbb22c559cb3dbe5 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## batty - `batty/` (files the toolkit record names, added 2026-12-28; games/batty.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| batty.z80 | 661b6d04be40174e258f680a56033ce7 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
