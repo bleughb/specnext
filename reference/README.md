@@ -3286,3 +3286,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | batty.z80 | 661b6d04be40174e258f680a56033ce7 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## the_curse_of_sherwood - `the_curse_of_sherwood/` (files the toolkit record names, added 2026-12-28; games/the_curse_of_sherwood.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| the_curse_of_sherwood.z80 | 9fb29cae9b0aef3b22071b92cc445076 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
