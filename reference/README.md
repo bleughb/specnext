@@ -3181,3 +3181,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | saboteur.z80 | 6008d76f92a0b16d682ad1076fdf8050 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## fairlight_ii - `fairlight_ii/` (files the toolkit record names, added 2026-12-28; games/fairlight_ii.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| fairlight_ii.z80 | dffdc3dc01f5b0747f8aa57380cdc7f8 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
