@@ -3265,3 +3265,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | halls_of_the_things.z80 | 0fa2eea6e423d5251c36386c9c919eae | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## teenage_mutant_hero_turtles - `teenage_mutant_hero_turtles/` (files the toolkit record names, added 2026-12-28; games/teenage_mutant_hero_turtles.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| teenage_mutant_hero_turtles.z80 | aafc44b077d72ce5d124bdfb4b06224f | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
