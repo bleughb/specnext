@@ -3371,3 +3371,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | Gauntlet III - The Final Quest (1991)(U.S. Gold)(128K).tap | 3d75480d421c7d30ae3dc26ce89aae12 | the game's tape: the worlds load from it |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## chronos - `chronos/` (files the toolkit record names, added 2026-12-29; games/chronos.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| chronos.z80 | d973ab83b9a3b33d2e1de091ecf4cce4 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
