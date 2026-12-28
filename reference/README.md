@@ -3300,3 +3300,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | amaurote.z80 | 5629dd8c16544c36000e3d3e515d1551 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## inside_outing - `inside_outing/` (files the toolkit record names, added 2026-12-28; games/inside_outing.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| inside_outing.z80 | b2984242ad19a4b4c8665e825ceef603 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
