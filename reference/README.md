@@ -3349,3 +3349,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | roller_coaster.z80 | 2c7b209bd96636e1e0395ad74f472978 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## ik_plus - `ik_plus/` (files the toolkit record names, added 2026-12-29; games/ik_plus.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| ik_plus.z80 | 8f6a4022b8f749321827080443224b0d | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
