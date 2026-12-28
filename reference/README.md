@@ -3258,3 +3258,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | anarchy.z80 | 96c77509e05030f71b126475feed5d65 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## halls_of_the_things - `halls_of_the_things/` (files the toolkit record names, added 2026-12-28; games/halls_of_the_things.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| halls_of_the_things.z80 | 0fa2eea6e423d5251c36386c9c919eae | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
