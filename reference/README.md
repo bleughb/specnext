@@ -3216,3 +3216,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | complete_bastard.z80 | 1cf5800b48999fc80711bfaafd8b7763 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## ant_attack - `ant_attack/` (files the toolkit record names, added 2026-12-28; games/ant_attack.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| ant_attack.z80 | 051e51044a5c7eb854e560159644d6d2 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
