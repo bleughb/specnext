@@ -3223,3 +3223,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | ant_attack.z80 | 051e51044a5c7eb854e560159644d6d2 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## escape_from_the_planet_of_the_robot_monsters - `escape_from_the_planet_of_the_robot_monsters/` (files the toolkit record names, added 2026-12-28; games/escape_from_the_planet_of_the_robot_monsters.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| escape_from_the_planet_of_the_robot_monsters.z80 | 8cb9a25a3f1d2529060ba692dcd429d9 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
