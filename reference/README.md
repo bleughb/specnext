@@ -3188,3 +3188,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | fairlight_ii.z80 | dffdc3dc01f5b0747f8aa57380cdc7f8 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## wheelie - `wheelie/` (files the toolkit record names, added 2026-12-28; games/wheelie.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| wheelie.z80 | 262260f4ed6c3dc32cb74e2c9502e903 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
