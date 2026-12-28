@@ -3230,3 +3230,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | escape_from_the_planet_of_the_robot_monsters.z80 | 8cb9a25a3f1d2529060ba692dcd429d9 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## way_of_the_exploding_fist - `way_of_the_exploding_fist/` (files the toolkit record names, added 2026-12-28; games/way_of_the_exploding_fist.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| way_of_the_exploding_fist.z80 | ecaa49470ca407489d7678197a1de4e7 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
