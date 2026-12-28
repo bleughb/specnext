@@ -3195,3 +3195,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | wheelie.z80 | 262260f4ed6c3dc32cb74e2c9502e903 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## thanatos - `thanatos/` (files the toolkit record names, added 2026-12-28; games/thanatos.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| thanatos.z80 | eb99db9686147fc12483870789cf762f | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
