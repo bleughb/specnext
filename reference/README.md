@@ -3174,3 +3174,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | international_match_day.z80 | bed8e68db5a6796bdfcb9feb5864fdb9 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## saboteur - `saboteur/` (files the toolkit record names, added 2026-12-28; games/saboteur.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| saboteur.z80 | 6008d76f92a0b16d682ad1076fdf8050 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
