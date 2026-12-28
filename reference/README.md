@@ -3342,3 +3342,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | impossible_mission.z80 | 79698d8ebad544f91d16e611d2f73ec0 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## roller_coaster - `roller_coaster/` (files the toolkit record names, added 2026-12-29; games/roller_coaster.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| roller_coaster.z80 | 2c7b209bd96636e1e0395ad74f472978 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
