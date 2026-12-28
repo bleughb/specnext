@@ -3209,3 +3209,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | magnetron.z80 | fecae09c0990da3421f26771f50e9623 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## complete_bastard - `complete_bastard/` (files the toolkit record names, added 2026-12-28; games/complete_bastard.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| complete_bastard.z80 | 1cf5800b48999fc80711bfaafd8b7763 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
