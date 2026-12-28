@@ -3293,3 +3293,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | the_curse_of_sherwood.z80 | 9fb29cae9b0aef3b22071b92cc445076 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## amaurote - `amaurote/` (files the toolkit record names, added 2026-12-28; games/amaurote.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| amaurote.z80 | 5629dd8c16544c36000e3d3e515d1551 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
