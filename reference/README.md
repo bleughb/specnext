@@ -3392,3 +3392,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | draconus.z80 | c74d0d965e71a90153bec32509d4da6c | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## dan_dare_ii_mekon_s_revenge - `dan_dare_ii_mekon_s_revenge/` (files the toolkit record names, added 2026-12-29; games/dan_dare_ii_mekon_s_revenge.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| dan_dare_ii_mekon_s_revenge.z80 | 052e0ef428372f160f980b933030e1b6 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
