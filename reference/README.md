@@ -3399,3 +3399,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | dan_dare_ii_mekon_s_revenge.z80 | 052e0ef428372f160f980b933030e1b6 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## nosferatu_the_vampyre - `nosferatu_the_vampyre/` (files the toolkit record names, added 2026-12-30; games/nosferatu_the_vampyre.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| nosferatu_the_vampyre.z80 | 0e127896992d7f6954ccbecd1325392e | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
