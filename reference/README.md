@@ -3457,3 +3457,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | wwf_wrestlemania.tzx | 8d366de540d0d61412fd3de9908f795a | the tape: the game loads each match and opponent from it |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## last_ninja_remix - `last_ninja_remix/` (files the toolkit record names, added 2026-12-30; games/last_ninja_remix.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| last_ninja_remix.z80 | c102f4d7433e7b61df53574c4807de17 | start file, level 1 loaded and waiting for a key |
+| last_ninja_remix.tzx | 07f7ca7dba242338672e91ee7f723968 | the tape: the game loads its levels from it |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
