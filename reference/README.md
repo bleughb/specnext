@@ -3442,3 +3442,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | ghouls_n_ghosts.z80 | 8c8276c2799b49faf1d44209a8c24b2d | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## pyracurse - `pyracurse/` (files the toolkit record names, added 2026-12-30; games/pyracurse.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| pyracurse.z80 | b8459c9cedcc6eb335db1156b2a91fa7 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
