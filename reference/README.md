@@ -3472,3 +3472,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | roller_coaster.z80 | 2c7b209bd96636e1e0395ad74f472978 | the recording's start snapshot |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## lemmings - `lemmings/` (files the toolkit record names, added 2026-12-30; games/lemmings.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| lemmings.z80 | 4f104173417f5feeec3b5455caa8c276 | the state at the end of the game's tape: the card of level 1 |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
