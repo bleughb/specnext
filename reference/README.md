@@ -3479,3 +3479,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | lemmings.z80 | 4f104173417f5feeec3b5455caa8c276 | the state at the end of the game's tape: the card of level 1 |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## ufo_enemy_unknown - `ufo_enemy_unknown/` (files the toolkit record names, added 2026-12-30; games/ufo_enemy_unknown.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| ufo_enemy_unknown.z80 | 070398000df72f5349cec408cac4d106 | start state made from the disk |
+| ufo_enemy_unknown.trd | 152c847fee04e60bad4320d6772ab1b7 | the disk the build reads |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
