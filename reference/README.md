@@ -3406,3 +3406,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | nosferatu_the_vampyre.z80 | 0e127896992d7f6954ccbecd1325392e | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## dragonia - `dragonia/` (files the toolkit record names, added 2026-12-30; games/dragonia.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| dragonia.z80 | 04d7f6562ad7cf090ad8a3484e419c35 | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
