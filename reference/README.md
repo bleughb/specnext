@@ -3427,3 +3427,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | hero_quest.z80 | b31c36acaa76795d2f610acd8a6f918e | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## last_ninja_2 - `last_ninja_2/` (files the toolkit record names, added 2026-12-30; games/last_ninja_2.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| last_ninja_2.z80 | d4f9426ba659ff7619cc8ca327305e29 | the game's start state |
+| last_ninja_2_levels.tap | 505bf33336a3ddf237be23898fa70698 | the six levels the game loads from tape |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
