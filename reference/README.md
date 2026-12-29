@@ -3420,3 +3420,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | motos.z80 | 8663478921f900c93ed0ea762d5525ec | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## hero_quest - `hero_quest/` (files the toolkit record names, added 2026-12-30; games/hero_quest.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| hero_quest.z80 | b31c36acaa76795d2f610acd8a6f918e | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
