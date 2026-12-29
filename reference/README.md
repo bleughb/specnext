@@ -3465,3 +3465,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | last_ninja_remix.tzx | 07f7ca7dba242338672e91ee7f723968 | the tape: the game loads its levels from it |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## roller_coaster - `roller_coaster/` (files the toolkit record names, added 2026-12-30; games/roller_coaster.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| roller_coaster.z80 | 2c7b209bd96636e1e0395ad74f472978 | the recording's start snapshot |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
