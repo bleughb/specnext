@@ -3385,3 +3385,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | throne_of_fire.z80 | 64726416590ed231fd6d9bd89a58ade9 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## draconus - `draconus/` (files the toolkit record names, added 2026-12-29; games/draconus.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| draconus.z80 | c74d0d965e71a90153bec32509d4da6c | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
