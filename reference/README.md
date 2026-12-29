@@ -3413,3 +3413,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | dragonia.z80 | 04d7f6562ad7cf090ad8a3484e419c35 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## motos - `motos/` (files the toolkit record names, added 2026-12-30; games/motos.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| motos.z80 | 8663478921f900c93ed0ea762d5525ec | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
