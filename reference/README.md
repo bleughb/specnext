@@ -3435,3 +3435,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | last_ninja_2_levels.tap | 505bf33336a3ddf237be23898fa70698 | the six levels the game loads from tape |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## ghouls_n_ghosts - `ghouls_n_ghosts/` (files the toolkit record names, added 2026-12-30; games/ghouls_n_ghosts.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| ghouls_n_ghosts.z80 | 8c8276c2799b49faf1d44209a8c24b2d | the game's start state |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
