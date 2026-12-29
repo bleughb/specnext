@@ -3449,3 +3449,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | pyracurse.z80 | b8459c9cedcc6eb335db1156b2a91fa7 | the game's start state |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## wwf_wrestlemania - `wwf_wrestlemania/` (files the toolkit record names, added 2026-12-30; games/wwf_wrestlemania.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| wwf_wrestlemania.z80 | 5408496100cbc5b7031984838d630090 | start file, the state the tape leaves when it has loaded |
+| wwf_wrestlemania.tzx | 8d366de540d0d61412fd3de9908f795a | the tape: the game loads each match and opponent from it |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
