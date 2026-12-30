@@ -3503,3 +3503,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | zona_0.z80 | 35f177bb4a2d4efc33fa7e2dc8f4f9d4 | start state: the loaded 128K game |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## el_capitan_trueno - `el_capitan_trueno/` (files the toolkit record names, added 2026-12-30; games/el_capitan_trueno.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| el_capitan_trueno.z80 | 15e128b05c471678d2f0fae2fbb8cedc | start state of part 1 |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
