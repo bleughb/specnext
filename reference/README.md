@@ -3546,3 +3546,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | the_untouchables.tzx | 08404d73cded49c50a0fc7fd3b1a8bbc | the game's tape, for the later parts |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+
+## mag_the_magician - `mag_the_magician/` (files the toolkit record names, added 2026-12-30; games/mag_the_magician.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| mag_the_magician.z80 | 41e7ceac1646b87534c31bdcae27dc18 | start state: the loaded 48K game, as its tape's loader leaves it, waiting for a key |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
