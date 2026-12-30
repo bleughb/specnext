@@ -3517,3 +3517,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | arkanoid_revenge_of_doh.z80 | c2209def0f4d1df000df4a32f76bdb84 | 128K snapshot of the started game, the state the conversion is built from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+
+## mag_the_magician - `mag_the_magician/` (files the toolkit record names, added 2026-12-30; games/mag_the_magician.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| mag_the_magician.z80 | 41e7ceac1646b87534c31bdcae27dc18 | start state: the loaded 48K game, as its tape's loader leaves it, waiting for a key |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
