@@ -3531,3 +3531,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | outcast.z80 | a94e65829e9553be6667a25ff104558b | the start file (48K snapshot of the loaded game) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## power_drift - `power_drift/` (files the toolkit record names, added 2026-12-30; games/power_drift.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| power_drift.z80 | e009df1b25c804a6987408fd54160662 | the start file (128K snapshot of the loaded game) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
