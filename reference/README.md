@@ -3517,3 +3517,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | arkanoid_revenge_of_doh.z80 | c2209def0f4d1df000df4a32f76bdb84 | 128K snapshot of the started game, the state the conversion is built from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## rampage - `rampage/` (files the toolkit record names, added 2026-12-30; games/rampage.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| rampage.z80 | 71ebedd5337b6bb4a5fbd053c5fdb195 | the start file (128K snapshot of the loaded game) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
