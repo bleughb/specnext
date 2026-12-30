@@ -3546,3 +3546,18 @@ The record's recording is not added here: recordings stay out of this public rep
 | the_untouchables.tzx | 08404d73cded49c50a0fc7fd3b1a8bbc | the game's tape, for the later parts |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## rastan - `rastan/` (files the toolkit record names, added 2026-12-30; games/rastan.md; twelve recordings, one a part)
+
+| File | MD5 | What |
+|---|---|---|
+| rastan.z80 | dd3203d719849b74552729e68edf65b0 | 48K start file: the state after the tape's main program, before the first part |
+| Rastan Saga (1988)(Imagine).tzx | ebf9a1a98d77c37113cf9e22128f1fc7 | the game's tape, for the twelve parts |
+
+The record's recordings are not added here: recordings stay out of this public repository. They are kept locally by the maintainer.
+## frankie_goes_to_hollywood - `frankie_goes_to_hollywood/` (files the toolkit record names, added 2026-12-30; games/frankie_goes_to_hollywood.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| frankie_goes_to_hollywood.z80 | 5c1e2d95a9356d2b4bc31b51579fe7dc | 48K start file: the loaded game, as its tape's loader leaves it |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
