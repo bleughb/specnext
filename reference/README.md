@@ -3517,3 +3517,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | arkanoid_revenge_of_doh.z80 | c2209def0f4d1df000df4a32f76bdb84 | 128K snapshot of the started game, the state the conversion is built from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## fat_worm - `fat_worm/` (files the toolkit record names, added 2026-12-29; games/fat_worm.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| fat_worm.z80 | c9c7bc6dcb748f945cfdd19c9787dc7b | start state: the loaded 48K game, as its tape's loader leaves it |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
