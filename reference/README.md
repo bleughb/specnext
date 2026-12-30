@@ -3521,6 +3521,6 @@ The record's recording is not added here: recordings stay out of this public rep
 
 | File | MD5 | What |
 |---|---|---|
-| rampage.z80 | 71ebedd5337b6bb4a5fbd053c5fdb195 | the start file (128K snapshot of the loaded game) |
+| rampage.z80 | 71ebedd5337b6bb4a5fbd053c5fdb195 | the start file (48K snapshot of the loaded game) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
