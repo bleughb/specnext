@@ -3538,3 +3538,11 @@ The record's recording is not added here: recordings stay out of this public rep
 | power_drift.z80 | e009df1b25c804a6987408fd54160662 | the start file (128K snapshot of the loaded game) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## the_untouchables - `the_untouchables/` (files the toolkit record names, added 2026-12-31; games/the_untouchables.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| the_untouchables.z80 | e8e6c634089ef8bbeef7f3e615bc485c | 128K start file made from the tape: parts 1 to 3 loaded |
+| the_untouchables.tzx | 08404d73cded49c50a0fc7fd3b1a8bbc | the game's tape, for the later parts |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
