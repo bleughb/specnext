@@ -3496,3 +3496,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | black_raven_2.trd | 124ee34d1361d539bb9c922d49c0cd37 | disk 2, read in play |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## zona_0 - `zona_0/` (files the toolkit record names, added 2026-12-30; games/zona_0.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| zona_0.z80 | 35f177bb4a2d4efc33fa7e2dc8f4f9d4 | start state: the loaded 128K game |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
