@@ -3487,3 +3487,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | ufo_enemy_unknown.trd | 152c847fee04e60bad4320d6772ab1b7 | the disk the build reads |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## black_raven - `black_raven/` (files the toolkit record names, added 2026-12-30; games/black_raven.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| black_raven.z80 | 56f91a2f8939e9a952167ca8e5cbd437 | start state made from disk 1 |
+| black_raven_1.trd | 1f5c183827593296123f7b855e0058b7 | disk 1, the build's input |
+| black_raven_2.trd | 124ee34d1361d539bb9c922d49c0cd37 | disk 2, read in play |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
