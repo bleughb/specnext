@@ -3517,6 +3517,35 @@ The record's recording is not added here: recordings stay out of this public rep
 | arkanoid_revenge_of_doh.z80 | c2209def0f4d1df000df4a32f76bdb84 | 128K snapshot of the started game, the state the conversion is built from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## rampage - `rampage/` (files the toolkit record names, added 2026-12-30; games/rampage.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| rampage.z80 | 71ebedd5337b6bb4a5fbd053c5fdb195 | the start file (48K snapshot of the loaded game) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## outcast - `outcast/` (files the toolkit record names, added 2026-12-30; games/outcast.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| outcast.z80 | a94e65829e9553be6667a25ff104558b | the start file (48K snapshot of the loaded game) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## power_drift - `power_drift/` (files the toolkit record names, added 2026-12-30; games/power_drift.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| power_drift.z80 | e009df1b25c804a6987408fd54160662 | the start file (128K snapshot of the loaded game) |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## the_untouchables - `the_untouchables/` (files the toolkit record names, added 2026-12-31; games/the_untouchables.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| the_untouchables.z80 | e8e6c634089ef8bbeef7f3e615bc485c | 128K start file made from the tape: parts 1 to 3 loaded |
+| the_untouchables.tzx | 08404d73cded49c50a0fc7fd3b1a8bbc | the game's tape, for the later parts |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
 ## fat_worm - `fat_worm/` (files the toolkit record names, added 2026-12-29; games/fat_worm.md; a person's recording)
 
 | File | MD5 | What |
