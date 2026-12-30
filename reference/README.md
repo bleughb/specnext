@@ -3510,3 +3510,10 @@ The record's recording is not added here: recordings stay out of this public rep
 | el_capitan_trueno.z80 | 15e128b05c471678d2f0fae2fbb8cedc | start state of part 1 |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## arkanoid_revenge_of_doh - `arkanoid_revenge_of_doh/` (files the toolkit record names, added 2026-12-30; games/arkanoid_revenge_of_doh.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| arkanoid_revenge_of_doh.z80 | c2209def0f4d1df000df4a32f76bdb84 | 128K snapshot of the started game, the state the conversion is built from |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
