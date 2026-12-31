@@ -3554,3 +3554,12 @@ The record's recording is not added here: recordings stay out of this public rep
 | mag_the_magician.z80 | 41e7ceac1646b87534c31bdcae27dc18 | start state: the loaded 48K game, as its tape's loader leaves it, waiting for a key |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+
+## shadow_warriors - `shadow_warriors/` (files the toolkit record names, added 2026-12-30; games/shadow_warriors.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| shadow_warriors.z80 | 4f2b2d70458fe903a1e89018bda93b87 | 128K start file made from the tape: its loader run to the game's first instruction |
+| Shadow Warriors (1990)(Ocean)(128K).tzx | 21c70ce28433a869ffa4745df2c487e4 | the game's tape, which the start file is made from |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
