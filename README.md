@@ -1,1 +1,1 @@
-Nothing to see here, Move on ;-)
+404 Not Found
