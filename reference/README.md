@@ -1209,13 +1209,15 @@ Separate downloadable game builds, hashes, source PR and hardware handoff: [vali
 
 | File | MD5 | What |
 |---|---|---|
-| colours.bin | eccfadb46671eee398b617295c304ad1 | record input (head_over_heels) |
+| colours.bin | 8ea81c8ac06f2d4369e230760449f5ab | record input (head_over_heels), new for 2.0: a colour for each dot of the drawings |
+| dark_dots.txt | a24df3f1ef14ef48efb9753449e3699b | record input (head_over_heels), 2.0: the dark dots that take a colour |
 | head_over_heels.scr | 9ce8b2d53cd49ed8341a39a8de6c2e1c | record input (head_over_heels) |
 | head_over_heels.z80 | 757bbabf443a643cbe376ebfb11baa79 | record input (head_over_heels) |
 | head_over_heels_death.rzx | c7f8d7457c8adbf0a27af9b558b64298 | record input (head_over_heels) |
 | head_over_heels_game_over.rzx | 1e4c07e1a6083f9cda747d97aeffd85f | record input (head_over_heels) |
 | head_over_heels_walk.rzx | 08552b0445b2658eb16e50a99e4e0bce | record input (head_over_heels) |
-| palette.bin | d57f9dfbcf2c66931979568b89822155 | record input (head_over_heels) |
+| head_over_heels_st.ymt | f691ea8238eab9939441ae7cedd2af71 | record input (head_over_heels), 2.0: the Atari ST version's two tunes (Keith Tinman) |
+| palette.bin | c316e0db4283eb3f004454c7a1126de2 | record input (head_over_heels), new for 2.0: ten palettes, eight for rooms and two for pages |
 
 ## heartbroken - `heartbroken/` (files the toolkit record names, added 2026-11-30)
 
