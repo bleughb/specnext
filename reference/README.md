@@ -3517,6 +3517,15 @@ The record's recording is not added here: recordings stay out of this public rep
 | arkanoid_revenge_of_doh.z80 | c2209def0f4d1df000df4a32f76bdb84 | 128K snapshot of the started game, the state the conversion is built from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## enduro_racer - `enduro_racer/` (files the toolkit record names, added 2026-12-31; games/enduro_racer.md)
+
+| File | MD5 | What |
+|---|---|---|
+| enduro_racer.z80 | 2a74c4f9514ecf50bd7be79085bdbe70 | start file made from the tape: its loader run to the game's first instruction |
+| Enduro Racer (1987)(Activision)(48K-128K).tzx | 38001ddd8c6b922383d25689b37cc7a5 | the game's tape, which the start file is made from |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+
 ## rampage - `rampage/` (files the toolkit record names, added 2026-12-30; games/rampage.md; a person's recording)
 
 | File | MD5 | What |
@@ -3552,14 +3561,5 @@ The record's recording is not added here: recordings stay out of this public rep
 | File | MD5 | What |
 |---|---|---|
 | mag_the_magician.z80 | 41e7ceac1646b87534c31bdcae27dc18 | start state: the loaded 48K game, as its tape's loader leaves it, waiting for a key |
-
-The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
-
-## enduro_racer - `enduro_racer/` (files the toolkit record names, added 2026-12-31; games/enduro_racer.md)
-
-| File | MD5 | What |
-|---|---|---|
-| enduro_racer.z80 | 2a74c4f9514ecf50bd7be79085bdbe70 | start file made from the tape: its loader run to the game's first instruction |
-| Enduro Racer (1987)(Activision)(48K-128K).tzx | 38001ddd8c6b922383d25689b37cc7a5 | the game's tape, which the start file is made from |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
