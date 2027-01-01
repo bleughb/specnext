@@ -3563,6 +3563,15 @@ The record's recording is not added here: recordings stay out of this public rep
 | power_drift.z80 | e009df1b25c804a6987408fd54160662 | the start file (128K snapshot of the loaded game) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## shadow_warriors - `shadow_warriors/` (files the toolkit record names, added 2026-12-30; games/shadow_warriors.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| shadow_warriors.z80 | 4f2b2d70458fe903a1e89018bda93b87 | 128K start file made from the tape: its loader run to the game's first instruction |
+| Shadow Warriors (1990)(Ocean)(128K).tzx | 21c70ce28433a869ffa4745df2c487e4 | the game's tape, which the start file is made from |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+
 ## the_untouchables - `the_untouchables/` (files the toolkit record names, added 2026-12-31; games/the_untouchables.md; a person's recording)
 
 | File | MD5 | What |
