@@ -3524,6 +3524,14 @@ The record's recording is not added here: recordings stay out of this public rep
 | rampage.z80 | 71ebedd5337b6bb4a5fbd053c5fdb195 | the start file (48K snapshot of the loaded game) |
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+## fat_worm - `fat_worm/` (files the toolkit record names, added 2026-12-29; games/fat_worm.md; a person's recording)
+
+| File | MD5 | What |
+|---|---|---|
+| fat_worm.z80 | c9c7bc6dcb748f945cfdd19c9787dc7b | start state: the loaded 48K game, as its tape's loader leaves it |
+
+The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
+
 ## outcast - `outcast/` (files the toolkit record names, added 2026-12-30; games/outcast.md; a person's recording)
 
 | File | MD5 | What |
