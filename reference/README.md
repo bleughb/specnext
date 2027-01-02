@@ -3583,6 +3583,17 @@ The record's recording is not added here: recordings stay out of this public rep
 
 The record's recording is not added here: recordings stay out of this public repository. It is kept locally by the maintainer.
 
+## lemmings_tape - `lemmings_tape/` (files the toolkit record names, added 2027-01-01; games/lemmings_tape.md)
+
+| File | MD5 | What |
+|---|---|---|
+| lemmings_tape.z80 | df73b2b5318d61019705122457045244 | start file made from the two .tzx sides (`lemmings_tape.tape_start`): the state where the tape's loader has finished, all levels in memory |
+| Lemmings (1991)(Psygnosis)(48K-128K)(Side A).tzx | 1dfb5c333ff1e614b945ac3b425c1cef | the tape, levels 1 to 30 |
+| Lemmings (1991)(Psygnosis)(48K-128K)(Side B).tzx | 8ca0b95b1b759513dedd9686e6b2ea20 | the tape, levels 31 to 60 |
+| Lemmings (1991)(Psygnosis)(48K-128K).tap | bb353f87cc68f50683095be9b33511ad | the same tape in one file; one wrong byte in each of the levels 30 and 43 |
+
+No recording of this edition is known.
+
 ## the_untouchables - `the_untouchables/` (files the toolkit record names, added 2026-12-31; games/the_untouchables.md; a person's recording)
 
 | File | MD5 | What |
